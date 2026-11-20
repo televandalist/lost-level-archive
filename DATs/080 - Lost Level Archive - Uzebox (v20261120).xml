@@ -5,7 +5,7 @@
 		<id>080</id>
 		<name>080 - Lost Level Archive - Uzebox</name>
 		<description>Uzebox</description>
-		<version>v20251231</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
 	</header>
@@ -32,6 +32,10 @@
 	<game name="Alter Ego (World) (D3thAdd3r)">
 		<description>Alter Ego (World) (D3thAdd3r)</description>
 		<rom name="Alter Ego (World) (D3thAdd3r).uze" size="61496" crc="a3099833" md5="234bc85bddf914b28f662323540afd89" sha1="31cb1d188be883e03cc138e586b3fdf0f464c91a" />
+	</game>
+	<game name="Archon (World) (20261003) (xAngel)">
+		<description>Archon (World) (20261003) (xAngel)</description>
+		<rom name="Archon (World) (20261003) (xAngel).uze" size="61952" crc="01bcd0f3" md5="97a67ae23f6dedcb4962c104bfde5b4c" sha1="349cb53219d38898b23fca82ed38533a9b32b429" status="none" />
 	</game>
 	<game name="Arkanoid (World) (v1.0) (Uze)">
 		<description>Arkanoid (World) (v1.0) (Uze)</description>
@@ -77,9 +81,17 @@
 		<description>Bomberman II (World) (Demo) (Matias Moreno)</description>
 		<rom name="Bomberman II (World) (Demo) (Matias Moreno).uze" size="39886" crc="95a64cbc" md5="bc5db79ab05d67c550ef8b491a7ef8aa" sha1="d64b59c3e73029a084bd6cb130411e07cb491c72" />
 	</game>
+	<game name="Bone Shakers (World) (v20260318) (D3thAdd3r)">
+		<description>Bone Shakers (World) (v20260318) (D3thAdd3r)</description>
+		<rom name="Bone Shakers (World) (v20260318) (D3thAdd3r).uze" size="22102" crc="5c80301a" md5="250159663b9c00d4762a3f68585c6868" sha1="ebe2dc2cd96b93c6b6105c075c2196c6885d7f15" status="none" />
+	</game>
 	<game name="Boulderdash (World) (v1.0) (AJX)">
 		<description>Boulderdash (World) (v1.0) (AJX)</description>
 		<rom name="Boulderdash (World) (v1.0) (AJX).uze" size="60136" crc="9c7538e5" md5="efad4c80dcbcbc49ef6e5f6cd1828eb4" sha1="bf20501ab532b09c9bcfe12347740865d5f8659c" />
+	</game>
+	<game name="Bubble Bobble (World) (Demo) (Niksen782)">
+		<description>Bubble Bobble (World) (Demo) (Niksen782)</description>
+		<rom name="Bubble Bobble (World) (Demo) (Niksen782).uze" size="46130" crc="341b5102" md5="0e21877a31a291ce95952a6b3b876e82" sha1="9b85311e5d0508b7c06b070ac98c1934b944fa32" status="none" />
 	</game>
 	<game name="Buddha (World) (v1.0) (Pitfall Jones)">
 		<description>Buddha (World) (v1.0) (Pitfall Jones)</description>
@@ -88,6 +100,18 @@
 	<game name="Bugz (World) (Artcfox)">
 		<description>Bugz (World) (Artcfox)</description>
 		<rom name="Bugz (World) (Artcfox).uze" size="58094" crc="22c1bbe4" md5="b62117e7c6448e266ce9f7f8d46def5a" sha1="d8789a9b671340c57713cf434a4b92d8e0865862" />
+	</game>
+	<game name="Bumble Bots (World) (v20260818) (D3thAdd3r)">
+		<description>Bumble Bots (World) (v20260818) (D3thAdd3r)</description>
+		<rom name="Bumble Bots (World) (v20260818) (D3thAdd3r).uze" size="59400" crc="5ca6c263" md5="bf3b49ce1c8f9b0e7441c2f058afe587" sha1="c91c2782b9f64a2a6484c6dcbbc99b3a92650751" status="none" />
+	</game>
+	<game name="Candle Burner (World) (Demo) (Harty123)">
+		<description>Candle Burner (World) (Demo) (Harty123)</description>
+		<rom name="Candle Burner (World) (Demo) (Harty123).uze" size="48956" crc="0789cd76" md5="9b3ea14c6a5538fa2e2a9c4073b64e4e" sha1="baef67b70b708969b9ac8c6b4ac17ac36571398b" status="none" />
+	</game>
+	<game name="Catacombs of the Damed (World) (v20260429) (D3thAdd3r)">
+		<description>Catacombs of the Damed (World) (v20260429) (D3thAdd3r)</description>
+		<rom name="Catacombs of the Damed (World) (v20260429) (D3thAdd3r).uze" size="61596" crc="f1320707" md5="cbd9d3b61df7d3bed26330e5a37742f3" sha1="b984a1ed175a7c680d05cab35689dd67f0a9cd52" status="none" />
 	</game>
 	<game name="Chess4uzebox (World) (Martin Sustek)">
 		<description>Chess4uzebox (World) (Martin Sustek)</description>
@@ -105,6 +129,10 @@
 		<description>Circuit Puzzle (World) (Artcfox)</description>
 		<rom name="Circuit Puzzle (World) (Artcfox).uze" size="60260" crc="64ccda9e" md5="3554678c7668db469c667d3588268146" sha1="afcf69ed5925c93d2c04887b95f476ff1dfe1a72" />
 	</game>
+	<game name="Clay's Uzebox Demo (World) (Demo) (Clay Cowgill)">
+		<description>Clay's Uzebox Demo (World) (Demo) (Clay Cowgill)</description>
+		<rom name="Clay's Uzebox Demo (World) (Demo) (Clay Cowgill).uze" size="36868" crc="d69bbea8" md5="41f2d03cd4969c6a59d2e2c4c1d5f9c5" sha1="a2f87d9524a0b1597f6dd910622a79068a55efef" status="none" />
+	</game>
 	<game name="Columns (World) (D3thAdd3r)">
 		<description>Columns (World) (D3thAdd3r)</description>
 		<rom name="Columns (World) (D3thAdd3r).uze" size="60448" crc="638808d2" md5="991e6c0b0bb37eea3010fc3dc77a4f7e" sha1="74ebc5df6b711b44c74dfa22e5493467da441a53" />
@@ -117,6 +145,14 @@
 		<description>Corrida Nebososa 2 (World) (v1.01) (Nebososo, KILO)</description>
 		<rom name="Corrida Nebososa 2 (World) (v1.01) (Nebososo, KILO).uze" size="58948" crc="9dcb15bc" md5="47c002023275d20ab127df295b91c5bd" sha1="65cc3679fbe99d28f768aee1df78adf491905772" />
 	</game>
+	<game name="Craft (World) (Demo) (v20261004) (xAngel)">
+		<description>Craft (World) (Demo) (v20261004) (xAngel)</description>
+		<rom name="Craft (World) (Demo) (v20261004) (xAngel).uze" size="61440" crc="112bdbbd" md5="ba8f12173bfd40a18bbd39b30091d752" sha1="b822b37c24e39e68f5936bfa87306f83bbde7834" status="none" />
+	</game>
+	<game name="Crystal Raider (World) (v20261002) (xAngel)">
+		<description>Crystal Raider (World) (v20261002) (xAngel)</description>
+		<rom name="Crystal Raider (World) (v20261002) (xAngel).uze" size="59056" crc="8d478ba4" md5="3df797a7451c85a8fd77b85daacef35e" sha1="746378566d6c4a7e2f5467593eee5d37bafdf1c0" status="none" />
+	</game>
 	<game name="Daleks (World) (Mapes)">
 		<description>Daleks (World) (Mapes)</description>
 		<rom name="Daleks (World) (Mapes).uze" size="41066" crc="8e72a3f0" md5="48a82c45bf09aeec3f31472ca1b2ab13" sha1="dbc7f7503c47e537e5d892e033291ae6f66b8722" />
@@ -124,6 +160,10 @@
 	<game name="Das Boot (World) (KILO)">
 		<description>Das Boot (World) (KILO)</description>
 		<rom name="Das Boot (World) (KILO).uze" size="59664" crc="25aaf911" md5="ec3e685bfe63a62aee21697277cc640f" sha1="d646da9a50d75569fc691813a77ecb23b1909031" />
+	</game>
+	<game name="Defenduino (World) (v20260601) (D3thAdd3r)">
+		<description>Defenduino (World) (v20260601) (D3thAdd3r)</description>
+		<rom name="Defenduino (World) (v20260601) (D3thAdd3r).uze" size="61824" crc="7451b1a5" md5="1ba4eb70c4b3102e2b854c56f1a8d7f6" sha1="3501f56b664e1ae214534b717e52249c59c23be3" status="none" />
 	</game>
 	<game name="Donkey Kong (World) (Paul McPhee)">
 		<description>Donkey Kong (World) (Paul McPhee)</description>
@@ -137,9 +177,21 @@
 		<description>Dungeon Slash (World) (Demo) (David Etherton)</description>
 		<rom name="Dungeon Slash (World) (Demo) (David Etherton).uze" size="18026" crc="fda659ad" md5="40f973f9b81ce0bb74cdf22479427d2c" sha1="4966d5216c34449856ab8569261532215005b494" />
 	</game>
+	<game name="Emuze (World) (v20100310) (Paul McPhee)">
+		<description>Emuze (World) (v20100310) (Paul McPhee)</description>
+		<rom name="Emuze (World) (v20100310) (Paul McPhee).uze" size="30302" crc="630f3ce0" md5="f0a814d4d798abd17434f37de7e5e9dc" sha1="2280123cf6e195907c0cf1b2c1145df4a511e579" status="none" />
+	</game>
+	<game name="Escape from Dungeon 2 (World) (Demo) (Flecko)">
+		<description>Escape from Dungeon 2 (World) (Demo) (Flecko)</description>
+		<rom name="Escape from Dungeon 2 (World) (Demo) (Flecko).uze" size="24754" crc="31bdd1e2" md5="0db715d22f194511d8409500308d3828" sha1="ae96e81b6489542c05ead8eabac4a1cc39ce637e" status="none" />
+	</game>
 	<game name="ESD Attack (World) (v1.0) (Clay Cowgill)">
 		<description>ESD Attack (World) (v1.0) (Clay Cowgill)</description>
 		<rom name="ESD Attack (World) (v1.0) (Clay Cowgill).uze" size="56226" crc="8d8c0a92" md5="c1a2768d3bfdd75eade1dc8113939a43" sha1="846483aaa252dbdf79a767008b56f3e390877d61" />
+	</game>
+	<game name="Fear Campaign (World) (v20260820) (D3thAdd3r)">
+		<description>Fear Campaign (World) (v20260820) (D3thAdd3r)</description>
+		<rom name="Fear Campaign (World) (v20260820) (D3thAdd3r).uze" size="33186" crc="f7a1426b" md5="bb9883f740dc6f8db4b4a96c73e3c5af" sha1="fef5c9800e26bdd1b9e8212438a2158b52562564" status="none" />
 	</game>
 	<game name="Fifteen Puzzle (World) (Kerby)">
 		<description>Fifteen Puzzle (World) (Kerby)</description>
@@ -185,6 +237,10 @@
 		<description>Gorillas (World) (Harty123)</description>
 		<rom name="Gorillas (World) (Harty123).uze" size="55906" crc="56c7b9a6" md5="18dba6d29e7f47b466033a724433f1e0" sha1="6f35693532a4043d18e20963ee2089b12e6e8bee" />
 	</game>
+	<game name="H.E.R.O. (World) (v1.3) (v20261008) (xAngel)">
+		<description>H.E.R.O. (World) (v1.3) (v20261008) (xAngel)</description>
+		<rom name="H.E.R.O. (World) (v1.3) (v20261008) (xAngel).uze" size="58106" crc="d1737dbc" md5="7c80efdf478585dc3bf90b4ccf2daf8b" sha1="41675355970edd1470578f0e69adf5a9303cf309" status="none" />
+	</game>
 	<game name="Hammurabi (World) (v1.0) (KILO)">
 		<description>Hammurabi (World) (v1.0) (KILO)</description>
 		<rom name="Hammurabi (World) (v1.0) (KILO).uze" size="48940" crc="452caa08" md5="ca79b27f12f38609d0e63d921d907e3a" sha1="13ac8e365e81bd105980088f3cfe7d849737feeb" />
@@ -204,6 +260,10 @@
 	<game name="Holey Moley (World) (Ellipsis)">
 		<description>Holey Moley (World) (Ellipsis)</description>
 		<rom name="Holey Moley (World) (Ellipsis).uze" size="60024" crc="70dc4acf" md5="86b1f07ae58560f9e3e927165064420a" sha1="9ce3d421548ce8f17dfbf879e1c3dfee345b3476" />
+	</game>
+	<game name="Hollow Seeker (World) (v20260319) (D3thAdd3r)">
+		<description>Hollow Seeker (World) (v20260319) (D3thAdd3r)</description>
+		<rom name="Hollow Seeker (World) (v20260319) (D3thAdd3r).uze" size="19372" crc="64224567" md5="97bf3236bff4475115effc0cf7803e15" sha1="65daada17d72a76ed980623c0e25e113044233b3" status="none" />
 	</game>
 	<game name="Hypergunners (World) (Demo) (Mmarta)">
 		<description>Hypergunners (World) (Demo) (Mmarta)</description>
@@ -229,6 +289,10 @@
 		<description>Kismet (World) (Jim Croskell)</description>
 		<rom name="Kismet (World) (Jim Croskell).uze" size="36544" crc="6072d101" md5="c9747b9b0df4fa60cbd4ef2ecd721afd" sha1="353a51e27310166a0818bfdb8b12b10610b742d7" />
 	</game>
+	<game name="Kittydoku (World) (v20261007) (D3thAdd3r)">
+		<description>Kittydoku (World) (v20261007) (D3thAdd3r)</description>
+		<rom name="Kittydoku (World) (v20261007) (D3thAdd3r).UZE" size="97792" crc="8692037a" md5="8d9023f6b6a2d9621d08202d1c904951" sha1="bd0d1536c552337142058031fe75b5ad868a8361" status="none" />
+	</game>
 	<game name="Lander (World) (Harty123)">
 		<description>Lander (World) (Harty123)</description>
 		<rom name="Lander (World) (Harty123).uze" size="48246" crc="53d00c16" md5="187bc5fd6d073047cf0f06df8d5465bc" sha1="607ee737870fb13820771532d1b5b0a4c31c6cb3" />
@@ -240,6 +304,10 @@
 	<game name="Laser Puzzle II (World) (v1.0) (Artcfox)">
 		<description>Laser Puzzle II (World) (v1.0) (Artcfox)</description>
 		<rom name="Laser Puzzle II (World) (v1.0) (Artcfox).uze" size="60966" crc="f439fb48" md5="bc5538a7f15fc556dc1c91df1fe42a16" sha1="bac2351b5ea008e5eca6d36bd0d9383408a65161" />
+	</game>
+	<game name="Legend of Zelda I (World) (Demo) (Nicksen782)">
+		<description>Legend of Zelda I (World) (Demo) (Nicksen782)</description>
+		<rom name="Legend of Zelda I (World) (Demo) (Nicksen782).uze" size="49256" crc="c8f116fd" md5="db36520932ab16240010557b15265262" sha1="f1ba06234faa068dde11ac70fd8b198e34d970f2" status="none" />
 	</game>
 	<game name="Lode Runner (World) (v1.0) (Uze)">
 		<description>Lode Runner (World) (v1.0) (Uze)</description>
@@ -256,6 +324,10 @@
 	<game name="Mega Bomber (World) (Demo) (D3thAdd3r)">
 		<description>Mega Bomber (World) (Demo) (D3thAdd3r)</description>
 		<rom name="Mega Bomber (World) (Demo) (D3thAdd3r).uze" size="57808" crc="d83f7e85" md5="cee8c9f2505e18f4165180739ea60d7a" sha1="a69f71516c1434c9aae09f833068ed2244936414" />
+	</game>
+	<game name="MegaDoom (World) (v20261006) (D3thAdd3r)">
+		<description>MegaDoom (World) (v20261006) (D3thAdd3r)</description>
+		<rom name="MegaDoom (World) (v20261006) (D3thAdd3r).uze" size="6052352" crc="3d3dbf0b" md5="3d910ad1b3ad7d727d2fccc84a1b1251" sha1="b9c1aa8a4b612756e0ac59a01a2103799947afe5" status="none" />
 	</game>
 	<game name="MegaSokoban (World) (Martin Sustek)">
 		<description>MegaSokoban (World) (Martin Sustek)</description>
@@ -285,13 +357,29 @@
 		<description>Memory (World) (Harty123)</description>
 		<rom name="Memory (World) (Harty123).uze" size="49962" crc="e30cc84b" md5="ed1885fd571cfa271e17016221fc8f34" sha1="89bf709ce2fb504f9027a5ef242e17cc1f38e93a" />
 	</game>
+	<game name="Montezuma (World) (v20260930) (xAngel)">
+		<description>Montezuma (World) (v20260930) (xAngel)</description>
+		<rom name="Montezuma (World) (v20260930) (xAngel).uze" size="53690" crc="55898e8b" md5="c0d698624665a8117e859a08be25cb61" sha1="33c1325b04978dcd241615634303a4ffc9ddcd0d" status="none" />
+	</game>
 	<game name="Moon Patrol (World) (Demo) (Clay Cowgill)">
 		<description>Moon Patrol (World) (Demo) (Clay Cowgill)</description>
 		<rom name="Moon Patrol (World) (Demo) (Clay Cowgill).uze" size="45454" crc="ecc85206" md5="af603ac510f02c3f665cc1f6ed9a4bd1" sha1="8e66995136b248816ac0c6e8167c8d0fd55c6f62" />
 	</game>
+	<game name="Mr. Robot and His Robot Factory (World) (v1.4) (Fan Port) (xAngel)">
+		<description>Mr. Robot and His Robot Factory (World) (v1.4) (Fan Port) (xAngel)</description>
+		<rom name="Mr. Robot and His Robot Factory (World) (v1.4) (Fan Port) (xAngel).uze" size="61736" crc="4621e414" md5="d24890d964d5a30ae95a9e88f857d8db" sha1="ffbdd6fd16806c2b9129d3dfc91ad35b848fbc23" status="none" />
+	</game>
 	<game name="Ninja Beatdown (World) (Demo) (Vertig0zone)">
 		<description>Ninja Beatdown (World) (Demo) (Vertig0zone)</description>
 		<rom name="Ninja Beatdown (World) (Demo) (Vertig0zone).uze" size="41632" crc="6f1af9f4" md5="38a569f246c35a776ceb90b713338007" sha1="9d21b80ff5307f0544c642c56578a5e73c766c79" />
+	</game>
+	<game name="Oregon Trail (World) (v20260420) (D3thAdd3r)">
+		<description>Oregon Trail (World) (v20260420) (D3thAdd3r)</description>
+		<rom name="Oregon Trail (World) (v20260420) (D3thAdd3r).uze" size="44218" crc="acc3e021" md5="aa4c0fb77de3655754af53249066b1aa" sha1="7c3273adb20b676cb0515287797310cd5da8f624" status="none" />
+	</game>
+	<game name="Osiris - Lord of Silence (World) (v20250620) (Fan Port) (Atella)">
+		<description>Osiris - Lord of Silence (World) (v20250620) (Fan Port) (Atella)</description>
+		<rom name="Osiris - Lord of Silence (World) (v20250620) (Fan Port) (Atella).uze" size="31840" crc="05042c0b" md5="31b6e842afdec833551790ee0444d110" sha1="952458ea49fc803fcb11a73d419055263ead59f9" status="none" />
 	</game>
 	<game name="Outpost in the Dragon's Maw (World) (v1.0) (Jubatian)">
 		<description>Outpost in the Dragon's Maw (World) (v1.0) (Jubatian)</description>
@@ -313,17 +401,41 @@
 		<description>Pentago (World) (v0.1) (Adrastos)</description>
 		<rom name="Pentago (World) (v0.1) (Adrastos).uze" size="46698" crc="5cc031b9" md5="a892dcfc09ca329a07c1659948e1df61" sha1="5cbbd42a86c7abe759b8d38de4e803c2abde1510" />
 	</game>
+	<game name="Pill Dropper (World) (v20200216) (Mapes)">
+		<description>Pill Dropper (World) (v20200216) (Mapes)</description>
+		<rom name="Pill Dropper (World) (v20200216) (Mapes).hex" size="170674" crc="3ca837e3" md5="afe0dcaf2a00f488e50a0aa8a56abf8d" sha1="2f064fb0753f2c37efe15104e5202af5d06da45c" status="none" />
+	</game>
 	<game name="Pipes (World) (Harty123)">
 		<description>Pipes (World) (Harty123)</description>
 		<rom name="Pipes (World) (Harty123).uze" size="56698" crc="4493359f" md5="1cd58b25f4b857a1a53c629dc7c626d9" sha1="188376ccd9add08d3c336769f57d57e7d92bf8be" />
+	</game>
+	<game name="Pong (World) (v20090603) (DaveyPocket)">
+		<description>Pong (World) (v20090603) (DaveyPocket)</description>
+		<rom name="Pong (World) (v20090603) (DaveyPocket).uze" size="20400" crc="e3002a39" md5="88bc1c292b04a594eabc62dd9a074052" sha1="3c2e03ed068cfd3d9410b90184d7de81a38ad30c" status="none" />
+	</game>
+	<game name="Quadrax (World) (Demo) (Alda519)">
+		<description>Quadrax (World) (Demo) (Alda519)</description>
+		<rom name="Quadrax (World) (Demo) (Alda519).uze" size="26972" crc="25e881eb" md5="c7d03ab486ddad50350802eebcd0162f" sha1="cc0a82fbab48999b26c8557a02e6f09430cd83a3" status="none" />
 	</game>
 	<game name="Race (World) (Demo) (Clay Cowgill)">
 		<description>Race (World) (Demo) (Clay Cowgill)</description>
 		<rom name="Race (World) (Demo) (Clay Cowgill).uze" size="33884" crc="3efbba39" md5="6638e387ce724e8e6961e6d1d0dddbe9" sha1="512a75ed73ec74fadba3cd400e90e6180de0ea56" />
 	</game>
+	<game name="Red Bull Demo (World) (Demo) (Alpha One Labs)">
+		<description>Red Bull Demo (World) (Demo) (Alpha One Labs)</description>
+		<rom name="Red Bull Demo (World) (Demo) (Alpha One Labs).uze" size="61952" crc="74768f0c" md5="330856c1661b8e1d53bf27962feabbfc" sha1="1c38df2a41e49e8b30c6745338f91d70fe63fbdc" status="none" />
+	</game>
 	<game name="Reels of Fortune (World) (KILO)">
 		<description>Reels of Fortune (World) (KILO)</description>
 		<rom name="Reels of Fortune (World) (KILO).uze" size="56816" crc="25eb092a" md5="d7aa7d8e9e33c7221dabee40cfecaded" sha1="58290a44b0259ff07307502945114db74e0b0846" />
+	</game>
+	<game name="Rift (World) (v20260319) (D3thAdder)">
+		<description>Rift (World) (v20260319) (D3thAdder)</description>
+		<rom name="Rift (World) (v20260319) (D3thAdder).uze" size="31066" crc="f35d911c" md5="e59c888b14d3256d29cb631f724ac7dc" sha1="f0752ff250488e0adf0e42b58fa90d3e902d8b12" status="none" />
+	</game>
+	<game name="River Raid (World) (v20261001) (xAngel)">
+		<description>River Raid (World) (v20261001) (xAngel)</description>
+		<rom name="River Raid (World) (v20261001) (xAngel).uze" size="35950" crc="0449cdb1" md5="7efc54a8a107652d1256eb9bd6b47894" sha1="e20b3f93ae8553371aa7db326781e3c858a37f08" status="none" />
 	</game>
 	<game name="Roguze (World) (v1.0) (Yllawwally)">
 		<description>Roguze (World) (v1.0) (Yllawwally)</description>
@@ -369,6 +481,10 @@
 		<description>Solitaire (World) (Final) (D3thAdd3r)</description>
 		<rom name="Solitaire (World) (Final) (D3thAdd3r).uze" size="61208" crc="96afc25f" md5="96d62386036c99f054e6e0506b2385c1" sha1="1737eb7f27cfb0b5f1b4c6c00d9b5d2c531dd00a" />
 	</game>
+	<game name="Sonic (World) (Demo) (Lightfoot256)">
+		<description>Sonic (World) (Demo) (Lightfoot256)</description>
+		<rom name="Sonic (World) (Demo) (Lightfoot256).uze" size="36278" crc="6b417650" md5="acdc950e1fd1bdb79878d99506f19636" sha1="4a63a385dd4ec6ddb739f85a576cf9790a467920" status="none" />
+	</game>
 	<game name="Space Age (World) (Pitfall Jones)">
 		<description>Space Age (World) (Pitfall Jones)</description>
 		<rom name="Space Age (World) (Pitfall Jones).uze" size="57606" crc="d13436bb" md5="c7aff8b3e124b02b124e320ebedbbbd6" sha1="c374f1ead254583d6cbb2617253e854c0e47b144" />
@@ -393,6 +509,10 @@
 		<description>SubMarine (World) (KILO)</description>
 		<rom name="SubMarine (World) (KILO).uze" size="43378" crc="ecabc24f" md5="7d5f5e31b9cc81846bbfa1f1c2c1d5d8" sha1="08e428269bb1642328d0733773500ed28209f075" />
 	</game>
+	<game name="Sunstone Temple (World) (v0.5) (xAngel)">
+		<description>Sunstone Temple (World) (v0.5) (xAngel)</description>
+		<rom name="Sunstone Temple (World) (v0.5) (xAngel).uze" size="58356" crc="c0507663" md5="e44e161249a6e049071fbdc83715fcf2" sha1="6e211d765ac06ab82119b90046ad54f0c562941f" status="none" />
+	</game>
 	<game name="Super Mario Land (World) (Demo) (nicksen782)">
 		<description>Super Mario Land (World) (Demo) (nicksen782)</description>
 		<rom name="Super Mario Land (World) (Demo) (nicksen782).uze" size="28822" crc="432776d8" md5="7eb24e245fb97f90e98554a94fe5d6d7" sha1="19717ee6fac745eacc3a9cdb50bf33d12c426c97" />
@@ -401,9 +521,17 @@
 		<description>Tank Fu (World) (v3.2) (Lawrence Brooks)</description>
 		<rom name="Tank Fu (World) (v3.2) (Lawrence Brooks).uze" size="60034" crc="4e16a13f" md5="3ba7c95038c0727569164df536af101f" sha1="f0de3a1785544dab108c8e4dbd08a47b2374f521" />
 	</game>
+	<game name="Temple of the Lost Crown (World) (v20261001) (xAngel)">
+		<description>Temple of the Lost Crown (World) (v20261001) (xAngel)</description>
+		<rom name="Temple of the Lost Crown (World) (v20261001) (xAngel).uze" size="45830" crc="4526e31c" md5="28a383f1ffb2faef5e15fd2db86754af" sha1="dc92b9999da6120c74856a40c09f252524e7831c" status="none" />
+	</game>
 	<game name="Tetris (World) (Alec Bourque, KILO)">
 		<description>Tetris (World) (Alec Bourque, KILO)</description>
 		<rom name="Tetris (World) (Alec Bourque, KILO).uze" size="60920" crc="f8793419" md5="057901ec79b964fa5a75965f4d48a5d4" sha1="a84bf294001b07957bf4a41cf5e3ea3a37b6f2ed" />
+	</game>
+	<game name="Tilt Puzzle (World) (v20260201) (Artcfox)">
+		<description>Tilt Puzzle (World) (v20260201) (Artcfox)</description>
+		<rom name="Tilt Puzzle (World) (v20260201) (Artcfox).uze" size="27560" crc="578a2a75" md5="7b092c193fb32e170725fab8632ace0a" sha1="90015ef01ba70ce85d15fb8072c09ce24a3d6c19" status="none" />
 	</game>
 	<game name="Toorum's Quest (World) (Final) (D3thAdd3r)">
 		<description>Toorum's Quest (World) (Final) (D3thAdd3r)</description>
@@ -413,6 +541,10 @@
 		<description>Tornado 2000 (World) (CunningFellow)</description>
 		<rom name="Tornado 2000 (World) (CunningFellow).uze" size="61952" crc="2b3ab43a" md5="51caac6d8189a48472b92fe5bd4f518a" sha1="6b2fe5206f6eccc2c6859c1d8bd27618ef4146d0" />
 	</game>
+	<game name="Tower of Rubble (World) (v20260724) (D3thAdd3r)">
+		<description>Tower of Rubble (World) (v20260724) (D3thAdd3r)</description>
+		<rom name="Tower of Rubble (World) (v20260724) (D3thAdd3r).uze" size="57314" crc="e6f3bf09" md5="51fe01f0597d54341e6bd35791a8b2ac" sha1="c201fe8bfa9dabf96823bd661e6b75a5b2a1e9c5" status="none" />
+	</game>
 	<game name="Tron (World) (v1.0) (Adrastos)">
 		<description>Tron (World) (v1.0) (Adrastos)</description>
 		<rom name="Tron (World) (v1.0) (Adrastos).uze" size="18836" crc="6827df50" md5="46d6242b30190ab7dd9ca62561218242" sha1="294b070ffa7ac524b5e7401e4e046a36bd5edf5d" />
@@ -420,6 +552,10 @@
 	<game name="U-Type (World) (Demo) (Steve Maddison)">
 		<description>U-Type (World) (Demo) (Steve Maddison)</description>
 		<rom name="U-Type (World) (Demo) (Steve Maddison).uze" size="55620" crc="52412622" md5="dad54363f9978d55d275cd293e06b91d" sha1="190f79993dadf8a98af7c1875b4e35a01be05907" />
+	</game>
+	<game name="UFO Race (World) (v20260319) (D3thAdd3r)">
+		<description>UFO Race (World) (v20260319) (D3thAdd3r)</description>
+		<rom name="UFO Race (World) (v20260319) (D3thAdd3r).uze" size="18582" crc="628cbd7c" md5="e05cb4bb66b97cc26fb0885f0221fbe9" sha1="ff4c89e288f638566e0abfd7fdfea4ae12a70d08" status="none" />
 	</game>
 	<game name="Uze Feud (World) (v1.1) (Nebososo)">
 		<description>Uze Feud (World) (v1.1) (Nebososo)</description>
@@ -489,6 +625,10 @@
 		<description>Whack-A-Mole (World) (v1.0) (Uze)</description>
 		<rom name="Whack-A-Mole (World) (v1.0) (Uze).uze" size="40360" crc="0c381987" md5="46c206e259d89324c0f2925f7922219a" sha1="210d484bdf17f871a36768690efc6e132dbd429f" />
 	</game>
+	<game name="Wolfenduino (World) (v20260504) (D3thAdd3r)">
+		<description>Wolfenduino (World) (v20260504) (D3thAdd3r)</description>
+		<rom name="Wolfenduino (World) (v20260504) (D3thAdd3r).uze" size="61898" crc="33c3d9c5" md5="fcbbbd5962da94f5f2f80a90e5964ab4" sha1="85400f6915d61c84fb5912bb0278b5867738bba0" status="none" />
+	</game>
 	<game name="Wurgertime (World) (Demo) (Jan Kandziora)">
 		<description>Wurgertime (World) (Demo) (Jan Kandziora)</description>
 		<rom name="Wurgertime (World) (Demo) (Jan Kandziora).uze" size="58018" crc="e6b19ba3" md5="10d889a54e17201dba03292f7ae9f101" sha1="ce38220ee326e86a279a54014b35f0683dc580f3" />
@@ -496,6 +636,10 @@
 	<game name="XOR (World) (Pitfall Jones)">
 		<description>XOR (World) (Pitfall Jones)</description>
 		<rom name="XOR (World) (Pitfall Jones).uze" size="59828" crc="e68afe7f" md5="bb2a4ded1128b57d81d3cd687b028103" sha1="db4f0a245965a6ae481e072226c9d19ed5babd0c" />
+	</game>
+	<game name="Zelda II (World) (Demo) (Blue Knight)">
+		<description>Zelda II (World) (Demo) (Blue Knight)</description>
+		<rom name="Zelda II (World) (Demo) (Blue Knight).uze" size="38430" crc="5b2fea67" md5="2312342cb47e1e76df1c4b0f90bd6e0d" sha1="72863a51d277d4ef2849912269cf63a00abf5dce" status="none" />
 	</game>
 	<game name="Zombienator (World) (v1.1b) (Phog)">
 		<description>Zombienator (World) (v1.1b) (Phog)</description>

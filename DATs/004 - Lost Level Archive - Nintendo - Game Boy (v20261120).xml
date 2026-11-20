@@ -5,7 +5,7 @@
 		<id>004</id>
 		<name>004 - Lost Level Archive - Nintendo - Game Boy</name>
 		<description>Nintendo - Game Boy</description>
-		<version>v20261007</version>
+		<version>v20261120</version>
 		<author>tele</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -78,6 +78,14 @@
 	<game name="Birdie Bartender (World) (v1.1) (Aftermarket) (GB Studio)">
 		<description>Birdie Bartender (World) (v1.1) (Aftermarket) (GB Studio)</description>
 		<rom name="Birdie Bartender (World) (v1.1) (Aftermarket) (GB Studio).gb" size="262144" crc="375d65fb" md5="2687e4b071cd74879de2c1384dc984ad" sha1="60f39050f5792427d4fbe40d83e0ba70fed0c096" status="none" />
+	</game>
+	<game name="Breaking the Bank - GB Edition (World) (v1.0) (Aftermarket) (DNM Games)">
+		<description>Breaking the Bank - GB Edition (World) (v1.0) (Aftermarket) (DNM Games)</description>
+		<rom name="Breaking the Bank - GB Edition (World) (v1.0) (Aftermarket) (DNM Games).gb" size="262144" crc="81be3dcb" md5="6240a00bb4abc574b393655b308e1f0e" sha1="86bc1e7b996e12f9d8577b0618dc58b5e126e9fe" status="none" />
+	</game>
+	<game name="Breaking the Bank - GB Edition (World) (v1.1) (Aftermarket) (DNM Games)">
+		<description>Breaking the Bank - GB Edition (World) (v1.1) (Aftermarket) (DNM Games)</description>
+		<rom name="Breaking the Bank - GB Edition (World) (v1.1) (Aftermarket) (DNM Games).gb" size="262144" crc="9b71b843" md5="a620f7e09cfda325036160782a80cd74" sha1="5f6d5eb6b9437cf003e0a93bd30bb958b8bd2d3a" status="none" />
 	</game>
 	<game name="Buddy Book Battle (World) (GB Showdown 2023) (Aftermarket) (Unl)">
 		<description>Buddy Book Battle (World) (GB Showdown 2023) (Aftermarket) (Unl)</description>
@@ -199,6 +207,10 @@
 		<description>Doki Doki Literature Club (World) (v2020-09-05) (Aftermarket) (GB Studio)</description>
 		<rom name="Doki Doki Literature Club (World) (v2020-09-05) (Aftermarket) (GB Studio).gb" size="131072" crc="7d3d46e7" md5="5079368781ea8f9aca3789495693a224" sha1="7dcf7a8db0c4cae6585a592717910e1e8b34623c" />
 	</game>
+	<game name="Dollynho - The Great Adventure (World) (En) (v20261117) (Aftermarket) (OpheliaEnigma)">
+		<description>Dollynho - The Great Adventure (World) (En) (v20261117) (Aftermarket) (OpheliaEnigma)</description>
+		<rom name="Dollynho - The Great Adventure (World) (En) (v20261117) (Aftermarket) (OpheliaEnigma).gb" size="131072" crc="252c659e" md5="56b44fcf8640e85b751e096cbfa1d2ab" sha1="7dc545f62e2c5386f937e14ee92625f0038bac08" status="none" />
+	</game>
 	<game name="DoodleRetro (World) (Aftermarket) (Unl)">
 		<description>DoodleRetro (World) (Aftermarket) (Unl)</description>
 		<rom name="DoodleRetro (World) (Aftermarket) (Unl).gb" size="32768" crc="d0df45c8" md5="ed9494dbfdbbaf29852336085f7d0602" sha1="c89b53b5c779b73050d099ba26933b9064c46da9" />
@@ -214,6 +226,18 @@
 	<game name="Double Dyad (World) (Aftermarket) (Bownly)">
 		<description>Double Dyad (World) (Aftermarket) (Bownly)</description>
 		<rom name="Double Dyad (World) (Aftermarket) (Bownly).gb" size="262144" crc="1842f719" md5="b802ae46439040cb346cdbfa8dc1cb65" sha1="779e31a8a0985870023f1b956c83b5881bab2ab6" status="none" />
+	</game>
+	<game name="Dovvee's ReQuest (World) (v1.0.0) (Aftermarket) (CritCorsac)">
+		<description>Dovvee's ReQuest (World) (v1.0.0) (Aftermarket) (CritCorsac)</description>
+		<rom name="Dovvee's ReQuest (World) (v1.0.0) (Aftermarket) (CritCorsac).gb" size="4194304" crc="1441da92" md5="161dab047a846b3c609d58b8b7a2e4e0" sha1="9a185ce9c799684dc59999d0c2239ffdf840074b" status="none" />
+	</game>
+	<game name="Dovvee's ReQuest (World) (v1.0.1) (Aftermarket) (CritCorsac)">
+		<description>Dovvee's ReQuest (World) (v1.0.1) (Aftermarket) (CritCorsac)</description>
+		<rom name="Dovvee's ReQuest (World) (v1.0.1) (Aftermarket) (CritCorsac).gb" size="4194304" crc="99869692" md5="ea1ea0dd59efb3501310e0e18306aaf7" sha1="e9b2ac092dcad1920e14500e5ead3996e03a95ad" status="none" />
+	</game>
+	<game name="Dovvee's ReQuest (World) (v1.0.2) (Aftermarket) (CritCorsac)">
+		<description>Dovvee's ReQuest (World) (v1.0.2) (Aftermarket) (CritCorsac)</description>
+		<rom name="Dovvee's ReQuest (World) (v1.0.2) (Aftermarket) (CritCorsac).gb" size="4194304" crc="752d9f0d" md5="4797457bedb15c2e7443f2456c031ae0" sha1="417b4815dd8275d21bffc3ada7aa74cf0811b970" status="none" />
 	</game>
 	<game name="Dragonslayer (World) (v1.3) (Aftermarket) (LazyDev)">
 		<description>Dragonslayer (World) (v1.3) (Aftermarket) (LazyDev)</description>
@@ -395,6 +419,10 @@
 		<description>Mommy Eat My Baby (World) (v1.4) (Aftermarket) (GB Studio) (Panlord)</description>
 		<rom name="Mommy Eat My Baby (World) (v1.4) (Aftermarket) (GB Studio) (Panlord).gb" size="262144" crc="c799d93b" md5="ec7cb42c6e4e2316cea1c6ccca369bd1" sha1="750ff3f98fc2d60228c86f0e2a47361af70e1ebc" status="none" />
 	</game>
+	<game name="Mortal Coil (World) (v1.0) (Aftermarket) (adrianusk)">
+		<description>Mortal Coil (World) (v1.0) (Aftermarket) (adrianusk)</description>
+		<rom name="Mortal Coil (World) (v1.0) (Aftermarket) (adrianusk).gb" size="32768" crc="aafa7686" md5="f9bba2eb6e79512dbf387cfb8a8f25ae" sha1="c8758167487e863a0070545fdb02e9191bf67c2b" status="none" />
+	</game>
 	<game name="Murder Mansion (World) (Aftermarket) (GB Studio)">
 		<description>Murder Mansion (World) (Aftermarket) (GB Studio)</description>
 		<rom name="Murder Mansion (World) (Aftermarket) (GB Studio).gb" size="1048576" crc="213fd097" md5="f3f2e788eb24b519295b72fc79fcad1d" sha1="f7f26ffdc3eed3a843bce94d6926bab00c933c51" />
@@ -458,6 +486,14 @@
 	<game name="Piranesian (World) (Demo) (GBComp25) (Aftermarket) (Timo)">
 		<description>Piranesian (World) (Demo) (GBComp25) (Aftermarket) (Timo)</description>
 		<rom name="Piranesian (World) (Demo) (GBComp25) (Aftermarket) (Timo).gb" size="262144" crc="9965e545" md5="8aefa7d86559ceded230275605df6f34" sha1="8f57a8f1a0d6612c19d40d119875b8cff86d3285" status="none" />
+	</game>
+	<game name="Pirate's Folly (World) (v0.9) (Aftermarket) (Spencer Churchill)">
+		<description>Pirate's Folly (World) (v0.9) (Aftermarket) (Spencer Churchill)</description>
+		<rom name="Pirate's Folly (World) (v0.9) (Aftermarket) (Spencer Churchill).gb" size="131072" crc="de29a541" md5="eb36805c200d71a69a13be7e4f0850fe" sha1="d338046ddec7dcb467f7fd112b511a15246d9f13" status="none" />
+	</game>
+	<game name="Piratekisser and the OLD GOLD (World) (GBJAM14) (Aftermarket) (Great Alex)">
+		<description>Piratekisser and the OLD GOLD (World) (GBJAM14) (Aftermarket) (Great Alex)</description>
+		<rom name="Piratekisser and the OLD GOLD (World) (GBJAM14) (Aftermarket) (Great Alex).gb" size="262144" crc="c5da8f1d" md5="7e66e45cda96f830f0c713afa9b6a783" sha1="d393b697d01d8a3c0098d656e4bb8a36aae7765c" status="none" />
 	</game>
 	<game name="PixPlus (World) (Aftermarket) (Bipedal Studios)">
 		<description>PixPlus (World) (Aftermarket) (Bipedal Studios)</description>
@@ -654,6 +690,10 @@
 	<game name="Welcome to Macintester (World) (GB Showdown '22) (Aftermarket) (sloopygoop)">
 		<description>Welcome to Macintester (World) (GB Showdown '22) (Aftermarket) (sloopygoop)</description>
 		<rom name="Welcome to Macintester (World) (GB Showdown '22) (Aftermarket) (sloopygoop).gb" size="262144" crc="5a5e14e0" md5="7b576ac2d2ddfa5d17be6d1900841b02" sha1="4242c6fd8ffa48775d4bb73f40da33a556a6d96b" status="none" />
+	</game>
+	<game name="Word-O (World) (v1.3) (Aftermarket) (32mbit)">
+		<description>Word-O (World) (v1.3) (Aftermarket) (32mbit)</description>
+		<rom name="Word-O (World) (v1.3) (Aftermarket) (32mbit).gb" size="32768" crc="53c82eac" md5="2863835c2f892c3b0f34b8591415178a" sha1="bc24450fb1d6ed52a99b025d3d4106a1def53b56" status="none" />
 	</game>
 	<game name="Wyrmhole (World) (GB Showdown '22) (Aftermarket) (quinnp)">
 		<description>Wyrmhole (World) (GB Showdown '22) (Aftermarket) (quinnp)</description>

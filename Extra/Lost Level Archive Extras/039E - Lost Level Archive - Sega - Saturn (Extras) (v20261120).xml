@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<id>039E</id>
+		<name>039E - Lost Level Archive - Sega - Saturn (Extras)</name>
+		<description>Sega - Saturn (Extras)</description>
+		<version>v20261120</version>
+		<author>televandalist</author>
+		<homepage>Lost Level Archive</homepage>
+		<url>https://www.github.com/televandalist/lost-level-archive</url>
+	</header>
+	<game name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure) - Box Art">
+		<description>Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure) - Box Art</description>
+		<rom name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure) - Box Art.png" size="3122381" crc="244d23ab" md5="bcaed1f30c70f2f110b37ac5e9fd3577" sha1="9ecdd0c8c1fea695a32c05426cdb673cdf73346f" status="none" />
+	</game>
+</datafile>

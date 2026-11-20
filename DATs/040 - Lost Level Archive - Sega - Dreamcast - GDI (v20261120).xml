@@ -5,7 +5,7 @@
 		<id>040</id>
 		<name>040 - Lost Level Archive - Sega - Dreamcast - GDI</name>
 		<description>Sega - Dreamcast - GDI</description>
-		<version>v20260804</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -303,6 +303,13 @@
 		<rom name="Sonic Adventure Tournament Disk (1999-08-10) (Prototype) (Track 02).raw" size="2147376" crc="1620e4e8" md5="ef62e7c19496ecbef1d5c755e37a152b" sha1="e50b6b0c2adb2752bc2ee0f9fbe486d6b81099ce" />
 		<rom name="Sonic Adventure Tournament Disk (1999-08-10) (Prototype) (Track 03).bin" size="1185760800" crc="b75aab61" md5="9702319e97135bef28e3f0019d261798" sha1="18de6a9a5ae499992139ac27366f184969006856" />
 		<rom name="Sonic Adventure Tournament Disk (1999-08-10) (Prototype).gdi" size="273" crc="cc56e94a" md5="970a80e8b6f892e6fa6e89557663bf01" sha1="4b1d67020ec949e427b4ebcbb388049e25042cec" />
+	</game>
+	<game name="Star Wars Trilogy Arcade (World) (v1.0.1) (Aftermarket) (toastedgreedo)">
+		<description>Star Wars Trilogy Arcade (World) (v1.0.1) (Aftermarket) (toastedgreedo)</description>
+		<rom name="Star Wars Trilogy Arcade (World) (v1.0.1) (Aftermarket) (toastedgreedo) (Track 01).bin" size="1058400" crc="89a21f0b" md5="0993f0706414ce1b246a59e1d7b548ee" sha1="c169579a77c191f4ef8279b07946ffe49eea9eda" status="none" />
+		<rom name="Star Wars Trilogy Arcade (World) (v1.0.1) (Aftermarket) (toastedgreedo) (Track 02).raw" size="1237152" crc="0ecfb684" md5="b7543cfbdf56cf0e0c684be7eacbbe32" sha1="a3b988b06aa284f4b707a92e8dd8b768e3d7e097" status="none" />
+		<rom name="Star Wars Trilogy Arcade (World) (v1.0.1) (Aftermarket) (toastedgreedo) (Track 03).bin" size="1185760800" crc="2c7df1b0" md5="0b4b4ddf6286c48af52e09b0a22647bd" sha1="4e84cdc29095496414c27c5da8ce3162d7522037" status="none" />
+		<rom name="Star Wars Trilogy Arcade (World) (v1.0.1) (Aftermarket) (toastedgreedo).gdi" size="324" crc="c03166ca" md5="6b46fa0761242e91f5b67ad3ff7510b0" sha1="2786d88f6b3ee3daac5ba100d57c8e2f0fbe6191" status="none" />
 	</game>
 	<game name="Ultimate Doom, The (World) (Aftermarket) (Unl)">
 		<description>Ultimate Doom, The (World) (Aftermarket) (Unl)</description>

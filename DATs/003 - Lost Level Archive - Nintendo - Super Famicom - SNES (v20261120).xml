@@ -5,7 +5,7 @@
 		<id>003</id>
 		<name>003 - Lost Level Archive - Nintendo - Super Famicom - SNES</name>
 		<description>Nintendo - Super Famicom - SNES</description>
-		<version>v20261007</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -29,6 +29,10 @@
 	<game name="Columns (Japan) (Aftermarket) (Unl)">
 		<description>Columns (Japan) (Aftermarket) (Unl)</description>
 		<rom name="Columns (Japan) (Aftermarket) (Unl).sfc" size="524288" crc="79bab93c" md5="9d67e9f5382cbcbcad063af5f422efca" sha1="4d28d27c06c8c46cfdbd1ff409fb820904e06f81" />
+	</game>
+	<game name="Find 87 (USA) (v2.0) (Aftermarket) (ditnera)">
+		<description>Find 87 (USA) (v2.0) (Aftermarket) (ditnera)</description>
+		<rom name="Find 87 (USA) (v2.0) (Aftermarket) (ditnera).sfc" size="262144" crc="797eb82b" md5="f374534b100b180cda7bcf0b3c4c3fd8" sha1="363876b5401a74a3eb9372dffdd0cf04ba96e4f3" status="none" />
 	</game>
 	<game name="Lost Vikings 2, The (USA) (Blizzard Arcade Collection)">
 		<description>Lost Vikings 2, The (USA) (Blizzard Arcade Collection)</description>

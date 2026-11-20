@@ -5,7 +5,7 @@
 		<id>001</id>
 		<name>001 - Lost Level Archive - Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>v20260922</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -45,6 +45,10 @@
 	<game name="Devi and Pii (Japan) (Mega Drive Mini 2) (En) (Unknown)">
 		<description>Devi and Pii (Japan) (Mega Drive Mini 2) (En) (Unknown).md</description>
 		<rom name="Devi and Pii (Japan) (Mega Drive Mini 2) (En) (Unknown).md" size="524288" crc="fbb6cf49" md5="f3094cbf13e6cf5219734ce4debff5c0" sha1="2ec9ff982a7d271ceb1d92d1c551208142ea477a" />
+	</game>
+	<game name="Fighting Street MD (World) (Aftermarket) (Covil Games)">
+		<description>Fighting Street MD (World) (Aftermarket) (Covil Games)</description>
+		<rom name="Fighting Street MD (World) (Aftermarket) (Covil Games).md" size="3932160" crc="27a03370" md5="05aad0435ade6b8031b5d6a00be5782b" sha1="833ba5d93b468dfff048ecdb4dd26349c4cdb0f4" status="none" />
 	</game>
 	<game name="Harry Potter (Russia) (Bootleg)">
 		<description>Harry Potter (Russia) (Bootleg)</description>

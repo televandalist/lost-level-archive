@@ -5,7 +5,7 @@
 		<id>071</id>
 		<name>071 - Lost Level Archive - Arduboy Inc. - Arduboy</name>
 		<description>Arduboy Inc. - Arduboy</description>
-		<version>v20260922</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -49,6 +49,10 @@
 	<game name="Lighthouse Rescue (World) (v1.1) (Frank Van De Ven)">
 		<description>Lighthouse Rescue (World) (v1.1) (Frank Van De Ven)</description>
 		<rom name="Lighthouse Rescue (World) (v1.1) (Frank Van De Ven).hex" size="78502" crc="8bee910a" md5="4f3c1577e8c2fb4fc5f689bfbd5ca305" sha1="2758f86823a4893093d76c2d8a68cbb28a5aa3fc" status="none" />
+	</game>
+	<game name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven)">
+		<description>Lighthouse Rescue (World) (v1.3) (Frank Van De Ven)</description>
+		<rom name="Lighthouse Rescue (World) (v1.3) (Frank Van De Ven).hex" size="78698" crc="ec9b991a" md5="80d40935da9a8bb3aa3ec36058f79670" sha1="f0ef6e5b512466fff99743c39158e20612bbdacf" status="none" />
 	</game>
 	<game name="Montana Solitaire (World) (FrankVanDeVen)">
 		<description>Montana Solitaire (World) (FrankVanDeVen)</description>

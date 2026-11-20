@@ -5,7 +5,7 @@
 		<id>006</id>
 		<name>006 - Lost Level Archive - Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>v20260922</version>
+		<version>v20261120</version>
 		<author>tele</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -49,6 +49,10 @@
 	<game name="Blob Dash (World) (v2.0) (Aftermarket) (chocolate pancakes)">
 		<description>Blob Dash (World) (v2.0) (Aftermarket) (chocolate pancakes)</description>
 		<rom name="Blob Dash (World) (v2.0) (Aftermarket) (chocolate pancakes).gbc" size="262144" crc="bd75735c" md5="1c30bd2677fe2200aa5c46792bb06b68" sha1="54dc20a5ee3da24f374aeb71da9ecc3917a57ce6" status="none" />
+	</game>
+	<game name="Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes)">
+		<description>Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes)</description>
+		<rom name="Blob Dash (World) (v2.1) (Aftermarket) (chocolate pancakes).gbc" size="262144" crc="974f7790" md5="eb235b01ab02463a92e2080d7addf7d9" sha1="9d1f95ec5c4682925aaaf5dc213a84fea308c50f" status="none" />
 	</game>
 	<game name="Bop It! (World) (v20251225) (Aftermarket) (Rob51Design)">
 		<description>Bop It! (World) (v20251225) (Aftermarket) (Rob51Design)</description>
@@ -634,6 +638,10 @@
 		<description>Tad-Bubble! (World) (v0.4.0) (Aftermarket) (GB Studio) (Gapucho)</description>
 		<rom name="Tad-Bubble! (World) (v0.4.0) (Aftermarket) (GB Studio) (Gapucho).gbc" size="524288" crc="11508b9b" md5="b7aefdf2d4238057e2e983a55298efd2" sha1="902009372112af4f5aa0c1c1c9dc931518b8abbf" status="none" />
 	</game>
+	<game name="Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret)">
+		<description>Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret)</description>
+		<rom name="Taiyaki Fabulous Test Kitchen (World) (v1.0.2) (Aftermarket) (objetdiscret).gbc" size="2097152" crc="b664e55c" md5="6beb659cc4e833960cbf680bc7bafe00" sha1="77bdb273442707f363fd1eebb02456ffd227622b" status="none" />
+	</game>
 	<game name="Tinkercore (World) (v3.0) (Aftermarket) (GB Studio)">
 		<description>Tinkercore (World) (v3.0) (Aftermarket) (GB Studio)</description>
 		<rom name="Tinkercore (World) (v3.0) (Aftermarket) (GB Studio).gb" size="1048576" crc="63ed1aa8" md5="62d44a3e02aab1328158b3d197ddd2ba" sha1="e3deb89b6e400f35e36b8edd483a4b9aed114da1" />
@@ -654,6 +662,10 @@
 		<description>TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV)</description>
 		<rom name="TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV).gbc" size="524288" crc="146fa781" md5="1a3ddd2e8430ee7f754196f6b5202432" sha1="7d6c0b2fa6a211d1a9e3e41edeb3b9c921c4ceb3" status="none" />
 	</game>
+	<game name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)">
+		<description>Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)</description>
+		<rom name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca).gbc" size="524288" crc="09225752" md5="d715542e5f6f00884154d0fb8cbc9cb4" sha1="5046b1a1a2f14242d8edd990311ada1ee9e4757b" status="none" />
+	</game>
 	<game name="U R TOAST (World) (v20260517) (Aftermarket) (howdy riceball)">
 		<description>U R TOAST (World) (v20260517) (Aftermarket) (howdy riceball)</description>
 		<rom name="U R TOAST (World) (v20260517) (Aftermarket) (howdy riceball).gbc" size="262144" crc="fb992a88" md5="3f97b112be0a5cbe483df3bc14ded2ab" sha1="1fe8fdafc5f9e68f170861beff18951bd9bb76c9" status="none" />
@@ -665,6 +677,10 @@
 	<game name="Undertale GBC (World) (v9.1.0) (Aftermarket) (Aki)">
 		<description>Undertale GBC (World) (v9.1.0) (Aftermarket) (Aki)</description>
 		<rom name="Undertale GBC (World) (v9.1.0) (Aftermarket) (Aki).gbc" size="2097152" crc="6ebd8ee6" md5="55d7672e6b2819f87eaf27714ff87294" sha1="8791da2aea9b69c574e272c59d52c227b5a382e9" status="none" />
+	</game>
+	<game name="Volvy's Adventure - DX (World) (Proto)">
+		<description>Volvy's Adventure - DX (World) (Proto)</description>
+		<rom name="Volvy's Adventure - DX (World) (Proto).gbc" size="524288" crc="d18fdfed" md5="03c0e4090b71735a9b629e0d5ac6dd1b" sha1="e3391178094a144ffa90d6e15b137e8490baf2ca" status="none" />
 	</game>
 	<game name="Wicked Wiles (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)">
 		<description>Wicked Wiles (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)</description>
@@ -685,5 +701,9 @@
 	<game name="Yume Tenshi (World) (v.7.4.3) (Aftermarket) (g0refreak)">
 		<description>Yume Tenshi (World) (v.7.4.3) (Aftermarket) (g0refreak)</description>
 		<rom name="Yume Tenshi (World) (v.7.4.3) (Aftermarket) (g0refreak).gbc" size="4194304" crc="521109d4" md5="ec2544c37e506602eeacceaa2f7c843c" sha1="18e24d86c99b04224cdc0fa3c2ff8225eb72cbe4" status="none" />
+	</game>
+	<game name="Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (MxAshlynn)">
+		<description>Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (MxAshlynn)</description>
+		<rom name="Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (MxAshlynn).gbc" size="2097152" crc="0ebd50fe" md5="9e679016b9d0e1e5a5039343b36a0a4d" sha1="59dd1d43576c56c8843df2307a5c2ae0ec5331f7" status="none" />
 	</game>
 </datafile>

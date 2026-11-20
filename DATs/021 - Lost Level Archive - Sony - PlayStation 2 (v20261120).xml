@@ -5,7 +5,7 @@
 		<id>021</id>
 		<name>021 - Lost Level Archive - Sony - PlayStation 2</name>
 		<description>Sony - PlayStation 2</description>
-		<version>v20260925</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -224,9 +224,17 @@
 		<description>Resident Evil - Code - Veronica X (USA) (Pt) (v1.5) (Gledson999)</description>
 		<rom name="Resident Evil - Code - Veronica X (USA) (Pt) (v1.5) (Gledson999).iso" size="1887668224" crc="d8b3f8a1" md5="320ee498f25001a70f612cfa95e8b7e5" sha1="fa303907abdd399b0bdc8dec0d6839ba62035ab3" status="none" />
 	</game>
+	<game name="Resident Evil - Code - Veronica X (USA) (Ru) (v2.0) (Team Raccoon,BROSKO)">
+		<description>Resident Evil - Code - Veronica X (USA) (Ru) (v2.0) (Team Raccoon,BROSKO)</description>
+		<rom name="Resident Evil - Code - Veronica X (USA) (Ru) (v2.0) (Team Raccoon,BROSKO).iso" size="2464514048" crc="91e4f81a" md5="8b7f25931d5bb324e0ecca141192d114" sha1="4e98e4b5391aac39298fadd46a940eff105611c1" status="none" />
+	</game>
 	<game name="Resident Evil 4 - A Nightmare of Evil (v1.0) (hobi gamez)">
 		<description>Resident Evil 4 - A Nightmare of Evil (v1.0) (hobi gamez)</description>
 		<rom name="Resident Evil 4 - A Nightmare of Evil (v1.0) (hobi gamez).iso" size="3248128000" crc="ce3ba0db" md5="dd354755f0e0de26ffdda69b53ceb68f" sha1="d50735da91be822b358e82b878c305b06b01a9af" status="none" />
+	</game>
+	<game name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)">
+		<description>Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)</description>
+		<rom name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez).iso" size="4570284032" crc="ff5b70ff" md5="6928cdd99105ba4aeed5a907c0e9ce94" sha1="ecd4d6f22d6c502d751229b7a8d882b7d032c839" status="none" />
 	</game>
 	<game name="Resident Evil 4 - The Xfile Edition (v1.0) (Closep Up)">
 		<description>Resident Evil 4 - The Xfile Edition (v1.0) (Closep Up)</description>
@@ -340,6 +348,10 @@
 	<game name="World Soccer Winning Eleven 10 - Bomba Patch (v4.1) (GeoMatrix)">
 		<description>World Soccer Winning Eleven 10 - Bomba Patch (v4.1) (GeoMatrix)</description>
 		<rom name="World Soccer Winning Eleven 10 - Bomba Patch (v4.1) (GeoMatrix).iso" size="1733591040" crc="abda9016" md5="0ba3d32528426738b724f2f5a3a21671" sha1="9c3a412bf45f4d6a331f125a3c91f86bf940d334" />
+	</game>
+	<game name="Xenosaga Episode I - Der Wille zur Macht (USA) (Es) (v1.0) (JinK)">
+		<description>Xenosaga Episode I - Der Wille zur Macht (USA) (Es) (v1.0) (JinK)</description>
+		<rom name="Xenosaga Episode I - Der Wille zur Macht (USA) (Es) (v1.0) (JinK).iso" size="8468299776" crc="dc0823b1" md5="533fdc47ae33d9664883780086a79225" sha1="00b3d936498b8cd69ef63602616591c82d85cdf6" status="none" />
 	</game>
 	<game name="Xump - The Final Run (USA) (v1.10) (Aftermarket) (Retroguru)">
 		<description>Xump - The Final Run (USA) (v1.10) (Aftermarket) (Retroguru)</description>

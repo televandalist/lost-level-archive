@@ -5,7 +5,7 @@
 		<id>072</id>
 		<name>072 - Lost Level Archive - WASM-4</name>
 		<description>WASM-4</description>
-		<version>v20260928</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -14,9 +14,17 @@
 		<description>2048 (World) (Peter Hellberg)</description>
 		<rom name="2048 (World) (Peter Hellberg).wasm" size="12469" crc="4945CB9D" md5="F1582D662A6B80FB6ACFC78B87CA889C" sha1="921D3DCB9213B234E68BEA7E8EFA328272A6CAE2"/>
 	</game>
+	<game name="Annoying Robots (World) (v1.0) (World) (Shimon Ulewicz)">
+		<description>Annoying Robots (World) (v1.0) (World) (Shimon Ulewicz)</description>
+		<rom name="Annoying Robots (World) (v1.0) (World) (Shimon Ulewicz).wasm" size="18398" crc="d52b9ef2" md5="440cbe346ea32d0e333a9f4d1be25d24" sha1="ddf50479f8e2cee86e65fca9a3c0028bf27ab27b" status="none" />
+	</game>
 	<game name="Antcopter (World) (Eduwardo Bart)">
 		<description>Antcopter (World) (Eduwardo Bart)</description>
 		<rom name="Antcopter (World) (Eduwardo Bart).wasm" size="33454" crc="5D29E063" md5="F4D55CBCB51B2C11010B7999FD913CEC" Sha1="1B95AE06E93E99065242D6951A5C7C1960468A0B"/>
+	</game>
+	<game name="Apple Game (World) (v1.0) (João Gabriel de Campos Nassar)">
+		<description>Apple Game (World) (v1.0) (João Gabriel de Campos Nassar)</description>
+		<rom name="Apple Game (World) (v1.0) (João Gabriel de Campos Nassar).wasm" size="4896" crc="5fdcfcea" md5="b2e4903c5720a506600296d7d8ea63fa" sha1="25677b657970ea98e93621b4059f457f8439809e" status="none" />
 	</game>
 	<game name="Assemblio (World) (Proto) (Phillip Luhmann)">
 		<description>Assemblio (World) (Proto) (Phillip Luhmann)</description>
@@ -50,6 +58,10 @@
 		<description>Comic-Sans (World) (Eduardo Minholi, Nuno Abilio)</description>
 		<rom name="Comic-Sans (World) (Eduardo Minholi, Nuno Abilio).wasm" size="33084" crc="647138d7" md5="a15d84ac06f9f1bbbb44b8b72ad7e8f3" sha1="9b2a4f3792e67f1968db0f3feb05073eb2cfd1c0" status="none" />
 	</game>
+	<game name="Cosmic Hopper (World) (v1.0) (Bernardo Wilchen de Oliveira)">
+		<description>Cosmic Hopper (World) (v1.0) (Bernardo Wilchen de Oliveira)</description>
+		<rom name="Cosmic Hopper (World) (v1.0) (Bernardo Wilchen de Oliveira).wasm" size="4381" crc="4dd02a35" md5="c064b0e4994ca175242c13d09aea96c5" sha1="298f86b06ed91ad377bcb54e622dc8aec2744c6f" status="none" />
+	</game>
 	<game name="Cosmic InW4ders (World) (Pierro)">
 		<description>Cosmic InW4ders (World) (Pierro)</description>
 		<rom name="Cosmic InW4ders (World) (Pierro).wasm" size="33389" crc="9c28d543" md5="a0e00dcae44cb08440c7217b6a060145" sha1="4dc0a6eb0ee3120cf0d8a3f6fc9846014584d022" status="none" />
@@ -77,6 +89,10 @@
 	<game name="Don't Smash into Obstacles (World) (Proto) (Mateusz Czarnecki)">
 		<description>Don't Smash into Obstacles (World) (Proto) (Mateusz Czarnecki)</description>
 		<rom name="Don't Smash into Obstacles (World) (Proto) (Mateusz Czarnecki).wasm" size="3504" crc="AEAA9D93" md5="444255185EB652C852A57F4758D1086C" Sha1="47050F7EA23B87C29E9970B8A5F8E044656F37FC"/>
+	</game>
+	<game name="Dragon Poker Draw (World) (v1.0) (LoneGrayWolf2000)">
+		<description>Dragon Poker Draw (World) (v1.0) (LoneGrayWolf2000)</description>
+		<rom name="Dragon Poker Draw (World) (v1.0) (LoneGrayWolf2000).wasm" size="10367" crc="205658f6" md5="bf5f2f0a4a10f90f896301096e79ddd0" sha1="9792a6315eec87f2859fcdd4042dc75af52854a2" status="none" />
 	</game>
 	<game name="Duck Maze (World) (Julia Marques Sanches)">
 		<description>Duck Maze (World) (Julia Marques Sanches)</description>
@@ -130,6 +146,10 @@
 		<description>Formula 1 (World) (Davy Willems)</description>
 		<rom name="Formula 1 (World) (Davy Willems).wasm" size="8134" crc="2b7ec786" md5="ce4b848f23f04cb456c6b5d633cff0c1" sha1="dec32bcbf86809745439185c7ce11fcaa75b7cff" status="none" />
 	</game>
+	<game name="Full Steam Ahead to the Rescue (World) (v1.0) (lluq)">
+		<description>Full Steam Ahead to the Rescue (World) (v1.0) (lluq)</description>
+		<rom name="Full Steam Ahead to the Rescue (World) (v1.0) (lluq).wasm" size="5986" crc="1b388865" md5="7062fc32f7374fb3fcf7ff538ee77675" sha1="699175898da1d95d608cbda774083f570f4248da" status="none" />
+	</game>
 	<game name="Future Avoid (World) (Proto) (Joakim Hentula)">
 		<description>Future Avoid (World) (Proto) (Joakim Hentula)</description>
 		<rom name="Future Avoid (World) (Proto) (Joakim Hentula).wasm" size="51637" crc="F7856AD6" md5="6ED7BF2107F26D9D9027EADD4EF16854" Sha1="E4CC494BE1FABE730D47E78A8582E02DDF8B6C1E"/>
@@ -182,6 +202,10 @@
 		<description>Journey to Entorus (World) (v1.1) (Marcus Ramse)</description>
 		<rom name="Journey to Entorus (World) (v1.1) (Marcus Ramse).wasm" size="55973" crc="7B211FA8" md5="0B01CF784F95C390ACA5E690BEE8118A" Sha1="5868D709C8D4DFD4DC4407ABE1204E4E34499984"/>
 	</game>
+	<game name="Journey to the Steam Planet (World) (v1.0) (Zero Sugar Added Jam) (QuaternionWake)">
+		<description>Journey to the Steam Planet (World) (v1.0) (Zero Sugar Added Jam) (QuaternionWake)</description>
+		<rom name="Journey to the Steam Planet (World) (v1.0) (Zero Sugar Added Jam) (QuaternionWake).wasm" size="64118" crc="0c96374e" md5="5a3dfba42d9c465c7e8a427023bab300" sha1="9a7d08b9662035c01084ef0598d3eddba2f3c059" status="none" />
+	</game>
 	<game name="Jump 'n' Shoot (World) (Matheus Foltran Consonni)">
 		<description>Jump 'n' Shoot (World) (Matheus Foltran Consonni)</description>
 		<rom name="Jump 'n' Shoot (World) (Matheus Foltran Consonni).wasm" size="8892" crc="4a0c892a" md5="33a3220e392269c113aa92dc7906ccbc" sha1="80080e40fa8d90be42026ebfecae3b021756b7f3" status="none" />
@@ -198,6 +222,10 @@
 		<description>Lake Shooter (World) (Jimmy Cartrette)</description>
 		<rom name="Lake Shooter (World) (Jimmy Cartrette).wasm" size="14078" crc="9f37210e" md5="083c3ef99d6f565188e786269923f533" sha1="d590522fc8b898d5c7425d12ee66982835f47fcd" />
 	</game>
+	<game name="Last Train Home (World) (v1.0) (Zero Sugar Added Jam) (Reuben Dunnington)">
+		<description>Last Train Home (World) (v1.0) (Zero Sugar Added Jam) (Reuben Dunnington)</description>
+		<rom name="Last Train Home (World) (v1.0) (Zero Sugar Added Jam) (Reuben Dunnington).wasm" size="26352" crc="d6cef637" md5="862722ec78a2da65432fe6027f276f8d" sha1="391db40b67fba6d4670cb3b013f2396c60d212f1" status="none" />
+	</game>
 	<game name="Legend of GEML, The - Awakening (World) (Robby Zampino,Ethan Hunter)">
 		<description>Legend of GEML, The - Awakening (World) (Robby Zampino,Ethan Hunter)</description>
 		<rom name="Legend of GEML, The - Awakening (World) (Robby Zampino,Ethan Hunter).wasm" size="46741" crc="628642F9" md5="7E372D919D84E94F14C71222F1F372F2" Sha1="57B969A90645ED2C6AA6138C5391950601031035"/>
@@ -209,6 +237,10 @@
 	<game name="Lingword (World) (Jonathan Derque)">
 		<description>Lingword (World) (Jonathan Derque)</description>
 		<rom name="Lingword (World) (Jonathan Derque).wasm" size="40498" crc="ED38110E" md5="ECF202C3FEA60D1B645D37462245E315" Sha1="553B20552B03E2A7023C8B6ABF32A17FB23B27F0"/>
+	</game>
+	<game name="Mandelbrot (World) (v1.0) (LukeGrahamLandry)">
+		<description>Mandelbrot (World) (v1.0) (LukeGrahamLandry)</description>
+		<rom name="Mandelbrot (World) (v1.0) (LukeGrahamLandry).wasm" size="4036" crc="f2ec761c" md5="76ccba3bb5cc0be5fd116807c25b2bac" sha1="f655900d72de5673befb604058beff8b8a49a305" status="none" />
 	</game>
 	<game name="Match3 (World) (Ben Smith)">
 		<description>Match3 (World) (Ben Smith)</description>
@@ -230,9 +262,13 @@
 		<description>Mazethingie (World) (Davy Willems)</description>
 		<rom name="Mazethingie (World) (Davy Willems).wasm" size="3226" crc="1a08cf0f" md5="35c7030f33a42b0aa1e55b8a98cab632" sha1="e14cd5a2f374a81b394e6eb885626cd5bb6d7932" status="none" />
 	</game>
-	<game name="Melancholy - cart 0 (World) (De-Alchmst)">
-		<description>Melancholy - cart 0 (World) (De-Alchmst)</description>
-		<rom name="Melancholy - cart 0 (World) (De-Alchmst).wasm" size="59614" crc="38e9ac04" md5="8afba0799351d89747e5a807ebd373fe" sha1="1d82e2b266aa93b03bc435b6391642f1b2a5c763" status="none" />
+	<game name="Melancholy - Cart 0 (World) (De-Alchmst)">
+		<description>Melancholy - Cart 0 (World) (De-Alchmst)</description>
+		<rom name="Melancholy - Cart 0 (World) (De-Alchmst).wasm" size="59614" crc="38e9ac04" md5="8afba0799351d89747e5a807ebd373fe" sha1="1d82e2b266aa93b03bc435b6391642f1b2a5c763" status="none" />
+	</game>
+	<game name="Melancholy - Cart 3 (World) (v1.0) (De-Alchmst)">
+		<description>Melancholy - Cart 3 (World) (v1.0) (De-Alchmst)</description>
+		<rom name="Melancholy - Cart 3 (World) (v1.0) (De-Alchmst).wasm" size="22111" crc="b9ace0a7" md5="31df8a324da04470c1d515ff6f730bb6" sha1="85e3eaefd87aa230bce1bedd68961bbc28398a4f" status="none" />
 	</game>
 	<game name="Meteoroids (World) (v0.3) (Jeremy Zeiber)">
 		<description>Meteoroids (World) (v0.3) (Jeremy Zeiber)</description>
@@ -278,9 +314,17 @@
 		<description>Minigolf (World) (v0.2.5) (Lomikron)</description>
 		<rom name="Minigolf (World) (v0.2.5) (Lomikron).wasm" size="28553" crc="674799A9" md5="D7B509D435D9699F12744E615254A2C4" Sha1="039B534C9D298DEA8E60830EC493BEABAAC6A918"/>
 	</game>
+	<game name="Nair Demake (World) (v1.0) (MiguelGSS)">
+		<description>Nair Demake (World) (v1.0) (MiguelGSS)</description>
+		<rom name="Nair Demake (World) (v1.0) (MiguelGSS).wasm" size="20423" crc="8eed9f01" md5="ace63b74e2256d4ab403a58efdca4d1c" sha1="10b6d8dffe02f66800231a8d1637dfb1bbd84e87" status="none" />
+	</game>
 	<game name="Ninja vs Knights (World) (v1.0.1) (Mr.Rafael)">
 		<description>Ninja vs Knights (World) (v1.0.1) (Mr.Rafael)</description>
 		<rom name="Ninja vs Knights (World) (v1.0.1) (Mr.Rafael).wasm" size="59424" crc="9DE9B738" md5="5921F8B9BB63024BD3145172806D2498" Sha1="8A6E1B3375415F09874E149B20891603B31F4701"/>
+	</game>
+	<game name="Number Slide (World) (v1.0) (G. Waterkemper, J. Souza)">
+		<description>Number Slide (World) (v1.0) (G. Waterkemper, J. Souza)</description>
+		<rom name="Number Slide (World) (v1.0) (G. Waterkemper, J. Souza).wasm" size="31020" crc="e0af8ccf" md5="4ddbe0a795a3a3ce54999623e1b5de2a" sha1="500f3fbeed747465302d05438ed03812104ee078" status="none" />
 	</game>
 	<game name="One Slime Army (World) (v1.3.0) (Isaiah Billingsley)">
 		<description>One Slime Army (World) (v1.3.0) (Isaiah Billingsley)</description>

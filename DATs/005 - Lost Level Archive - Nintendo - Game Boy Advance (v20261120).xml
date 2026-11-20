@@ -5,7 +5,7 @@
 		<id>005</id>
 		<name>005 - Lost Level Archive - Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>v20260922</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -74,6 +74,10 @@
 		<description>Crypt Sweeper (World) (v20251214) (Aftermarket) (Pocket Pulp)</description>
 		<rom name="Crypt Sweeper (World) (v20251214) (Aftermarket) (Pocket Pulp).gba" size="4194304" crc="c6208b59" md5="7124c4ba52dfe5684579f343954274e3" sha1="6b08d517aa814dbb547d99e2d245ae5f425e63ef" status="none" />
 	</game>
+	<game name="Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square)">
+		<description>Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square)</description>
+		<rom name="Dare to Doku (World) (GBA Jam 2026) (Aftermarket) (Dare To Square).gba" size="2136888" crc="88f7027e" md5="f9e81e310092b55d078fc897cb6afad0" sha1="911105b5ce276c1266a601aac3681bb06add4a95" status="none" />
+	</game>
 	<game name="Dark Eden (Unknown) (Prototype)">
 		<description>Dark Eden (Unknown) (Prototype)</description>
 		<rom name="Dark Eden (Unknown) (Prototype).gba" size="1361276" crc="9CF479D2" md5="50E9DBC3731383D6452584BFAD42297D" sha1="DF70DB3A44117AF3C744388AA17819ED8017E1D2"/>
@@ -137,6 +141,10 @@
 	<game name="Hajimete no Orusuban (Japan) (En - Voice-Spc) (Fan Port) (Unl)">
 		<description>Hajimete no Orusuban (Japan) (En - Voice-Spc) (Fan Port) (Unl)</description>
 		<rom name="Hajimete no Orusuban (Japan) (En - Voice-Spc) (Fan Port) (Unl).gba" size="31883264" crc="faede331" md5="733e79630527629cbbe757b3e7f30a31" sha1="55ad1565fe49c05e7da50eb8e606b31cf3f86e26" />
+	</game>
+	<game name="Hammer Smasher (World) (v20241223) (Aftermarket) (Bump Dev)">
+		<description>Hammer Smasher (World) (v20241223) (Aftermarket) (Bump Dev)</description>
+		<rom name="Hammer Smasher (World) (v20241223) (Aftermarket) (Bump Dev).gba" size="267240" crc="ff5d0038" md5="fcf8e6d1a5758abbf8b893187d128a30" sha1="57cc174cf06b9e5a41b4be6b13cf73d1611676f8" status="none" />
 	</game>
 	<game name="Hollow Knight (World) (Beta 1) (Aftermarket) (Elvies)">
 		<description>Hollow Knight (World) (Beta 1) (Aftermarket) (Elvies)</description>
@@ -337,6 +345,10 @@
 	<game name="Sudoku Micro (World) (Aftermarket) (Unl)">
 		<description>Sudoku Micro (World) (Aftermarket) (Unl)</description>
 		<rom name="Sudoku Micro (World) (Aftermarket) (Unl).gba" size="1590116" crc="b88795ac" md5="f8931a1a9a842de8e11e39223350af60" sha1="d15a759a6673f8b6ffe7ec95c170bbc7e85ee07b" />
+	</game>
+	<game name="Suika (World) (Aftermarket) (NugKnows)">
+		<description>Suika (World) (Aftermarket) (NugKnows)</description>
+		<rom name="Suika (World) (Aftermarket) (NugKnows).gba" size="65536" crc="f64de0f8" md5="ec2d1418fb94e9566af9c7d61f11ffe4" sha1="5cba856e07944697e21882ebe932ccb74a8e8c30" status="none" />
 	</game>
 	<game name="Super Block Jump (World) (v1.13a) (Aftermarket) (Unl)">
 		<description>Super Block Jump (World) (v1.13a) (Aftermarket) (Unl)</description>

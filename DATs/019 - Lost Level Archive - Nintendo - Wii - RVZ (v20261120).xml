@@ -5,7 +5,7 @@
 		<id>019</id>
 		<name>019 - Lost Level Archive - Nintendo - Wii - RVZ</name>
 		<description>Nintendo - Wii - RVZ</description>
-		<version>v20260928</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -14,6 +14,10 @@
 	<game name="Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho)">
 		<description>Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho)</description>
 		<rom name="Arc Rise Fantasia (USA) (Undub) (v1.2) (swosho).rvz" size="3541548836" crc="61b46822" md5="84dc1bfe10f4157705a3c3d68bb4a729" sha1="c92177f67361c59840d78f3dc2c9832d902fc231" status="none" />
+	</game>
+	<game name="Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan) (En) (v0.95) (TopCatHack)">
+		<description>Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan) (En) (v0.95) (TopCatHack)</description>
+		<rom name="Dragon Quest 25-shuunen Kinen - Famicom &amp; Super Famicom Dragon Quest I-II-III (Japan) (En) (v0.95) (TopCatHack).rvz" size="669939744" crc="0686318f" md5="54e1da27136afe19dd3cca946c3ddfc8" sha1="2586c1d68a09afe6913070d0b00e51e02dcb7a24" status="none" />
 	</game>
 	<game name="Fragile Dreams - Farewell Ruins of the Moon (USA) (Pt-Br) (v1.0) (Projeto New Dreams)">
 		<description>Fragile Dreams - Farewell Ruins of the Moon (USA) (Pt-Br) (v1.0) (Projeto New Dreams)</description>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<id>039</id>
+		<name>039 - Lost Level Archive - Sega - Saturn (Legacy)</name>
+		<description>Sega - Saturn (Legacy)</description>
+		<version>v20261112</version>
+		<author>televandalist</author>
+		<homepage>Lost Level Archive</homepage>
+		<url>https://www.github.com/televandalist/lost-level-archive</url>
+	</header>
+	<game name="DeathMask (Japan) (En) (v0.2) (ShadowMask)">
+		<description>DeathMask (Japan) (En) (v0.2) (ShadowMask)</description>
+		<comment>Custom patches were made for it to be on RAPatches</comment>
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 1) (Track 1).bin" size="398929776" crc="a58f5962" md5="b0d15666ba80ed06768e39ba9966c5b3" sha1="6fd4fd07db13bfb2b54ec36df44532aeb01da370" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 1) (Track 2).bin" size="1764000" crc="82437320" md5="e03343a8c9f1853d8af2f154b67e2dac" sha1="8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 1).cue" size="272" crc="9ed3b37a" md5="ddd29b9be442e763df77809687a1d688" sha1="adf2061efeabe3d2991c8503fea5b39e9b30e051" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2) (Track 1).bin" size="510381648" crc="8206510f" md5="81eb0b4a57e79ae5f53e9c5a1b3b8ced" sha1="165a349ea7b35c9c4129c9a8b8d5b6fc988d64d0" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2) (Track 2).bin" size="1764000" crc="82437320" md5="e03343a8c9f1853d8af2f154b67e2dac" sha1="8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2).cue" size="272" crc="64a83b25" md5="c918fcc7b27d7d8fab96f2d28e19546b" sha1="dd8af1e50b4b0a8dc7b30815eeef16045a19fc8b" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 3) (Track 1).bin" size="466166400" crc="d70d83e7" md5="cf477129eaeef7ff5b528cc8a72721f7" sha1="788894483cd69dd322fd06a792fb569a1503f1b0" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 3) (Track 2).bin" size="1764000" crc="82437320" md5="e03343a8c9f1853d8af2f154b67e2dac" sha1="8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe" />
+		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 3).cue" size="272" crc="32814310" md5="2791f8eb72d251797ff9d06b22ac3c3c" sha1="8184fa23b64c5eadd721a97bd12a1aefcced9baa" />
+	</game>
+</datafile>

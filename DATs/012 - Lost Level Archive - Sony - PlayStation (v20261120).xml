@@ -5,7 +5,7 @@
 		<id>012</id>
 		<name>012 - Lost Level Archive - Sony - PlayStation</name>
 		<description>Sony - PlayStation</description>
-		<version>v20260718</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -81,6 +81,11 @@
 		<description>ClayFighter Extreme (Apr 4, 1997 prototype)</description>
 		<rom name="ClayFighter Extreme (v1997-04-10) (Proto).bin" size="24500784" crc="d33c4307" md5="be5f92381e0089846376c8a52dd7ca91" sha1="a7da2f17d9d95169445de41cdde2fd93dfbc4ef9" />
 		<rom name="ClayFighter Extreme (v1997-04-10) (Proto).cue" size="105" crc="f8372aa8" md5="14af16360de83e112a252f8cebe612a0" sha1="b126499810357764ae7497a4df784dce3b127448" />
+	</game>
+	<game name="CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai)">
+		<description>CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai)</description>
+		<rom name="CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai).bin" size="707248752" crc="948e0700" md5="7e638d898fd87004521154c333a4d04a" sha1="2d3b5a85299c0f5e9bda2b1ed473f6b5e7e3616b" status="none" />
+		<rom name="CTR - Lolo Racing GP2 and Pancho (LoloTheSamurai).cue" size="115" crc="057bcd76" md5="74ad5c729e02da8f0872570bf239bee7" sha1="2daf27e072ca5c7072d8a89b929f35e1bbcf690f" status="none" />
 	</game>
 	<game name="Dino Crisis 2 (USA) (Pt) (v1.0) (Nemesis Fandubs)">
 		<description>Dino Crisis 2 (USA) (Pt) (v1.0) (Nemesis Fandubs)</description>
@@ -284,38 +289,103 @@
 	</game>
 	<game name="PSXFunkin' (v0.12) (cuckydev)">
 		<description>PSXFunkin' (v0.12) (cuckydev)</description>
-		<rom name="PSXFunkin' (v0.12) (cuckydev).bin" size="437457888" crc="0651feee" md5="3be02c48ff35586eb30c36f93746c02b" sha1="183ce34542e123e125d2b14b27fd10733f4cabb6" />
-		<rom name="PSXFunkin' (v0.12) (cuckydev).cue" size="95" crc="5a4fffd0" md5="a71e0b8877a4db322973eda91ee8dfc2" sha1="71a16a27c897a3a425067d92a2a7bd6fffd15d73" />
+		<rom name="PSXFunkin' (v0.12) (cuckydev).bin" size="437457888" crc="0651feee" md5="3be02c48ff35586eb30c36f93746c02b" sha1="183ce34542e123e125d2b14b27fd10733f4cabb6" status="none" />
+		<rom name="PSXFunkin' (v0.12) (cuckydev).cue" size="95" crc="5a4fffd0" md5="a71e0b8877a4db322973eda91ee8dfc2" sha1="71a16a27c897a3a425067d92a2a7bd6fffd15d73" status="none" />
+	</game>
+	<game name="PSXFunkin' - Alex the Artic Funk (v1.3) (CatOnVenus)">
+		<description>PSXFunkin' - Alex the Artic Funk (v1.3) (CatOnVenus)</description>
+		<rom name="PSXFunkin' - Alex the Artic Funk (v1.3) (CatOnVenus).bin" size="499590672" crc="1b2b8dd5" md5="526aa96d7f7f13de0910f6284030566f" sha1="79861388e712b0a0bd42b8eb2c20374766b60bea" status="none" />
+		<rom name="PSXFunkin' - Alex the Artic Funk (v1.3) (CatOnVenus).cue" size="118" crc="05b62e35" md5="51351327093c909d0a246be762fc005b" sha1="976a2cada98a968581ae65b955f5f254bc4f2925" status="none" />
+	</game>
+	<game name="PSXFunkin' - Amogus Over Week 1 (v20220130) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Amogus Over Week 1 (v20220130) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Amogus Over Week 1 (v20220130) (UNSTOP4BLE).bin" size="53293968" crc="b8c232c3" md5="e18df7210198b33ccc9435e3774d6ab8" sha1="5dbe8dd50067d6caa8a367ba0f39d75d440b8ae9" status="none" />
+		<rom name="PSXFunkin' - Amogus Over Week 1 (v20220130) (UNSTOP4BLE).cue" size="122" crc="7aa4a671" md5="a73a3719682ec18c65155315044def78" sha1="b6a9df7326703d1ea2a6b2a3d5c4b53eb094b1f3" status="none" />
 	</game>
 	<game name="PSXFunkin' - B Sides (v1.3) (zeriben)">
 		<description>PSXFunkin' - B Sides (v1.3) (zeriben)</description>
 		<rom name="PSXFunkin' - B Sides (v1.3) (zeriben).bin" size="259225680" crc="88b2f5c8" md5="ff4e75fb795d4b6c546838c896c668b7" sha1="107ddfd57745e57b54d742610495dbf17f9442b0" status="none" />
 		<rom name="PSXFunkin' - B Sides (v1.3) (zeriben).cue" size="100" crc="5cad2c86" md5="09a08ca51682d3642800195d1d2a8030" sha1="599dbea8de4f8aefd76471d71e66948f7032d638" status="none" />
 	</game>
+	<game name="PSXFunkin' - Baldi's Basics in Funkin' (v20211109) (DreamcastNick)">
+		<description>PSXFunkin' - Baldi's Basics in Funkin' (v20211109) (DreamcastNick)</description>
+		<rom name="PSXFunkin' - Baldi's Basics in Funkin' (v20211109) (DreamcastNick).bin" size="110685120" crc="38914b00" md5="ec24574cd9cc89a4509a8fa574b5c5c4" sha1="2c1edd13abba747b80c76ab33ebbb29969867101" status="none" />
+		<rom name="PSXFunkin' - Baldi's Basics in Funkin' (v20211109) (DreamcastNick).cue" size="132" crc="32c65c76" md5="1753b2df49bca185d8ecdaa96b105186" sha1="aa2da662ad10e7d23f74726aa37cae40e40456cc" status="none" />
+	</game>
 	<game name="PSXFunkin' - Beach Brother (v20220405) (victor179)">
 		<description>PSXFunkin' - Beach Brother (v20220405) (victor179)</description>
 		<rom name="PSXFunkin' - Beach Brother (v20220405) (victor179).bin" size="121494912" crc="a846e7a0" md5="0f386626d9dad0fac7ca42294f88cd81" sha1="954120177cb9c2b7fa1e68c5482ddd6fce871ff8" status="none" />
 		<rom name="PSXFunkin' - Beach Brother (v20220405) (victor179).cue" size="116" crc="ec6259fc" md5="14effac43b88547d92762c2146273fb5" sha1="fbc1c158dead9f3c991c692ebdfd26c31a742c30" status="none" />
+	</game>
+	<game name="PSXFunkin' - Boogie-Man (v20220203) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Boogie-Man (v20220203) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Boogie-Man (v20220203) (UNSTOP4BLE).bin" size="45283056" crc="9a862e2e" md5="dabcd4ded8a840afbfa667926bbff65b" sha1="fc0ad9c0e72e5366bc56c4ae9a3cc5361635bb11" status="none" />
+		<rom name="PSXFunkin' - Boogie-Man (v20220203) (UNSTOP4BLE).cue" size="114" crc="90712840" md5="b5070dfc11ea521dbe6bd2bbb6346998" sha1="7ecf2a85a0c8be1f1a8b3edcc2dfa9c6976ee59a" status="none" />
+	</game>
+	<game name="PSXFunkin' - Chaos Nightmare (v20220609) (IgorSou30000)">
+		<description>PSXFunkin' - Chaos Nightmare (v20220609) (IgorSou30000)</description>
+		<rom name="PSXFunkin' - Chaos Nightmare (v20220609) (IgorSou30000).bin" size="58578912" crc="f529bb12" md5="a12a1cd1b1f6b3610ad909ef07107939" sha1="3271c217dfcb67cd30682dd2b263dd47bda70f9d" status="none" />
+		<rom name="PSXFunkin' - Chaos Nightmare (v20220609) (IgorSou30000).cue" size="121" crc="ff3d1d85" md5="3d6d864c8207318cf90d7029d4d6ac8a" sha1="0a8d519efbc87c2addc1a367be06f7b0fb8749f8" status="none" />
 	</game>
 	<game name="PSXFunkin' - CN Takeover (v20230616) (UNSTOP4BLE)">
 		<description>PSXFunkin' - CN Takeover (v20230616) (UNSTOP4BLE)</description>
 		<rom name="PSXFunkin' - CN Takeover (v20230616) (UNSTOP4BLE).bin" size="94696224" crc="4143d65d" md5="00cdef6ddd2e5cd795d305cdedba5094" sha1="14219937360d3d280a4562cf245858011898a7ca" status="none" />
 		<rom name="PSXFunkin' - CN Takeover (v20230616) (UNSTOP4BLE).cue" size="115" crc="a8787c3a" md5="9b56eb9b4a4b668cc10111d19dac403f" sha1="7aad53290b3d29796d6ab4bebbe4ab2453b2d29d" status="none" />
 	</game>
-	<game name="PSXFunkin' - D Sides (IgorSou30000)">
-		<description>PSXFunkin' - D Sides (IgorSou30000)</description>
-		<rom name="PSXFunkin' - D Sides (IgorSou30000).bin" size="198116016" crc="5ad810d7" md5="8ec103539a120462ab783ebc61a0b5b0" sha1="e26339f5d9b252c1676ab48b4e54ebdf9badc4a1" status="none" />
-		<rom name="PSXFunkin' - D Sides (IgorSou30000).cue" size="101" crc="7c1b2940" md5="d650ccb55157672f9608e1fd5af13700" sha1="56dedd2366a081f08abbf8dbdfa2898222b3819d" status="none" />
+	<game name="PSXFunkin' - Confronting Yourself (v1.1) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Confronting Yourself (v1.1) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Confronting Yourself (v1.1) (UNSTOP4BLE).bin" size="113928528" crc="55f449a4" md5="4501903880f2a1f5e4a2e0123025d70d" sha1="9275c16f9587925dffcd1a5006c1a4169acdef4d" status="none" />
+		<rom name="PSXFunkin' - Confronting Yourself (v1.1) (UNSTOP4BLE).cue" size="119" crc="3c141e69" md5="75a3c0c1d0e0dfe4e950a32fee54222a" sha1="e64ca174a231c982dd3be60764f2dfa0c2c855f6" status="none" />
 	</game>
-	<game name="PSXFunkin' - Friday Night Wumpin' Vs. Crash (Lord Scout)">
-		<description>PSXFunkin' - Friday Night Wumpin' Vs. Crash (Lord Scout)</description>
-		<rom name="PSXFunkin' - Friday Night Wumpin' Vs. Crash (Lord Scout).bin" size="81165168" crc="3200c7fe" md5="4e0560bced6c8086eaed8a856093f906" sha1="698c583dbd0cb40a665fbbda2f563dc01e8e3a2a" status="none" />
-		<rom name="PSXFunkin' - Friday Night Wumpin' Vs. Crash (Lord Scout).cue" size="122" crc="a51c5c7e" md5="887c985d15266e102f4c8b69fc010281" sha1="56377393a0970e3dec0c8fccfe371d9464810e00" status="none" />
+	<game name="PSXFunkin' - Cyber Sensation (v20220104) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Cyber Sensation (v20220104) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Cyber Sensation (v20220104) (UNSTOP4BLE).bin" size="82628112" crc="5c326e10" md5="9cadfe6affe35da81ac16bcb95a96406" sha1="17ce9f483957d59437cb5ddf8d3934462ad0c5c9" status="none" />
+		<rom name="PSXFunkin' - Cyber Sensation (v20220104) (UNSTOP4BLE).cue" size="119" crc="a95dc6c9" md5="a2be300112ec79806cfc408823d9ca53" sha1="6f11dbe75fc98d140d4c6b0e33f8d055e19ad6eb" status="none" />
+	</game>
+	<game name="PSXFunkin' - D Sides (v20211126) (IgorSou30000)">
+		<description>PSXFunkin' - D Sides (v20211126) (IgorSou30000)</description>
+		<rom name="PSXFunkin' - D Sides (v20211126) (IgorSou30000).bin" size="198116016" crc="5ad810d7" md5="8ec103539a120462ab783ebc61a0b5b0" sha1="e26339f5d9b252c1676ab48b4e54ebdf9badc4a1" status="none" />
+		<rom name="PSXFunkin' - D Sides (v20211126) (IgorSou30000).cue" size="113" crc="7286cc67" md5="014491d6ac38c3305617125106da1b8a" sha1="2b936da3026864219d131fa6a313762f2f30fa73" status="none" />
+	</game>
+	<game name="PSXFunkin' - Duo Pack - BF Ugh and Angrier Senpai (v0.9.2) (LordScout)">
+		<description>PSXFunkin' - Duo Pack - BF Ugh and Angrier Senpai (v0.9.2) (LordScout)</description>
+		<rom name="PSXFunkin' - Duo Pack - BF Ugh and Angrier Senpai (v0.9.2) (LordScout).bin" size="315673680" crc="b7d78573" md5="269f5fcaf5ea5ce94c4d24164221cdc4" sha1="ef7ebba83de5ca60b13bee32bd9fe7774fd877c9" status="none" />
+		<rom name="PSXFunkin' - Duo Pack - BF Ugh and Angrier Senpai (v0.9.2) (LordScout).cue" size="136" crc="3a72e459" md5="b1c443b1f7dcbf6cc591d6e7bdd026bc" sha1="6e213a1ffbbd1968be74a847fde32acea92539f4" status="none" />
+	</game>
+	<game name="PSXFunkin' - Friday Night Drownin' (v20211102) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Friday Night Drownin' (v20211102) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Friday Night Drownin' (v20211102) (UNSTOP4BLE).bin" size="52444896" crc="735d29da" md5="f855c8a1313a26a237ef4510921b76c6" sha1="c11a0eba2501b5bd37a3795ab763106ee8e98ded" status="none" />
+		<rom name="PSXFunkin' - Friday Night Drownin' (v20211102) (UNSTOP4BLE).cue" size="125" crc="a055b031" md5="eddd57478df41abee659a3e770ba5600" sha1="c7f260f0443b87349d84c31606466314de2bbf07" status="none" />
+	</game>
+	<game name="PSXFunkin' - Friday Night Wumpin' (v1.1.1) (Lord Scout)">
+		<description>PSXFunkin' - Friday Night Wumpin' (v1.1.1) (Lord Scout)</description>
+		<rom name="PSXFunkin' - Friday Night Wumpin' (v1.1.1) (Lord Scout).bin" size="81165168" crc="3200c7fe" md5="4e0560bced6c8086eaed8a856093f906" sha1="698c583dbd0cb40a665fbbda2f563dc01e8e3a2a" status="none" />
+		<rom name="PSXFunkin' - Friday Night Wumpin' (v1.1.1) (Lord Scout).cue" size="121" crc="d84e7398" md5="1bd8812bdacc6d6e9b978008bb079bba" sha1="e656e8d58d7f958ff12f26a9c93f865087f0c94d" status="none" />
+	</game>
+	<game name="PSXFunkin' - Funkin' Bad (v20260112) (IgorSou30000)">
+		<description>PSXFunkin' - Funkin' Bad (v20260112) (IgorSou30000)</description>
+		<rom name="PSXFunkin' - Funkin' Bad (v20260112) (IgorSou30000).bin" size="46637808" crc="7af3dcdf" md5="5a4663967254fc0b81ab50593ef68223" sha1="b0710808ba1dbc1a5b1a2856c9d7fa12a65742c8" status="none" />
+		<rom name="PSXFunkin' - Funkin' Bad (v20260112) (IgorSou30000).cue" size="117" crc="99225003" md5="b04452d4c79767d9032ceda5055f3635" sha1="47c42544228e303062cff50179aa69ca4c5a4e16" status="none" />
 	</game>
 	<game name="PSXFunkin' - Funktime Bunzo (v20220722) (UNSTOP4BLE)">
 		<description>PSXFunkin' - Funktime Bunzo (v20220722) (UNSTOP4BLE)</description>
 		<rom name="PSXFunkin' - Funktime Bunzo (v20220722) (UNSTOP4BLE).bin" size="46214448" crc="d6b4b7fc" md5="1a067c85ac69b7389b84cf85618b8194" sha1="35143280079a565d63e9767c043f59a3bb2d6282" status="none" />
 		<rom name="PSXFunkin' - Funktime Bunzo (v20220722) (UNSTOP4BLE).cue" size="118" crc="1d657714" md5="dc07797affb5cbd527956e49d2b095f2" sha1="c40c1076594b5f17946954eb3cc8d98ab7146f68" status="none" />
+	</game>
+	<game name="PSXFunkin' - Gambino Week (v20210831) (LordScout)">
+		<description>PSXFunkin' - Gambino Week (v20210831) (LordScout)</description>
+		<rom name="PSXFunkin' - Gambino Week (v20210831) (LordScout).bin" size="420711648" crc="3576532a" md5="7dac6f39c724e6b67eadb36b0fb37987" sha1="5c91dedc38144277522033a2fefbbd6417ed27be" status="none" />
+		<rom name="PSXFunkin' - Gambino Week (v20210831) (LordScout).cue" size="115" crc="f82480e2" md5="48f36d6f4fd33bc68f51d09c1bd0bac4" sha1="0cd9243fb1a39c2f6347960813214865589ce4ea" status="none" />
+	</game>
+	<game name="PSXFunkin' - GF.HX (v20220827) (IgorSou30000)">
+		<description>PSXFunkin' - GF.HX (v20220827) (IgorSou30000)</description>
+		<rom name="PSXFunkin' - GF.HX (v20220827) (IgorSou30000).bin" size="59811360" crc="83f7ea1c" md5="094e6346c084fc74c34990a64c022118" sha1="40549a81a86c83e19c26022c752d3e0a50c74344" status="none" />
+		<rom name="PSXFunkin' - GF.HX (v20220827) (IgorSou30000).cue" size="111" crc="0c00e071" md5="fa3e4de7ff7bb6a6ef77ca5d1910cf65" sha1="93bb7a0ac3b516d6dfb4fd875601f6e9ce61ffa3" status="none" />
+	</game>
+	<game name="PSXFunkin' - Loggo's Halloween DX (v20221223) (Tomscop)">
+		<description>PSXFunkin' - Loggo's Halloween DX (v20221223) (Tomscop)</description>
+		<rom name="PSXFunkin' - Loggo's Halloween DX (v20221223) (Tomscop).bin" size="68906544" crc="7e26e6e6" md5="cb26527f505ee892ec3f762815fd683a" sha1="7fdff5df58022d21a2330ef42d6bfe2b54ddf154" status="none" />
+		<rom name="PSXFunkin' - Loggo's Halloween DX (v20221223) (Tomscop).cue" size="121" crc="40ef056a" md5="9b5ab3213ad2cb4c76d366bec453c9ef" sha1="e9d169b13c89d9bd4c0f8cd7aec0a62cf7ae03df" status="none" />
 	</game>
 	<game name="PSXFunkin' - Lullaby Mod (v1.5) (DreamcastNick)">
 		<description>PSXFunkin' - Lullaby Mod (v1.5) (DreamcastNick)</description>
@@ -332,117 +402,177 @@
 		<rom name="PSXFunkin' - Neo (v2.0) (UNSTOP4BLE, IgorSou30000).bin" size="229178880" crc="eb831e71" md5="cd7ad8a834f7160d959122e133f4384a" sha1="bfad6a37ee2e941a95e2c9ba42bd44505d6e1741" status="none" />
 		<rom name="PSXFunkin' - Neo (v2.0) (UNSTOP4BLE, IgorSou30000).cue" size="116" crc="0bc0280f" md5="2c369c49a00a4a875ab87bacd05b72b7" sha1="98fcceb8419204432bc60998db9b306f0286fec5" status="none" />
 	</game>
-	<game name="PSXFunkin' - Pibby Corrupted (UNSTOP4BLE, IgorSou30000)">
-		<description>PSXFunkin' - Pibby Corrupted (UNSTOP4BLE, IgorSou30000)</description>
-		<rom name="PSXFunkin' - Pibby Corrupted (UNSTOP4BLE, IgorSou30000).bin" size="406672560" crc="c1ecae52" md5="77b01e90ac2d2f46f7d819ffe5cd655e" sha1="35ee66ca477c278e504e28d4e9ed37690807e1cf" status="none" />
-		<rom name="PSXFunkin' - Pibby Corrupted (UNSTOP4BLE, IgorSou30000).cue" size="121" crc="6ff845fd" md5="32d10fe5da1eab0b7debc2e174bb7a7d" sha1="cd7ebdb9094cec9c129a7d58e89d5e1e25c8b3eb" status="none" />
+	<game name="PSXFunkin' - Pibby Corrupted (v20220707) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Pibby Corrupted (v20220707) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Pibby Corrupted (v20220707) (UNSTOP4BLE).bin" size="406672560" crc="c1ecae52" md5="77b01e90ac2d2f46f7d819ffe5cd655e" sha1="35ee66ca477c278e504e28d4e9ed37690807e1cf" status="none" />
+		<rom name="PSXFunkin' - Pibby Corrupted (v20220707) (UNSTOP4BLE).cue" size="119" crc="82e6609f" md5="b4619e27111dfa21cce0f273f52df820" sha1="59aa838bc212de5065c8d4a6d1d0f00121cc4600" status="none" />
+	</game>
+	<game name="PSXFunkin' - PSX-Chara (v20220124) (victor179)">
+		<description>PSXFunkin' - PSX-Chara (v20220124) (victor179)</description>
+		<rom name="PSXFunkin' - PSX-Chara (v20220124) (victor179).bin" size="486130176" crc="3c6ddf7b" md5="90246c27e711b532d9c9108a502d075f" sha1="7f279b075b6495c3bc88d550463cd819f685e832" status="none" />
+		<rom name="PSXFunkin' - PSX-Chara (v20220124) (victor179).cue" size="112" crc="0ef4e131" md5="3bca3c016c571cee76f6dc8a3d63f2f8" sha1="2e9225b05cadb5287d99bdeea2179972b520759c" status="none" />
 	</game>
 	<game name="PSXFunkin' - PSXGarcello (v1.1) (IgorSou3000)">
 		<description>PSXFunkin' - PSXGarcello (v1.1) (IgorSou3000)</description>
 		<rom name="PSXFunkin' - PSXGarcello (v1.1) (IgorSou3000).bin" size="296264976" crc="4697b400" md5="028a10c97ddd50961afd0a3943c838ed" sha1="b421ca0d14cbda60d7dbcdfd245d1fedf33e6bc2" status="none" />
 		<rom name="PSXFunkin' - PSXGarcello (v1.1) (IgorSou3000).cue" size="111" crc="4270e672" md5="0045b1c443415077736d32d405d4e7e9" sha1="5783d25bb467d232be177654e4a0fe448747abc5" status="none" />
 	</game>
-	<game name="PSXFunkin' - Skeleton Bros (UNSTOP4BLE, IgorSou30000)">
-		<description>PSXFunkin' - Skeleton Bros (UNSTOP4BLE, IgorSou30000)</description>
-		<rom name="PSXFunkin' - Skeleton Bros (UNSTOP4BLE, IgorSou30000).bin" size="230493648" crc="000ed215" md5="d2156077fa6b7d7dfdfc64319c5bf91b" sha1="cc5de605879bf2b6762ef19dafa20f970f5f37cb" status="none" />
-		<rom name="PSXFunkin' - Skeleton Bros (UNSTOP4BLE, IgorSou30000).cue" size="119" crc="22f38deb" md5="bbb6907542803db80926eedefa30056b" sha1="3dfda9abebe56a338051373731b05f0fd3ce98e3" status="none" />
+	<game name="PSXFunkin' - Skeleton Bros (v1.1) (IgorSou30000, UNSTOP4BLE)">
+		<description>PSXFunkin' - Skeleton Bros (v1.1) (IgorSou30000, UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Skeleton Bros (v1.1) (IgorSou30000, UNSTOP4BLE).bin" size="230493648" crc="000ed215" md5="d2156077fa6b7d7dfdfc64319c5bf91b" sha1="cc5de605879bf2b6762ef19dafa20f970f5f37cb" status="none" />
+		<rom name="PSXFunkin' - Skeleton Bros (v1.1) (IgorSou30000, UNSTOP4BLE).cue" size="126" crc="bc154104" md5="3459b69a37dee39bc2365358e493c4a2" sha1="817bd0bbcdc195fecf28d9c9d3a2776c15d2017d" status="none" />
 	</game>
-	<game name="PSXFunkin' - Sunday Night Suicide (Lord Scout, IgorSou30000, UNSTOP4BLE)">
-		<description>PSXFunkin' - Sunday Night Suicide (Lord Scout, IgorSou30000, UNSTOP4BLE)</description>
-		<rom name="PSXFunkin' - Sunday Night Suicide (Lord Scout, IgorSou30000, UNSTOP4BLE).bin" size="87221568" crc="7f5cd404" md5="8e477b6e0b229dbdd782349cbbc4f852" sha1="47f16d0bb8c7fa155ec1c382fbff632b47e11afb" status="none" />
-		<rom name="PSXFunkin' - Sunday Night Suicide (Lord Scout, IgorSou30000, UNSTOP4BLE).cue" size="138" crc="28c88a3d" md5="bae35a3731ceee91a0df4f7d5a25ab59" sha1="d5fe589b551e4a9b5f991756ebf1f395f9176fd9" status="none" />
+	<game name="PSXFunkin' - Sonic Says (v20240312) (IgorSou30000)">
+		<description>PSXFunkin' - Sonic Says (v20240312) (IgorSou30000)</description>
+		<rom name="PSXFunkin' - Sonic Says (v20240312) (IgorSou30000).bin" size="51699312" crc="5d6d219e" md5="0a2b57238e9b04e1985e1d44060af39a" sha1="2ff2049c750081c942a73e10e74e55693b343312" status="none" />
+		<rom name="PSXFunkin' - Sonic Says (v20240312) (IgorSou30000).cue" size="116" crc="8b0b6fe9" md5="bee7230dd2d7555356f1af2abbac83d9" sha1="d4b28e0af41aa274417b4a8f36386b3a75af4125" status="none" />
 	</game>
-	<game name="PSXFunkin' - Tails Gets Trolled (UNSTOP4BLE, IgorSou30000)">
-		<description>PSXFunkin' - Tails Gets Trolled (UNSTOP4BLE, IgorSou30000)</description>
-		<rom name="PSXFunkin' - Tails Gets Trolled (UNSTOP4BLE, IgorSou30000).bin" size="101462928" crc="bdadee8b" md5="5b607aed84e246019a0f37d1abb4e276" sha1="5aae7f76e96053c6039e0e930822c9d277d6e9c8" status="none" />
-		<rom name="PSXFunkin' - Tails Gets Trolled (UNSTOP4BLE, IgorSou30000).cue" size="124" crc="9cfa0438" md5="825ebc6ff42a0eb411ffa0094dc66656" sha1="b421b7e1e774800def12c19a123f53839ca7b50c" status="none" />
+	<game name="PSXFunkin' - Sunday Night Suicide (v20211126) (Lord Scout)">
+		<description>PSXFunkin' - Sunday Night Suicide (v20211126) (Lord Scout)</description>
+		<rom name="PSXFunkin' - Sunday Night Suicide (v20211126) (Lord Scout).bin" size="87221568" crc="7f5cd404" md5="8e477b6e0b229dbdd782349cbbc4f852" sha1="47f16d0bb8c7fa155ec1c382fbff632b47e11afb" status="none" />
+		<rom name="PSXFunkin' - Sunday Night Suicide (v20211126) (Lord Scout).cue" size="124" crc="bed4b8d5" md5="471a5b4e321cf942f33a7ed7c4493309" sha1="7c18bf34ba115602f2b780e63b52a45157bcda4e" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Bob (v20210930) (g3yt)">
-		<description>PSXFunkin' - VS. Bob (v20210930) (g3yt)</description>
-		<rom name="PSXFunkin' - VS. Bob (v20210930) (g3yt).bin" size="183067920" crc="318752dd" md5="1b7f2c75f3b373d5dbb8bab2713cdc4c" sha1="210ad580975cc70d8e057d9efbf674dc18bff844" status="none" />
-		<rom name="PSXFunkin' - VS. Bob (v20210930) (g3yt).cue" size="105" crc="b750cd55" md5="4ad2f2a23ce62f7567af622311cdd440" sha1="eaa504714f3bb2c2340ce38085571c0649f7eff5" status="none" />
+	<game name="PSXFunkin' - Tails Gets Trolled (v20210115) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Tails Gets Trolled (v20210115) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Tails Gets Trolled (v20210115) (UNSTOP4BLE).bin" size="101462928" crc="bdadee8b" md5="5b607aed84e246019a0f37d1abb4e276" sha1="5aae7f76e96053c6039e0e930822c9d277d6e9c8" status="none" />
+		<rom name="PSXFunkin' - Tails Gets Trolled (v20210115) (UNSTOP4BLE).cue" size="122" crc="21591803" md5="2aa2160082500b1559bd3b511e4e5393" sha1="25594d4248f8addf8e3caf87ba31c25390eb7565" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Cassandra (v20211224) (GoombaKungFu)">
-		<description>PSXFunkin' - VS. Cassandra (v20211224) (GoombaKungFu)</description>
-		<rom name="PSXFunkin' - VS. Cassandra (v20211224) (GoombaKungFu).bin" size="155246112" crc="9960a09c" md5="96d2741c35062ddfe0644fab4443d1bc" sha1="b80fe8176afc172b90188175bdebdcfdfc101f80" status="none" />
-		<rom name="PSXFunkin' - VS. Cassandra (v20211224) (GoombaKungFu).cue" size="119" crc="74fefa96" md5="74b984d7268a5cf723c1b72b5085eb90" sha1="e77646f86bfe6c312310b5961f2bb8f1ba073d05" status="none" />
+	<game name="PSXFunkin' - The Amazing Grace - Rotten-Smoothie (v20241031) (DreamcastNick)">
+		<description>PSXFunkin' - The Amazing Grace - Rotten-Smoothie (v20241031) (DreamcastNick)</description>
+		<rom name="PSXFunkin' - The Amazing Grace - Rotten-Smoothie (v20241031) (DreamcastNick).bin" size="110442864" crc="51899a05" md5="859fb38c521cb19557e8175298ea7fd3" sha1="6b2f6edd18355e23793ac4e2e2d16b51bef6336a" status="none" />
+		<rom name="PSXFunkin' - The Amazing Grace - Rotten-Smoothie (v20241031) (DreamcastNick).cue" size="142" crc="8813917d" md5="dba01e7e6f567aa80c16ba9f376966ec" sha1="05680a6217f4b77aa02632dc7d55e38e2dc9ef36" status="none" />
 	</game>
-	<game name="PSXFunkin' - Vs. Dave and Bambi (DreamcastNick)">
-		<description>PSXFunkin' - Vs. Dave and Bambi (DreamcastNick)</description>
-		<rom name="PSXFunkin' - Vs. Dave and Bambi (DreamcastNick).bin" size="606340896" crc="4fd919ca" md5="f0a98226a70d6663279a8b9ac722d6db" sha1="4df046c005e7bb2551b6e9e075203144c2582d9c" status="none" />
-		<rom name="PSXFunkin' - Vs. Dave and Bambi (DreamcastNick).cue" size="113" crc="7606878f" md5="1e7a09ac73f981c2c41df7e9098620d5" sha1="3b75c168f1e241f9acdd2f6d661497febd2e4775" status="none" />
+	<game name="PSXFunkin' - Vs. Bob (v20210930) (g3yt)">
+		<description>PSXFunkin' - Vs. Bob (v20210930) (g3yt)</description>
+		<rom name="PSXFunkin' - Vs. Bob (v20210930) (g3yt).bin" size="183067920" crc="318752dd" md5="1b7f2c75f3b373d5dbb8bab2713cdc4c" sha1="210ad580975cc70d8e057d9efbf674dc18bff844" status="none" />
+		<rom name="PSXFunkin' - Vs. Bob (v20210930) (g3yt).cue" size="105" crc="1c1a5b34" md5="800e8a7f7080c81ca430c9cd0c17f166" sha1="5c0bff0cc23c98b17a56775381bf4ea4b43c940f" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Imposter V4 (Tomscop)">
-		<description>PSXFunkin' - VS. Imposter V4 (Tomscop)</description>
-		<rom name="PSXFunkin' - VS. Imposter V4 (Tomscop) (Disc 1).bin" size="582256416" crc="3036c7e5" md5="1fdd264f33f6ed2592359fcc468876f5" sha1="75b99170dd9f4f432db1993aa0632842721575da" status="none" />
-		<rom name="PSXFunkin' - VS. Imposter V4 (Tomscop) (Disc 1).cue" size="113" crc="a0a58105" md5="c172d2cbb4d48558a87580a775daf47c" sha1="3d7b00abd5e621c5a25492c78b6df7cb0df96b9d" status="none" />
-		<rom name="PSXFunkin' - VS. Imposter V4 (Tomscop) (Disc 2).bin" size="438878496" crc="8073ec78" md5="5ec5f974cf2d01515c24e9570c4d29f8" sha1="a29597e253c10ceb9ad97a9d734c4d53a77bc573" status="none" />
-		<rom name="PSXFunkin' - VS. Imposter V4 (Tomscop) (Disc 2).cue" size="113" crc="a1f8a7d4" md5="405d83184d299e8dd56682a65e479dc1" sha1="62e8b9f4d7c0f7ca9c58931acd3d50adba79494d" status="none" />
+	<game name="PSXFunkin' - Vs. Cassandra (v20211224) (GoombaKungFu)">
+		<description>PSXFunkin' - Vs. Cassandra (v20211224) (GoombaKungFu)</description>
+		<rom name="PSXFunkin' - Vs. Cassandra (v20211224) (GoombaKungFu).bin" size="155246112" crc="9960a09c" md5="96d2741c35062ddfe0644fab4443d1bc" sha1="b80fe8176afc172b90188175bdebdcfdfc101f80" status="none" />
+		<rom name="PSXFunkin' - Vs. Cassandra (v20211224) (GoombaKungFu).cue" size="119" crc="d9acaa44" md5="f9b3400f0dfcb66e481d0a7bbf6d718d" sha1="a27280a874067b5bb4b660c55d1df99951e323e1" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Kapi - Arcade Showdown (UNSTOP4BLE)">
-		<description>PSXFunkin' - VS. Kapi - Arcade Showdown (UNSTOP4BLE)</description>
-		<rom name="PSXFunkin' - VS. Kapi - Arcade Showdown (UNSTOP4BLE).bin" size="103426848" crc="397e6e35" md5="8e4fb93bfa97970b919b4c2f8ff08566" sha1="1bd93da0104c00fb6f5462af1160557af26edd45" status="none" />
-		<rom name="PSXFunkin' - VS. Kapi - Arcade Showdown (UNSTOP4BLE).cue" size="118" crc="083de8f4" md5="c4d57251cda4edf55f3673bfdc2d025c" sha1="834064c3fa4cd9f37f372b558e5707eebabe734e" status="none" />
+	<game name="PSXFunkin' - Vs. Dave and Bambi (v20211226) (DreamcastNick)">
+		<description>PSXFunkin' - Vs. Dave and Bambi (v20211226) (DreamcastNick)</description>
+		<rom name="PSXFunkin' - Vs. Dave and Bambi (v20211226) (DreamcastNick).bin" size="606340896" crc="4fd919ca" md5="f0a98226a70d6663279a8b9ac722d6db" sha1="4df046c005e7bb2551b6e9e075203144c2582d9c" status="none" />
+		<rom name="PSXFunkin' - Vs. Dave and Bambi (v20211226) (DreamcastNick).cue" size="125" crc="0cc0d715" md5="c882a0f192214f68ccc1a5654bc9a6c3" sha1="e1f4e7d7782fb97bebdcfebae939cfd1488d4e13" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Matt (UNSTOP4BLE)">
-		<description>PSXFunkin' - VS. Matt (UNSTOP4BLE)</description>
-		<rom name="PSXFunkin' - VS. Matt (UNSTOP4BLE).bin" size="114612960" crc="125eecfa" md5="8dd71f6357921c0a6881d391601e953d" sha1="eb8de1754b7a1a49e8107bc4c6bfbf78072a1cd4" status="none" />
-		<rom name="PSXFunkin' - VS. Matt (UNSTOP4BLE).cue" size="100" crc="a5692925" md5="fd7cb0edc317063c7086b40944cb5e7d" sha1="dcfc6ceef503e41a030d1318270cf209ae618cd3" status="none" />
+	<game name="PSXFunkin' - Vs. Dave and Bambi - Golden Apple (v1.1) (DreamcastNick)">
+		<description>PSXFunkin' - Vs. Dave and Bambi - Golden Apple (v1.1) (DreamcastNick)</description>
+		<rom name="PSXFunkin' - Vs. Dave and Bambi - Golden Apple (v1.1) (DreamcastNick).bin" size="427770000" crc="5ae1f149" md5="42af4c561a8721814246536a5eacbe13" sha1="fd14b1ee12985d5c26fbf44e755897d90f3fc73a" status="none" />
+		<rom name="PSXFunkin' - Vs. Dave and Bambi - Golden Apple (v1.1) (DreamcastNick).cue" size="135" crc="ff79c61c" md5="c69966fe11b7da1f3b26076a37003f28" sha1="0940b754e8c0ba7ed7121ae4f8f05f866ca818da" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Ourple Guy (v2.0) (Pichuman10)">
-		<description>PSXFunkin' - VS. Ourple Guy (v2.0) (Pichuman10)</description>
-		<rom name="PSXFunkin' - VS. Ourple Guy (v2.0) (Pichuman10).bin" size="436183104" crc="24c6c077" md5="0c36a301dc10dbc7f6069a688215c224" sha1="5885000cbc846ec89ba2b196fc4b42087f30d22e" status="none" />
-		<rom name="PSXFunkin' - VS. Ourple Guy (v2.0) (Pichuman10).cue" size="113" crc="9243868f" md5="15ea8ebe9d9f43b60ae23b0f6d369175" sha1="3f0c7678418bd1431c28c4f6b7ef3ff4c3af1202" status="none" />
+	<game name="PSXFunkin' - Vs. Djentbot (v20211011) UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Djentbot (v20211011) UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Djentbot (v20211011) UNSTOP4BLE).bin" size="165959472" crc="e97ca2e3" md5="2d2770dfe5795e5945cfa7d1e28e0ad4" sha1="15f65ad3b0cb3071c7a38f2965742c5135641870" status="none" />
+		<rom name="PSXFunkin' - Vs. Djentbot (v20211011) UNSTOP4BLE).cue" size="115" crc="cf7e920c" md5="afa9290ac00f6fe79ec301bb7d1131bf" sha1="bc810c807de3b6673413bfe3cf2f35029fd43ba9" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Eteled (v20220120) (BiliousData)">
+		<description>PSXFunkin' - Vs. Eteled (v20220120) (BiliousData)</description>
+		<rom name="PSXFunkin' - Vs. Eteled (v20220120) (BiliousData).bin" size="108297840" crc="ad4b5a8f" md5="a0f38e95349b9c29a30a1240c3e8109e" sha1="456c9b69519b21b087d87fcdea6134e5358f2e85" status="none" />
+		<rom name="PSXFunkin' - Vs. Eteled (v20220120) (BiliousData).cue" size="115" crc="f91468f6" md5="37ba6d7053fe09a378ecf591abd12ab5" sha1="5cc1693495cc6e077bf83479207ed4d0dcd2e95d" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Imposter (v4.0) (Tomscop)">
+		<description>PSXFunkin' - Vs. Imposter (v4.0) (Tomscop)</description>
+		<rom name="PSXFunkin' - Vs. Imposter (v4.0) (Tomscop) (Disc 1).bin" size="582256416" crc="3036c7e5" md5="1fdd264f33f6ed2592359fcc468876f5" sha1="75b99170dd9f4f432db1993aa0632842721575da" status="none" />
+		<rom name="PSXFunkin' - Vs. Imposter (v4.0) (Tomscop) (Disc 1).cue" size="117" crc="c2303bd3" md5="d31c7138f929a68f1e5ed1b60b25eeeb" sha1="6ae39d5187bdc4c7ac315128493b490f412d4807" status="none" />
+		<rom name="PSXFunkin' - Vs. Imposter (v4.0) (Tomscop) (Disc 2).bin" size="438878496" crc="8073ec78" md5="5ec5f974cf2d01515c24e9570c4d29f8" sha1="a29597e253c10ceb9ad97a9d734c4d53a77bc573" status="none" />
+		<rom name="PSXFunkin' - Vs. Imposter (v4.0) (Tomscop) (Disc 2).cue" size="117" crc="c36d1d02" md5="32fceed73ebcd0f412e90befdc1cb433" sha1="b1d189edc54602da12f036e06f82d3511e9df3e2" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Kapi - Arcade Showdown (v20211120) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Kapi - Arcade Showdown (v20211120) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Kapi - Arcade Showdown (v20211120) (UNSTOP4BLE).bin" size="103426848" crc="397e6e35" md5="8e4fb93bfa97970b919b4c2f8ff08566" sha1="1bd93da0104c00fb6f5462af1160557af26edd45" status="none" />
+		<rom name="PSXFunkin' - Vs. Kapi - Arcade Showdown (v20211120) (UNSTOP4BLE).cue" size="130" crc="485fc266" md5="25f883263e2018ca7095d8f3cf6b03c1" sha1="ee536e2cd47902c98e7b48244666a1e0e2af899b" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Matt (v20260228) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Matt (v20260228) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Matt (v20260228) (UNSTOP4BLE).bin" size="114612960" crc="125eecfa" md5="8dd71f6357921c0a6881d391601e953d" sha1="eb8de1754b7a1a49e8107bc4c6bfbf78072a1cd4" status="none" />
+		<rom name="PSXFunkin' - Vs. Matt (v20260228) (UNSTOP4BLE).cue" size="112" crc="6427bdf0" md5="632f77245637b55954805e8585c78300" sha1="01828026be5ac3a51bdfef109c371ada5262a6ba" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Ourple Guy (v2.0) (Tomscop)">
+		<description>PSXFunkin' - Vs. Ourple Guy (v2.0) (Tomscop)</description>
+		<rom name="PSXFunkin' - Vs. Ourple Guy (v2.0) (Tomscop).bin" size="436183104" crc="24c6c077" md5="0c36a301dc10dbc7f6069a688215c224" sha1="5885000cbc846ec89ba2b196fc4b42087f30d22e" status="none" />
+		<rom name="PSXFunkin' - Vs. Ourple Guy (v2.0) (Tomscop).cue" size="110" crc="32a3e777" md5="b2ed6091c45b8b48c3d3e348643c194f" sha1="b2ebf3d1f1052acbc1cb2575e2088f59d74fc12c" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Papyrus (v20220508) (victor179)">
+		<description>PSXFunkin' - Vs. Papyrus (v20220508) (victor179)</description>
+		<rom name="PSXFunkin' - Vs. Papyrus (v20220508) (victor179).bin" size="164251920" crc="604a968d" md5="85424412ba54f560be2b05af15859b0e" sha1="40a902e32ebd814b562cf6d567ca956f12259341" status="none" />
+		<rom name="PSXFunkin' - Vs. Papyrus (v20220508) (victor179).cue" size="114" crc="9ecec761" md5="09c97351d91cbe361736a57d7a29cc27" sha1="4e7001525c1db96980814b0479800fa460c434fb" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. PSX Flaky (v20220205) (victor179)">
+		<description>PSXFunkin' - Vs. PSX Flaky (v20220205) (victor179)</description>
+		<rom name="PSXFunkin' - Vs. PSX Flaky (v20220205) (victor179).bin" size="424406640" crc="426b1213" md5="ba17db4299a163e92749f8bc9f201f7e" sha1="7be2f8b4a9a44ff89d0f15cb9dd6d79557a7a2ab" status="none" />
+		<rom name="PSXFunkin' - Vs. PSX Flaky (v20220205) (victor179).cue" size="116" crc="054e6211" md5="b03468c485f1bc65a75b629dd7c6d5d7" sha1="ecd168b736e3684057138a8ad47cb4119b8810bf" status="none" />
 	</game>
 	<game name="PSXFunkin' - Vs. QT (v2022012) (UNSTOP4BLE)">
 		<description>PSXFunkin' - Vs. QT (v2022012) (UNSTOP4BLE)</description>
 		<rom name="PSXFunkin' - Vs. QT (v2022012) (UNSTOP4BLE).bin" size="193677792" crc="4851b812" md5="ac88c31d7d3b56869fe71cefb55e38a1" sha1="68982628b095c20a5b4e1b41706bf182b3aebae3" status="none" />
 		<rom name="PSXFunkin' - Vs. QT (v2022012) (UNSTOP4BLE).cue" size="109" crc="f5daf3bc" md5="4d25f5840919f725221d3806f0790b5c" sha1="5b8f140f692d2053f4988790b0fc7e1db79429ad" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Red (v1.1) (UNSTOP4BLE, IgorSou30000)">
-		<description>PSXFunkin' - VS. Red (v1.1) (UNSTOP4BLE, IgorSou30000)</description>
-		<rom name="PSXFunkin' - VS. Red (v1.1) (UNSTOP4BLE, IgorSou30000).bin" size="70322448" crc="bffdc8a7" md5="e2faa737cc8c20790c2f0d492a5dcc71" sha1="a3da4b3122a595def572c4a9c63fa02700dc24cf" status="none" />
-		<rom name="PSXFunkin' - VS. Red (v1.1) (UNSTOP4BLE, IgorSou30000).cue" size="120" crc="3dbb680d" md5="51b8c088c3667f7c0168f92791dca9e6" sha1="4f9871aef26a9c0315e9c725aa07ad35d82eaeb0" status="none" />
+	<game name="PSXFunkin' - Vs. Red (v1.1) (IgorSou30000, UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Red (v1.1) (IgorSou30000, UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Red (v1.1) (IgorSou30000, UNSTOP4BLE).bin" size="70322448" crc="bffdc8a7" md5="e2faa737cc8c20790c2f0d492a5dcc71" sha1="a3da4b3122a595def572c4a9c63fa02700dc24cf" status="none" />
+		<rom name="PSXFunkin' - Vs. Red (v1.1) (IgorSou30000, UNSTOP4BLE).cue" size="120" crc="eb9cfd66" md5="b89d6784d287e57acac263dccf4ee437" sha1="6207c8eea480a357d7cc8c30269b9b67ffc08561" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Scott the Woz (v20220331) (Nintendo bro385)">
-		<description>PSXFunkin' - VS. Scott the Woz (v20220331) (Nintendo bro385)</description>
-		<rom name="PSXFunkin' - VS. Scott the Woz (v20220331) (Nintendo bro385).bin" size="158715312" crc="1513dba8" md5="b25c0f891c731e0fd58590864c4a2b10" sha1="42827d300fa865c1c808188adddd9b754be2dea6" status="none" />
-		<rom name="PSXFunkin' - VS. Scott the Woz (v20220331) (Nintendo bro385).cue" size="123" crc="fd961804" md5="dbb6bf03c3a71bdf171df9abb1827d74" sha1="94a1c8ebfed7be73c1f731c5498c6efab36702da" status="none" />
+	<game name="PSXFunkin' - Vs. Scott the Woz (v20220331) (Nintendo bro385)">
+		<description>PSXFunkin' - Vs. Scott the Woz (v20220331) (Nintendo bro385)</description>
+		<rom name="PSXFunkin' - Vs. Scott the Woz (v20220331) (Nintendo bro385).bin" size="158715312" crc="1513dba8" md5="b25c0f891c731e0fd58590864c4a2b10" sha1="42827d300fa865c1c808188adddd9b754be2dea6" status="none" />
+		<rom name="PSXFunkin' - Vs. Scott the Woz (v20220331) (Nintendo bro385).cue" size="123" crc="3d9da725" md5="02a824cf8df25e5df3929a8f44e6b366" sha1="595ea56ebcb7cdf5cd9aedd813fbd8af1ef596bd" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Selever (victor179, UNSTOP4BLE)">
-		<description>PSXFunkin' - VS. Selever (victor179, UNSTOP4BLE)</description>
-		<rom name="PSXFunkin' - VS. Selever (victor179, UNSTOP4BLE).bin" size="155831760" crc="af686ae2" md5="2c9522c177a84b6f0dd5a8c93dfe2b5e" sha1="b0bf66713fe720cdbdb822af8ededda34be2132b" status="none" />
-		<rom name="PSXFunkin' - VS. Selever (victor179, UNSTOP4BLE).cue" size="114" crc="1e63bd94" md5="b82b8c90c54dc6473b3617f814e2a1ab" sha1="ee1e47c3cf28e9b9545b96a851043b4d10d01d66" status="none" />
+	<game name="PSXFunkin' - Vs. Selever (v20220728) (victor179)">
+		<description>PSXFunkin' - Vs. Selever (v20220728) (victor179)</description>
+		<rom name="PSXFunkin' - Vs. Selever (v20220728) (victor179).bin" size="155831760" crc="af686ae2" md5="2c9522c177a84b6f0dd5a8c93dfe2b5e" sha1="b0bf66713fe720cdbdb822af8ededda34be2132b" status="none" />
+		<rom name="PSXFunkin' - Vs. Selever (v20220728) (victor179).cue" size="114" crc="15578297" md5="0d4a9e7483a9c5e6fae533993080f636" sha1="6e7b6950cdfa8a080e3f0fbeac472cd18b0bae53" status="none" />
 	</game>
 	<game name="PSXFunkin' - Vs. Shaggy (v2.5.3) (DreamcastNick)">
 		<description>PSXFunkin' - Vs. Shaggy (v2.5.3) (DreamcastNick)</description>
 		<rom name="PSXFunkin' - Vs. Shaggy (v2.5.3) (DreamcastNick).bin" size="403328016" crc="7b463f93" md5="adc7a8392277e3393f25509460c64092" sha1="70567ed9f4ebd69be28eee1ad4d213ef56bff6ea" status="none" />
 		<rom name="PSXFunkin' - Vs. Shaggy (v2.5.3) (DreamcastNick).cue" size="114" crc="e2c6d03f" md5="87f229fc81ab4dde7bab51624906a5af" sha1="8ac50448c5bd86021407bf395df32909225ccf78" status="none" />
 	</game>
-	<game name="PSXFunkin' - Vs. Sky (Nintendo bro385)">
-		<description>PSXFunkin' - Vs. Sky (Nintendo bro385)</description>
-		<rom name="PSXFunkin' - Vs. Sky (Nintendo bro385).bin" size="86490096" crc="319901b6" md5="5eeeb7883e848d266adf91362f6b8c6a" sha1="69151d004fee3d0c3881dcb7f700dab92311a349" status="none" />
-		<rom name="PSXFunkin' - Vs. Sky (Nintendo bro385).cue" size="101" crc="2a28c1dd" md5="15e717e7c85c8ea932b0318e4fd77e9e" sha1="1ab23e38a4d0eca7b79d83a8cede89ee80e832cf" status="none" />
+	<game name="PSXFunkin' - Vs. Sky (v20240314) (Nintendo bro385)">
+		<description>PSXFunkin' - Vs. Sky (v20240314) (Nintendo bro385)</description>
+		<rom name="PSXFunkin' - Vs. Sky (v20240314) (Nintendo bro385).bin" size="86490096" crc="319901b6" md5="5eeeb7883e848d266adf91362f6b8c6a" sha1="69151d004fee3d0c3881dcb7f700dab92311a349" status="none" />
+		<rom name="PSXFunkin' - Vs. Sky (v20240314) (Nintendo bro385).cue" size="113" crc="8e07fd26" md5="3d07f647df3cb936929b5433c96f8ced" sha1="ac0844341e3a77f572afddacd2f5a46dc48e7e19" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Tabi EX (GoombaKungFu, UNSTOP4BLE, IgorSou30000)">
-		<description>PSXFunkin' - VS. Tabi EX (GoombaKungFu, UNSTOP4BLE, IgorSou30000)</description>
-		<rom name="PSXFunkin' - VS. Tabi EX (GoombaKungFu, UNSTOP4BLE, IgorSou30000).bin" size="74781840" crc="4d9169bd" md5="9aeab180e4e2b6ce6ea0288da2c43233" sha1="43299955579d32c27583f3ba3a94bf8a019c6b69" status="none" />
-		<rom name="PSXFunkin' - VS. Tabi EX (GoombaKungFu, UNSTOP4BLE, IgorSou30000).cue" size="131" crc="2e4fa4f4" md5="f399db349ee71001f6809738559e71f7" sha1="9946cab35c4d14607519c9bacf6f01eaa959a94f" status="none" />
+	<game name="PSXFunkin' - Vs. Sonic.EXE (v1.5.2) (LordScout)">
+		<description>PSXFunkin' - Vs. Sonic.EXE (v1.5.2) (LordScout)</description>
+		<rom name="PSXFunkin' - Vs. Sonic.EXE (v1.5.2) (LordScout).bin" size="117910464" crc="29db2668" md5="6d25692b6addfded3a3fd59281d7b507" sha1="f9e1aef5fc733027e167b4755ecc39e164204ecd" status="none" />
+		<rom name="PSXFunkin' - Vs. Sonic.EXE (v1.5.2) (LordScout).cue" size="113" crc="09b1f059" md5="23a0235bbc7c05cf3a8a582e7bc2a4f6" sha1="95b141fd396062a5f2e8fc253143c57d69af9aac" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Tricky (CKDev, Lord Scout)">
-		<description>PSXFunkin' - VS. Tricky (CKDev, Lord Scout)</description>
-		<rom name="PSXFunkin' - VS. Tricky (CKDev, Lord Scout).bin" size="113324064" crc="5bc8cb67" md5="59a9b0778cce3c9afa56a807bd85989c" sha1="2a963810a63c9ab6dd0c90492eafc4dabf1472ca" status="none" />
-		<rom name="PSXFunkin' - VS. Tricky (CKDev, Lord Scout).cue" size="109" crc="f4b9cd92" md5="38808f828dd190c45597ae912a0bfe64" sha1="697a9a7085dae3c6c9680988bc9fbb16e566fcd0" status="none" />
+	<game name="PSXFunkin' - Vs. Spong (v20211219) (DreamcastNick)">
+		<description>PSXFunkin' - Vs. Spong (v20211219) (DreamcastNick)</description>
+		<rom name="PSXFunkin' - Vs. Spong (v20211219) (DreamcastNick).bin" size="210099456" crc="bffa8ff0" md5="36217fb600a32b0b57e0f89a68c44042" sha1="20353b0e5af68490479daa48677b49520c5aa822" status="none" />
+		<rom name="PSXFunkin' - Vs. Spong (v20211219) (DreamcastNick).cue" size="116" crc="ea5901cc" md5="644142511b87e741d3fbc54c95c2cde4" sha1="4622f023a5b570c3d0a721e3eed2b5f379066547" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. v-tan (v20211022) (BiliousData)">
-		<description>PSXFunkin' - VS. v-tan (v20211022) (BiliousData)</description>
-		<rom name="PSXFunkin' - VS. v-tan (v20211022) (BiliousData).bin" size="121057440" crc="d2a919de" md5="98f751cc9aad01afeedb4b5dae655cc3" sha1="62c3929b87dfe86bce4e62e4c0d0ecc790d60386" status="none" />
-		<rom name="PSXFunkin' - VS. v-tan (v20211022) (BiliousData).cue" size="114" crc="822e6cb5" md5="3d565144ca304c2844c550799c6f4669" sha1="a36e1a9869b5a8dfa6b9f52bd4bee490b245bdc4" status="none" />
+	<game name="PSXFunkin' - Vs. Tabi EX (v20211203) (GoombaKungFu, UNSTOP4BLE, IgorSou30000)">
+		<description>PSXFunkin' - Vs. Tabi EX (v20211203) (GoombaKungFu, UNSTOP4BLE, IgorSou30000)</description>
+		<rom name="PSXFunkin' - Vs. Tabi EX (v20211203) (GoombaKungFu, UNSTOP4BLE, IgorSou30000).bin" size="74781840" crc="4d9169bd" md5="9aeab180e4e2b6ce6ea0288da2c43233" sha1="43299955579d32c27583f3ba3a94bf8a019c6b69" status="none" />
+		<rom name="PSXFunkin' - Vs. Tabi EX (v20211203) (GoombaKungFu, UNSTOP4BLE, IgorSou30000).cue" size="143" crc="c357a3c5" md5="83b3d80a204c5413611cd2c63de71c14" sha1="97c6e83ec20f938cb066e5836b75f085bc10cb00" status="none" />
 	</game>
-	<game name="PSXFunkin' - VS. Walter (v20220921) (UNSTOP4BLE)">
-		<description>PSXFunkin' - VS. Walter (v20220921) (UNSTOP4BLE)</description>
-		<rom name="PSXFunkin' - VS. Walter (v20220921) (UNSTOP4BLE).bin" size="48281856" crc="ed93d759" md5="4e9d8b328eae09857cf97902d7e54b4a" sha1="b615f94b40d8d8839e2b01046315b4e7e421105a" status="none" />
-		<rom name="PSXFunkin' - VS. Walter (v20220921) (UNSTOP4BLE).cue" size="114" crc="f45d08f6" md5="f5c86bd2cb98eacd2a8e49fb0dc27c34" sha1="19aa2316e17935126eeeca0a9271e68341fc795c" status="none" />
+	<game name="PSXFunkin' - Vs. Tails.EXE (v20220116) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Tails.EXE (v20220116) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Tails.EXE (v20220116) (UNSTOP4BLE).bin" size="88080048" crc="8c5ee807" md5="5fd4ce7ef21a41da8fee24a411abf985" sha1="bbac7d2253b52806f9af1025cf139dbb3b3d1a40" status="none" />
+		<rom name="PSXFunkin' - Vs. Tails.EXE (v20220116) (UNSTOP4BLE).cue" size="117" crc="8cd967b5" md5="c191c366edcb9a92964ee8b65b3972d4" sha1="4650711b53b38bd685052beed1d249e367c9c592" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Tricky (v20220620) (Lord Scout)">
+		<description>PSXFunkin' - Vs. Tricky (v20220620) (Lord Scout)</description>
+		<rom name="PSXFunkin' - Vs. Tricky (v20220620) (Lord Scout).bin" size="113324064" crc="5bc8cb67" md5="59a9b0778cce3c9afa56a807bd85989c" sha1="2a963810a63c9ab6dd0c90492eafc4dabf1472ca" status="none" />
+		<rom name="PSXFunkin' - Vs. Tricky (v20220620) (Lord Scout).cue" size="114" crc="0062fa2e" md5="b0dee0f90dc160bb257e2cf9bb20fc6b" sha1="926ce0e5551bab79ef833dd37107fd1adfe87085" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. v-tan (v20211022) (BiliousData)">
+		<description>PSXFunkin' - Vs. v-tan (v20211022) (BiliousData)</description>
+		<rom name="PSXFunkin' - Vs. v-tan (v20211022) (BiliousData).bin" size="121057440" crc="d2a919de" md5="98f751cc9aad01afeedb4b5dae655cc3" sha1="62c3929b87dfe86bce4e62e4c0d0ecc790d60386" status="none" />
+		<rom name="PSXFunkin' - Vs. v-tan (v20211022) (BiliousData).cue" size="114" crc="b3798f3e" md5="6432a92aa6d5dad959d65fe3d440394f" sha1="f4915adfefd64f24e1a25a0deb92928b2c7e91f6" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Walter (v20220921) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Walter (v20220921) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Walter (v20220921) (UNSTOP4BLE).bin" size="48281856" crc="ed93d759" md5="4e9d8b328eae09857cf97902d7e54b4a" sha1="b615f94b40d8d8839e2b01046315b4e7e421105a" status="none" />
+		<rom name="PSXFunkin' - Vs. Walter (v20220921) (UNSTOP4BLE).cue" size="114" crc="c50aeb7d" md5="fead903c849e358e78fd776de665056d" sha1="0f35777b6d7aa1cd755e80c634a93c5048b461a6" status="none" />
+	</game>
+	<game name="PSXFunkin' - Vs. Zardy (v3.0) (UNSTOP4BLE)">
+		<description>PSXFunkin' - Vs. Zardy (v3.0) (UNSTOP4BLE)</description>
+		<rom name="PSXFunkin' - Vs. Zardy (v3.0) (UNSTOP4BLE).bin" size="165385584" crc="0bb5b62d" md5="34e76fa4311a7f60675d1996a8d31a8e" sha1="593943e649da1c882ce5dc0b0c77cdaf2c40f1a4" status="none" />
+		<rom name="PSXFunkin' - Vs. Zardy (v3.0) (UNSTOP4BLE).cue" size="108" crc="44575492" md5="631d26d7770cad1ee8b560ef8b0c073e" sha1="a9490339c3327aa2af812836225adfa03b17287f" status="none" />
 	</game>
 	<game name="PSXFunkin' - With Parappa (v1.1.0) (LordScout)">
 		<description>PSXFunkin' - With Parappa (v1.1.0) (LordScout)</description>

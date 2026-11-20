@@ -5,7 +5,7 @@
 		<id>039</id>
 		<name>039 - Lost Level Archive - Sega - Saturn</name>
 		<description>Sega - Saturn</description>
-		<version>v20260409</version>
+		<version>v20261120</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -14,18 +14,6 @@
 		<description>Anarch (USA) (v1.1) (Aftermarket) (Unl)</description>
 		<rom name="Anarch (USA) (v1.1) (Aftermarket) (Unl).bin" size="665600" crc="26a9664a" md5="926d87fc39deb838ba8df581eec853c6" sha1="91c9b7aac7a88507415afb5df850e52afda4f3a2" />
 		<rom name="Anarch (USA) (v1.1) (Aftermarket) (Unl).cue" size="99" crc="e00b4a64" md5="27a5a75df35704f57211299456b68162" sha1="32c74047be77e4971fb7fe07c9ea14132fcd073b" />
-	</game>
-	<game name="DeathMask (Japan) (En) (v0.2) (ShadowMask)">
-		<description>DeathMask (Japan) (En) (v0.2) (ShadowMask)</description>
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 1) (Track 1).bin" size="398929776" crc="a58f5962" md5="b0d15666ba80ed06768e39ba9966c5b3" sha1="6fd4fd07db13bfb2b54ec36df44532aeb01da370" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 1) (Track 2).bin" size="1764000" crc="82437320" md5="e03343a8c9f1853d8af2f154b67e2dac" sha1="8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 1).cue" size="272" crc="9ed3b37a" md5="ddd29b9be442e763df77809687a1d688" sha1="adf2061efeabe3d2991c8503fea5b39e9b30e051" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2) (Track 1).bin" size="510381648" crc="8206510f" md5="81eb0b4a57e79ae5f53e9c5a1b3b8ced" sha1="165a349ea7b35c9c4129c9a8b8d5b6fc988d64d0" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2) (Track 2).bin" size="1764000" crc="82437320" md5="e03343a8c9f1853d8af2f154b67e2dac" sha1="8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 2).cue" size="272" crc="64a83b25" md5="c918fcc7b27d7d8fab96f2d28e19546b" sha1="dd8af1e50b4b0a8dc7b30815eeef16045a19fc8b" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 3) (Track 1).bin" size="466166400" crc="d70d83e7" md5="cf477129eaeef7ff5b528cc8a72721f7" sha1="788894483cd69dd322fd06a792fb569a1503f1b0" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 3) (Track 2).bin" size="1764000" crc="82437320" md5="e03343a8c9f1853d8af2f154b67e2dac" sha1="8fd42dae3a71212cb64eb8eb2c7c4c8b037ebfbe" />
-		<rom name="DeathMask (Japan) (En) (v0.2) (ShadowMask) (Disc 3).cue" size="272" crc="32814310" md5="2791f8eb72d251797ff9d06b22ac3c3c" sha1="8184fa23b64c5eadd721a97bd12a1aefcced9baa" />
 	</game>
 	<game name="Grandia (Japan) (En) (v1.1.1) (TrekkiesUnite118)">
 		<description>Grandia (Japan) (En) (v1.1.1) (TrekkiesUnite118)</description>
@@ -104,6 +92,11 @@
 		<rom name="Sonic Z-Treme (Demo) (Aftermarket) (XL2) (Track 05).wav" size="32550990" crc="e942665b" md5="08774b5d6cbc1f5f1707f3bc7924bafa" sha1="c3cac7c6ac13aec17d78bf39d991fc6a95e454da" />
 		<rom name="Sonic Z-Treme (PAL) (Demo) (Aftermarket) (XL2).cue" size="709" crc="bf875091" md5="39f30c4788ed94ef13ab131eb1f9e3f4" sha1="3bc66ddb877297826326ae70475bcc3b447fb006" />
 		<rom name="Sonic Z-Treme (PAL) (Demo) (Aftermarket) (XL2).iso" size="12091392" crc="511a7181" md5="647bbc5f7721cb48f4402217b8c4c674" sha1="d0c4c8a60c3431d3db5d6219e0891eef5dbe5d20" />
+	</game>
+	<game name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure)">
+		<description>Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure)</description>
+		<rom name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure).bin" size="664929216" crc="cce8f566" md5="5231073a3a305e03a9bf29ce1b56b09b" sha1="b8b5913eaa67ecce4170d4112ba1e4d5e73c2222" status="none" />
+		<rom name="Street Chaves - O Lutador da Vila (Japan) (Aftermarket) (Nai Adventure).cue" size="406" crc="3e7ac20f" md5="3d4a630b5c4f2e2e61acaa8c473416f6" sha1="93aed73e2023b49385e106625917eab0b7b94656" status="none" />
 	</game>
 	<game name="Tomb Raider - Unfinished Business (Europe) (v1.0) (RetroRaiderJohn)">
 		<description>Tomb Raider - Unfinished Business (Europe) (v1.0) (RetroRaiderJohn)</description>
