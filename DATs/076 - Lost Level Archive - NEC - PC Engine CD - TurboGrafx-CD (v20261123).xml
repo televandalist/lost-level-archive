@@ -5,11 +5,16 @@
 		<id>076</id>
 		<name>076 - Lost Level Archive - NEC - PC Engine CD - TurboGrafx-CD</name>
 		<description>NEC - PC Engine CD - TurboGrafx-CD</description>
-		<version>v20260403</version>
+		<version>v20261123</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
 	</header>
+	<game name="Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon)">
+		<description>Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon)</description>
+		<rom name="Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon).bin" size="667815120" crc="58add9fd" md5="b110b2fb85d6cbde8ae0138338549dca" sha1="e2e62ab6f5ef4d7a02b36b92e75865dbd08be4a7" status="none" />
+		<rom name="Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon).cue" size="1171" crc="54779ef9" md5="2b15f02fb4f7d0aea426387af98b2be8" sha1="a4a69f437afae824d711a2185255a86207cd703c" status="none" />
+	</game>
 	<game name="Insantaty (World) (Aftermarket) (AetherBye)">
 		<description>Insantaty (World) (Aftermarket) (AetherBye)</description>
 		<rom name="Insantaty (World) (Aftermarket) (AetherBye).cue" size="603" crc="79e3301e" md5="395708ae0b1fd6cf15f267a6f5126d07" sha1="1886fb60530019111e2469eded376c3859be166d" />

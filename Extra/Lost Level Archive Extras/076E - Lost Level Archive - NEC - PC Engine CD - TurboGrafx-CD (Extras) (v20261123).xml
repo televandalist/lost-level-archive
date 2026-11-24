@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<id>076E</id>
+		<name>076E - Lost Level Archive - NEC - PC Engine CD - TurboGrafx-CD (Extras)</name>
+		<description>NEC - PC Engine CD - TurboGrafx-CD (Extras)</description>
+		<version>v20261123</version>
+		<author>televandalist</author>
+		<homepage>Lost Level Archive</homepage>
+		<url>https://www.github.com/televandalist/lost-level-archive</url>
+	</header>
+	<game name="Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon) - Guide">
+		<description>Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon) - Guide</description>
+		<rom name="Far East of Eden - Tengai Makyou II - Manji Maru (Japan) (En) (v1.0) (Foon) - Guide.pdf" size="1130943" crc="9060aa91" md5="03650f5c56333228074524cd0b81c5e4" sha1="cb161e3b7cf10fb450d22437e4724c0626132610" status="none" />
+	</game>
+</datafile>
