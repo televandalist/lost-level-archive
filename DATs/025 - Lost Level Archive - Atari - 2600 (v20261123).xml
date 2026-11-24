@@ -5,7 +5,7 @@
 		<id>025</id>
 		<name>025 - Lost Level Archive - Atari - 2600</name>
 		<description>Atari - 2600</description>
-		<version>v20260508</version>
+		<version>v20261123</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -37,10 +37,6 @@
 	<game name="Amazona Adventure (NTSC) (Aftermarket) (Unl)">
 		<description>Amazona Adventure (NTSC) (Aftermarket) (Unl)</description>
 		<rom name="Amazona Adventure (NTSC) (Aftermarket) (Unl).a26" size="32768" crc="e9b64328" md5="cb7f692445421db83d3b7030647aea34" sha1="691a3e0cb609f03f12b62e49969d73f8cf3ca11c" />
-	</game>
-	<game name="Angry Video Game Nerd, The (NTSC) (Aftermarket) (Unl)">
-		<description>Angry Video Game Nerd, The (NTSC) (Aftermarket) (Unl)</description>
-		<rom name="Angry Video Game Nerd, The (NTSC) (Aftermarket) (Unl).a26" size="16384" crc="21696547" md5="9150cd982fbd340c75b1371a12796704" sha1="ffc3eff7afc1051716159ddfaf2fe2bf149e5d49" status="none" />
 	</game>
 	<game name="Anguna (NTSC) (Aftermarket) (Unl)">
 		<description>Anguna (NTSC) (Aftermarket) (Unl)</description>
@@ -121,10 +117,6 @@
 	<game name="C.H.E.A.T. (NTSC) (v1.4) (Aftermarket) (Unl)">
 		<description>C.H.E.A.T. (NTSC) (v1.4) (Aftermarket) (Unl)</description>
 		<rom name="C.H.E.A.T. (NTSC) (v1.4) (Aftermarket) (Unl).a26" size="8192" crc="e0606ec1" md5="f0a6612088cd402fc58e5833e2c64745" sha1="42c592821747922c409393f5ef592e2cd9c04e06" />
-	</game>
-	<game name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)">
-		<description>Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)</description>
-		<rom name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella).a26" size="32768" crc="7f177e4c" md5="e60ddaf73ee51ecba7dd22219faede50" sha1="5988b25bc64f2c9791c85982acae546c3af29c37" status="none" />
 	</game>
 	<game name="Castle of Devils (NTSC) (v1.0) (Aftermarket) (Unl)">
 		<description>Castle of Devils (NTSC) (v1.0) (Aftermarket) (Unl)</description>
@@ -422,18 +414,6 @@
 		<description>Pineapple 2000 (NTSC) (Aftermarket) (Unl)</description>
 		<rom name="Pineapple 2000 (NTSC) (Aftermarket) (Unl).a26" size="4096" crc="28d0b18c" md5="49ecfe997893f3e16f6d4b836dc21c9a" sha1="73bb4f9d08b9dfa4727276f125739859674a62e1" />
 	</game>
-	<game name="Portal (Demake) (NTSC) (Aftermarket) (ivancilgames)">
-		<description>Portal (Demake) (NTSC) (Aftermarket) (ivancilgames)</description>
-		<rom name="Portal (Demake) (NTSC) (Aftermarket) (ivancilgames).a26" size="4096" crc="97a6c9ec" md5="d011d94d78638d09773af797df45aad8" sha1="2be54553e1366541f6a621ee1e7e64981e28ee3c" />
-	</game>
-	<game name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)">
-		<description>Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)</description>
-		<rom name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry).a26" size="32768" crc="560dac0c" md5="104468e44898b8e9fa4a1500fde8d4cb" sha1="58aa6bba1d0d26c1287135fc9237b684a984b6be" />
-	</game>
-	<game name="Princess Rescue (PAL) (v2013-07-31) (Chris Spry)">
-		<description>Princess Rescue (PAL) (v2013-07-31) (Chris Spry)</description>
-		<rom name="Princess Rescue (PAL) (v2013-07-31) (Chris Spry).a26" size="32768" crc="85b8e00f" md5="0383dc02cb82302da3d155fd108bfe3a" sha1="7380960df4cdce8d3d7318fb003f7bcfde173812" />
-	</game>
 	<game name="Punch Chess (NTSC) (Aftermarket) (Unl)">
 		<description>Punch Chess (NTSC) (Aftermarket) (Unl)</description>
 		<rom name="Punch Chess (NTSC) (Aftermarket) (Unl).a26" size="4096" crc="d78cc534" md5="47195a0fe6ccdd82f09599eb11075a11" sha1="6efb3ac83872e7bf3ed3902db41c32caf66a83cf" />
@@ -617,9 +597,5 @@
 	<game name="Yahtzee (NTSC) (Aftermarket) (Russell Babylon)">
 		<description>Yahtzee (NTSC) (Aftermarket) (Russell Babylon)</description>
 		<rom name="Yahtzee (NTSC) (Aftermarket) (Russell Babylon).a26" size="4096" crc="5c93f4d0" md5="d090836f0a4ea8db9ac7abb7d6adf61e" sha1="6a1e0142c6886a6589a58e029e5aec6b72f7d27f" />
-	</game>
-	<game name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Chris Spry)">
-		<description>Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Chris Spry)</description>
-		<rom name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Chris Spry).a26" size="65536" crc="d57d3189" md5="457b03cd48ff6d895795ef043c6b0f1e" sha1="cbe88e316b471a6476f284df8634d5b646b4bdc5" />
 	</game>
 </datafile>

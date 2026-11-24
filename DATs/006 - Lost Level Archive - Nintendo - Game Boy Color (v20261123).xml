@@ -5,7 +5,7 @@
 		<id>006</id>
 		<name>006 - Lost Level Archive - Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>v20261120</version>
+		<version>v20261123</version>
 		<author>tele</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -17,10 +17,6 @@
 	<game name="Akira DX (World) (v1.35) (Aftermarket) (rigbyisagoodboy)">
 		<description>Akira DX (World) (v1.35) (Aftermarket) (rigbyisagoodboy)</description>
 		<rom name="Akira DX (World) (v1.35) (Aftermarket) (rigbyisagoodboy).gbc" size="2097152" crc="3621ea12" md5="c369943280e02df656e6e4804652e15a" sha1="595bc646000c62c5efc3577a5cb16eafb0e18238" status="none" />
-	</game>
-	<game name="Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin)">
-		<description>Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin)</description>
-		<rom name="Akumanor Gaiden DX (World) (v1.0) (Aftermarket) (Michirin).gbc" size="1048576" crc="66f59440" md5="396e507b1870779bd3c2aa7bd6f0132a" sha1="78331e3a6d3757eefb7696958ce854779878279e" status="none" />
 	</game>
 	<game name="Alche-mouse-t (World) (MVM15) (Aftermarket) (Unl)">
 		<description>Alche-mouse-t (World) (MVM15) (Aftermarket) (Unl)</description>
@@ -206,10 +202,6 @@
 		<description>Fable - 20th Anniversary Demake (World) (v1.0) (Aftermarket) (GB Studio) (james222)</description>
 		<rom name="Fable - 20th Anniversary Demake (World) (v1.0) (Aftermarket) (GB Studio) (james222).gbc" size="2097152" crc="b7cdf437" md5="160d4da4a787f957fbd5079db6ee86b2" sha1="2910f9cc95a2e521abf63d7b79b329216145997c" />
 	</game>
-	<game name="Fear and Hunger (World) (Aftermarket) (darkclaw616)">
-		<description>Fear and Hunger (World) (Aftermarket) (darkclaw616)</description>
-		<rom name="Fear and Hunger (World) (Aftermarket) (darkclaw616).gbc" size="524288" crc="656b42fe" md5="bbad259d61cfd1fee30578b6214d7891" sha1="735c786cbf8f60b51188527286b94ea31229e29e" status="none" />
-	</game>
 	<game name="Final Fantasy (China) (Bootleg) (Waixing) (2004SR05370)">
 		<description>Final Fantasy (China) (Bootleg) (Waixing) (2004SR05370)</description>
 		<rom name="Final Fantasy (China) (Bootleg) (Waixing) (2004SR05370).gbc" size="1048576" crc="0ba8bb72" md5="feb2c6a6e7cf76137ff4e32422f18139" sha1="cb7dc7465e64f563b857804021a69fb7656b67df" status="none" />
@@ -281,10 +273,6 @@
 	<game name="Grand Battle Stadium (World) (v0.2.1) (GB Comp 2021) (Aftermarket) (GB Studio)">
 		<description>Grand Battle Stadium (World) (v0.2.1) (GB Comp 2021) (Aftermarket) (GB Studio)</description>
 		<rom name="Grand Battle Stadium (World) (v0.2.1) (GB Comp 2021) (Aftermarket) (GB Studio).gbc" size="1048576" crc="d9515abf" md5="5c078d0d969c6f05ff4526c44dae0ac3" sha1="f65f2af36430a401ce03212f835242a3e77e36ba" />
-	</game>
-	<game name="Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl)">
-		<description>Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl)</description>
-		<rom name="Hatsune Miku Bomb Squad (World) (v1.3) (Aftermarket) (Unl).gbc" size="524288" crc="b5465484" md5="6364d4ca7ea0f83981e97c12fd08ea97" sha1="4592070930a50e7f21ec10ecf0ef3d2365aec9a7" />
 	</game>
 	<game name="Heart of Arel DX, The (World) (v2.1) (Aftermarket) (meadow drone)">
 		<description>Heart of Arel DX, The (World) (v2.1) (Aftermarket) (meadow drone)</description>
@@ -402,10 +390,6 @@
 		<description>Little Thief (World) (GB Showdown '22) (Aftermarket) (Marvin Mofeed)</description>
 		<rom name="Little Thief (World) (GB Showdown '22) (Aftermarket) (Marvin Mofeed).gbc" size="262144" crc="e52f609b" md5="6f04377978a810c8a37d5d690a27dbd0" sha1="d7508eef7e4322c0a44a6522e84c44237e71d8e8" status="none" />
 	</game>
-	<game name="Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)">
-		<description>Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)</description>
-		<rom name="Loveless Losers (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin).gbc" size="1048576" crc="7db0a6ef" md5="75678f36af1d1678ee0c3e92ed9032e6" sha1="846593b915dc7961805b5f5cdabdba95d57bc047" status="none" />
-	</game>
 	<game name="Luigi's Mansion GBC (World) (GBComp25) (Aftermarket) (Distracted Coder)">
 		<description>Luigi's Mansion GBC (World) (GBComp25) (Aftermarket) (Distracted Coder)</description>
 		<rom name="Luigi's Mansion GBC (World) (GBComp25) (Aftermarket) (Distracted Coder).gbc" size="131072" crc="89ed5d0b" md5="7c3324d9f94f50f7b66c7db5e73b0051" sha1="d2c3cb768e9ca00eb8a8e8623c97389ed20431f6" status="none" />
@@ -425,10 +409,6 @@
 	<game name="Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic)">
 		<description>Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic)</description>
 		<rom name="Masturbrowse SX (World) (Aftermarket) (GB Studio) (Jonotastic).gbc" size="2097152" crc="107e91bc" md5="d00144b1ee100e1ce9d39747e510f25f" sha1="53d3d75b6113adfef2932789809f53d5c3dac8e6" status="none" />
-	</game>
-	<game name="Melanie and the Magic Forest (World) (v2025) (GB Compatible) (Aftermarket) (Unl)">
-		<description>Melanie and the Magic Forest (World) (v2025) (GB Compatible) (Aftermarket) (Unl)</description>
-		<rom name="Melanie and the Magic Forest (World) (v2025) (GB Compatible) (Aftermarket) (Unl).gbc" size="524288" crc="2d0b4ebf" md5="6669ba8e9dcd087124ab657c8a8ad0db" sha1="fe106123c88c965fa23304caddfbfa3f64a46a31" status="none" />
 	</game>
 	<game name="Metal Slug 2001 (China) (Bootleg) (Unl)">
 		<description>Metal Slug 2001 (China) (Bootleg) (Unl)</description>
@@ -482,33 +462,13 @@
 		<description>Obscenture (World) (v1.01) (Aftermarket) (Unl)</description>
 		<rom name="Obscenture (World) (v1.01) (Aftermarket) (Unl).gbc" size="2097152" crc="95b6f7bb" md5="74996e87555cbf6e0e63bc61a43c7ddb" sha1="fc75c0335a98f6444bc5d9bd541c68ba98b19975" />
 	</game>
-	<game name="OrmBlok (World) (Aftermarket) (BenJelter, Technofantasy)">
-		<description>OrmBlok (World) (Aftermarket) (BenJelter, Technofantasy)</description>
-		<rom name="OrmBlok (World) (Aftermarket) (BenJelter, Technofantasy).gbc" size="524288" crc="32ea3e07" md5="eafc504d33043897805815b54ab80adc" sha1="64556945d98e3b4a144342bdcf485b01e463c62b" status="none" />
-	</game>
 	<game name="Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz)">
 		<description>Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz)</description>
 		<rom name="Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz).gbc" size="1048576" crc="3779bf1e" md5="cd88815473884f930302098576754ce1" sha1="98e2532efd381264751d7ac3c26718c6200e4cd0" status="none" />
 	</game>
-	<game name="Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz)">
-		<description>Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz)</description>
-		<rom name="Oshinui Tune (World) (v1.0.3) (Aftermarket) (GB Studio) (megamittz).gbc" size="1048576" crc="ba77e1fa" md5="0a23d354e139f40fe409fce3fc1f503c" sha1="09b35cfab7ee7f5c7f08887e1ffda255b58c3c6a" status="none" />
-	</game>
 	<game name="Our Forgotten Divine (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)">
 		<description>Our Forgotten Divine (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)</description>
 		<rom name="Our Forgotten Divine (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin).gbc" size="1048576" crc="2d951591" md5="69783472f1ed8b6079f19ec25d734825" sha1="da6b7296894b27636c97dde697178763ec109ed5" status="none" />
-	</game>
-	<game name="Paramo Yermo (World) (Ca) (Aftermarket) (GB Studio)">
-		<description>Paramo Yermo (World) (Ca) (Aftermarket) (GB Studio)</description>
-		<rom name="Paramo Yermo (World) (Ca) (Aftermarket) (GB Studio).gbc" size="2097152" crc="e23eefa3" md5="edb99083d0260d3c0ab9446725d4f3fa" sha1="7b60ca219c3cc178e5c59b72801858c6a585b109" />
-	</game>
-	<game name="Paramo Yermo (World) (En) (Aftermarket) (GB Studio)">
-		<description>Paramo Yermo (World) (En) (Aftermarket) (GB Studio)</description>
-		<rom name="Paramo Yermo (World) (En) (Aftermarket) (GB Studio).gbc" size="2097152" crc="ed36f665" md5="1cf039797685a45f5ed64babf9890d77" sha1="bf6a4f2aa57eb09a11f760dc48a7e4cb9da8e48a" />
-	</game>
-	<game name="Paramo Yermo (World) (Es) (Aftermarket) (GB Studio)">
-		<description>Paramo Yermo (World) (Es) (Aftermarket) (GB Studio)</description>
-		<rom name="Paramo Yermo (World) (Es) (Aftermarket) (GB Studio).gbc" size="2097152" crc="2ec2ecc6" md5="e26455fae5f0d9b03d33126809369e75" sha1="c68bf5ec9508bc72b5ddc4036e7a1b7ae4818590" />
 	</game>
 	<game name="Pazaak Battles, The (World) (v1.3) (Aftermarket) (Rubenretro)">
 		<description>Pazaak Battles, The (World) (v1.3) (Aftermarket) (Rubenretro)</description>
@@ -590,18 +550,6 @@
 		<description>Silver Falls - Galaxy Bound Curse (World) (v0.88) (Aftermarket) (Unl)</description>
 		<rom name="Silver Falls - Galaxy Bound Curse (World) (v0.88) (Aftermarket) (Unl).gbc" size="4194304" crc="d041f7a3" md5="3285b020ae9b818086aef6717bd4b7dd" sha1="74a43f4482708ec3c3e95ac56cd25b1537d901d7" />
 	</game>
-	<game name="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)">
-		<description>Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)</description>
-		<rom name="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl).gbc" size="524288" crc="c620e4e6" md5="df2e5192e40caf52dd514895255fd5e5" sha1="546ff05f5803a31936c403988b36a804ad1dccd7" />
-	</game>
-	<game name="Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl)" cloneof="Skinner &amp; the Superintendent (World) (En) (v1.0) (Aftermarket) (Unl)">
-		<description>Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl)</description>
-		<rom name="Skinner &amp; the Superintendent (World) (Pt) (v1.0) (Aftermarket) (Unl).gbc" size="524288" crc="bce552a7" md5="ea90aa4b07d6e1e43434b1ed1b471f4e" sha1="a6a6e3fef9bd3d8344229b9654c8ee8c88f6a864" />
-	</game>
-	<game name="Slender - The 8 Pages (World) (Aftermarket) (Unl)">
-		<description>Slender - The 8 Pages (World) (Aftermarket) (Unl)</description>
-		<rom name="Slender - The 8 Pages (World) (Aftermarket) (Unl).gbc" size="524288" crc="350f7fe6" md5="4165032fb478ebda7e15d35deb5937a8" sha1="e864bd35bf80cf03a45f39111a6b9648df8b7f46" />
-	</game>
 	<game name="Snout (World) (Demo) (v1.3) (Aftermarket) (GB Studio) (Saan Games)">
 		<description>Snout (World) (Demo) (v1.3) (Aftermarket) (GB Studio) (Saan Games)</description>
 		<rom name="Snout (World) (Demo) (v1.3) (Aftermarket) (GB Studio) (Saan Games).gbc" size="524288" crc="2fc1e292" md5="fe7e85cad9b02e8e0f7d9c17aebcff30" sha1="52f54d4bef5dcd94f8dd4171bfd7d8b50a3a96e3" status="none" />
@@ -658,10 +606,6 @@
 		<description>TUNIC (World) (v1.1) (Aftermarket) (Unl)</description>
 		<rom name="TUNIC (World) (v1.1) (Aftermarket) (Unl).gbc" size="524288" crc="4dc4e4a0" md5="5d92f768e7b8d371cc3aac98b3b6a2fe" sha1="cc8a01118c25332b506a380b78c95a5876c17459" />
 	</game>
-	<game name="TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV)">
-		<description>TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV)</description>
-		<rom name="TV-Chan's Great Escape! (World) (v1.0) (Aftermarket) (GB Studio) (nykTV).gbc" size="524288" crc="146fa781" md5="1a3ddd2e8430ee7f754196f6b5202432" sha1="7d6c0b2fa6a211d1a9e3e41edeb3b9c921c4ceb3" status="none" />
-	</game>
 	<game name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)">
 		<description>Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca)</description>
 		<rom name="Twin Peaks - Meanwhile (World) (2021 GB Comp) (Aftermarket) (Tory Sciacca).gbc" size="524288" crc="09225752" md5="d715542e5f6f00884154d0fb8cbc9cb4" sha1="5046b1a1a2f14242d8edd990311ada1ee9e4757b" status="none" />
@@ -682,10 +626,6 @@
 		<description>Volvy's Adventure - DX (World) (Proto)</description>
 		<rom name="Volvy's Adventure - DX (World) (Proto).gbc" size="524288" crc="d18fdfed" md5="03c0e4090b71735a9b629e0d5ac6dd1b" sha1="e3391178094a144ffa90d6e15b137e8490baf2ca" status="none" />
 	</game>
-	<game name="Wicked Wiles (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)">
-		<description>Wicked Wiles (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin)</description>
-		<rom name="Wicked Wiles (World) (v1.0) (Aftermarket) (GB Studio) (Hatsvin).gbc" size="1048576" crc="d342e28a" md5="a52a59f9480766253a3a23d5e083494a" sha1="f8244382392e3ae85a2723f196df3c885afd5d52" status="none" />
-	</game>
 	<game name="Willy Wonderworm (World) (v0.95) (Bung Enterprises 1st GB Coding Comp) (Aftermarket) (Unl)">
 		<description>Willy Wonderworm (World) (v0.95) (Bung Enterprises 1st GB Coding Comp) (Aftermarket) (Unl)</description>
 		<rom name="Willy Wonderworm (World) (v0.95) (Bung Enterprises 1st GB Coding Comp) (Aftermarket) (Unl).gbc" size="32768" crc="210bce6a" md5="509a9b53e45415fa404b1f8c334e2f5b" sha1="5432978ad0ea805e9b807a87ddb6baabb73733d8" />
@@ -697,13 +637,5 @@
 	<game name="Yoshi Joins Bowser (World) (Aftermarket) (GB Studio)">
 		<description>Yoshi Joins Bowser (World) (Aftermarket) (GB Studio)</description>
 		<rom name="Yoshi Joins Bowser (World) (Aftermarket) (GB Studio).gbc" size="4194304" crc="50d28cbd" md5="e383d1b54c470c6ab2a09d43398929a1" sha1="8d2f22d8ad9a48311d27ac5096f7118c0e9e5282" />
-	</game>
-	<game name="Yume Tenshi (World) (v.7.4.3) (Aftermarket) (g0refreak)">
-		<description>Yume Tenshi (World) (v.7.4.3) (Aftermarket) (g0refreak)</description>
-		<rom name="Yume Tenshi (World) (v.7.4.3) (Aftermarket) (g0refreak).gbc" size="4194304" crc="521109d4" md5="ec2544c37e506602eeacceaa2f7c843c" sha1="18e24d86c99b04224cdc0fa3c2ff8225eb72cbe4" status="none" />
-	</game>
-	<game name="Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (MxAshlynn)">
-		<description>Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (MxAshlynn)</description>
-		<rom name="Yurivania III - Circle of the Polycule (World) (v1.5) (Aftermarket) (MxAshlynn).gbc" size="2097152" crc="0ebd50fe" md5="9e679016b9d0e1e5a5039343b36a0a4d" sha1="59dd1d43576c56c8843df2307a5c2ae0ec5331f7" status="none" />
 	</game>
 </datafile>

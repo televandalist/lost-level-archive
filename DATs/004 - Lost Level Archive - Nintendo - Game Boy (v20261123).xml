@@ -5,7 +5,7 @@
 		<id>004</id>
 		<name>004 - Lost Level Archive - Nintendo - Game Boy</name>
 		<description>Nintendo - Game Boy</description>
-		<version>v20261120</version>
+		<version>v20261123</version>
 		<author>tele</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -123,14 +123,6 @@
 		<description>Cheese Terminator Reladed Demade (World) (v1.0) (Aftermarket) (GB Studio)</description>
 		<rom name="Cheese Terminator Reladed Demade (World) (v1.0) (Aftermarket) (GB Studio).gb" size="524288" crc="e113ec89" md5="609796a11b3ce72b01a892c868de1fb6" sha1="8c9d81cb174dda9bb615153e16f43b45d125cd79" />
 	</game>
-	<game name="Ciao Nonna (World) (En,It) (v2.2) (Aftermarket) (GB Studio)">
-		<description>Ciao Nonna (World) (En,It) (v2.2) (Aftermarket) (GB Studio)</description>
-		<rom name="Ciao Nonna (World) (En,It) (v2.2) (Aftermarket) (GB Studio).gb" size="262144" crc="6B19820A" md5="2D6B629AC9898B7688FCC21AD3548EBC" sha1="7D83CB9A091CFBE58EEEB70FA43C35697B82AEA3"/>
-	</game>
-	<game name="Ciao Nonna (World) (Es,Eu) (v2.2) (Aftermarket) (GB Studio)">
-		<description>Ciao Nonna (World) (Es,Eu) (v2.2) (Aftermarket) (GB Studio)</description>
-		<rom name="Ciao Nonna (World) (Es,Eu) (v2.2) (Aftermarket) (GB Studio).gb" size="262144" crc="E7CBFFFE" md5="90FF156A9F31DAB82AC604F3830EDC13" sha1="D14F426C46C93E775CAFF33E51E4ADC2B0D61FF4"/>
-	</game>
 	<game name="Cinnamon &amp; Bean in the Unfriendly Forest (World) (v4.0) (Aftermarket) (GB Studio)">
 		<description>Cinnamon &amp; Bean in the Unfriendly Forest (World) (v4.0) (Aftermarket) (GB Studio)</description>
 		<rom name="Cinnamon &amp; Bean in the Unfriendly Forest (World) (v4.0) (Aftermarket) (GB Studio).gb" size="262144" crc="1d5c8b22" md5="505cfa1ebfb2257e62fd424d41856e8a" sha1="b64b3e36e0729d8470d7dee59924019112f2028e" />
@@ -170,14 +162,6 @@
 	<game name="Dead in My Living Room, The (World) (Aftermarket) (GB Studio)">
 		<description>Dead in My Living Room, The (World) (Aftermarket) (GB Studio)</description>
 		<rom name="Dead in My Living Room, The (World) (Aftermarket) (GB Studio).gb" size="262144" crc="2A4EA175" md5="020397A93CB6B897716C4F261E9A339E" sha1="9AC54DF0BDCDF49895F13FF2EEB65E5231628E0E"/>
-	</game>
-	<game name="Dead Names (World) (Aftermarket) (Unl)">
-		<description>Dead Names (World) (Aftermarket) (Unl)</description>
-		<rom name="Dead Names (World) (Aftermarket) (Unl).gb" size="524288" crc="5baf24f7" md5="b920efd0d74e6a1f57a5237f4ff0c361" sha1="982f4d1e3acbf9200169b52eff2ce4f79114aeed" />
-	</game>
-	<game name="Death of Me, The (World) (v1.0.1) (Aftermarket) (GB Studio) (Cambroth)">
-		<description>Death of Me, The (World) (v1.0.1) (Aftermarket) (GB Studio) (Cambroth)</description>
-		<rom name="Death of Me, The (World) (v1.0.1) (Aftermarket) (GB Studio) (Cambroth).gb" size="262144" crc="4a4f6ccf" md5="846e26403bd93302969e43e2b40d60e2" sha1="4846dcd154268285fc61f31d9a774fd5de76bea3" status="none" />
 	</game>
 	<game name="Deep - Final Mission (Asia) (Multicart Rip) (Unl)">
 		<description>Deep - Final Mission (Asia) (Multicart Rip) (Unl)</description>
@@ -323,10 +307,6 @@
 		<description>Halo - Combat Devolved (World) (Aftermarket) (GB Studio)</description>
 		<rom name="Halo - Combat Devolved (World) (Aftermarket) (GB Studio).gb" size="2097152" crc="460ee3ef" md5="dc06ee0aec594e662e80c2bde217afa1" sha1="5b2eff5fe082b5a02c2f6971a7be436aa36f0678" />
 	</game>
-	<game name="He Fucked The Girl Out of Me (World) (v1.1) (Aftermarket) (GB Studio)">
-		<description>He Fucked The Girl Out of Me (World) (v1.1) (Aftermarket) (GB Studio)</description>
-		<rom name="He Fucked The Girl Out of Me (World) (v1.1) (Aftermarket) (GB Studio).gb" size="1048576" crc="8862ab72" md5="7b0182410ff25d7240827bda438ef05f" sha1="21dd2fe314eaf104e3c5701b7fb87b9e11ee3992" />
-	</game>
 	<game name="Helichoppy (World) (v1.0) (Aftermarket) (Vivian Video)">
 		<description>Helichoppy (World) (v1.0) (Aftermarket) (Vivian Video)</description>
 		<rom name="Helichoppy (World) (v1.0) (Aftermarket) (Vivian Video).gb" size="524288" crc="f1ebf065" md5="971f0a72513a4bb18d19f761f9e40fec" sha1="13f50b87163c65f996063e6d11b9b876c2007398" status="none" />
@@ -346,10 +326,6 @@
 	<game name="Hollow Knight - Sign Mender (World) (Proto) (Aftermarket) (GB Studio) (Elvies)">
 		<description>Hollow Knight - Sign Mender (World) (Proto) (Aftermarket) (GB Studio) (Elvies)</description>
 		<rom name="Hollow Knight - Sign Mender (World) (Proto) (Aftermarket) (GB Studio) (Elvies).gb" size="262144" crc="2ac87a62" md5="dd75654819aa19fd786a7ec9057b13db" sha1="be9f10054c3f8b4af537ef526d6ec7db72de062f" />
-	</game>
-	<game name="Hong Kong 97 GB (World) (v2022) (Aftermarket) (Unl)">
-		<description>Hong Kong 97 GB (World) (v2022) (Aftermarket) (Unl)</description>
-		<rom name="Hong Kong 97 GB (World) (v2022) (Aftermarket) (Unl).gb" size="262144" crc="97abfaa0" md5="757f792dc668537352f037030f659d1f" sha1="8d12129b5982b22f33d1dea351dd96ad0cd10122" />
 	</game>
 	<game name="Horizon - Zero Dawn (World) (Demo) (Aftermarket) (Unl)">
 		<description>Horizon - Zero Dawn (World) (Demo) (Aftermarket) (Unl)</description>
@@ -458,10 +434,6 @@
 	<game name="Off Grid (World) (Aftermarket) (GB Studio)">
 		<description>Off Grid (World) (Aftermarket) (GB Studio)</description>
 		<rom name="Off Grid (World) (Aftermarket) (GB Studio).gb" size="1048576" crc="6c7a37da" md5="0082854daeb4209b64d93bd26ce0073d" sha1="29c8c0e75a2bf73788c6c1c6c471458dbd80d0af" />
-	</game>
-	<game name="Paramo Yermo (World) (Aftermarket) (GB Studio)">
-		<description>Paramo Yermo (World) (Aftermarket) (GB Studio)</description>
-		<rom name="Paramo Yermo (World) (Aftermarket) (GB Studio).gb" size="2097152" crc="ed36f665" md5="1cf039797685a45f5ed64babf9890d77" sha1="bf6a4f2aa57eb09a11f760dc48a7e4cb9da8e48a" />
 	</game>
 	<game name="Persona 4 (World) (Demo) (Aftermarket) (Unl)">
 		<description>Persona 4 (World) (Demo) (Aftermarket) (Unl)</description>
@@ -627,10 +599,6 @@
 		<description>Surfer Bunny (World) (Aftermarket) (GB Studio)</description>
 		<rom name="Surfer Bunny (World) (Aftermarket) (GB Studio).gb" size="131072" crc="68100a9e" md5="32531d617b9031645cddb629fbfd0117" sha1="c28dcd6e8934118c874159cb9ba61dc70515d18d" />
 	</game>
-	<game name="Sushi Nights (World) (v1.0) (Aftermarket) (untoxa)">
-		<description>Sushi Nights (World) (v1.0) (Aftermarket) (untoxa)</description>
-		<rom name="Sushi Nights (World) (v1.0) (Aftermarket) (untoxa).gb" size="131072" crc="971ff0b8" md5="0c08938e3a027abd9cc185ca01a3c2a7" sha1="bd2d4f77ef3248ed29fb8cf2ea769c5ecdb12754" status="none" />
-	</game>
 	<game name="Time to Unwind (World) (v1.0) (Aftermarket) (GB Studio)">
 		<description>Time to Unwind (World) (v1.0) (Aftermarket) (GB Studio)</description>
 		<rom name="Time to Unwind (World) (v1.0) (Aftermarket) (GB Studio).gb" size="1048576" crc="179a156b" md5="e5006cdd137f6fc0f3dd4d321e543055" sha1="cd5e9530334a3b365b43ae80367d63842b22c81a" />
@@ -710,10 +678,6 @@
 	<game name="Yakuza GB (World) (Aftermarket) (Unl)">
 		<description>Yakuza GB (World) (Aftermarket) (Unl)</description>
 		<rom name="Yakuza GB (World) (Aftermarket) (Unl).gb" size="524288" crc="563EE36C" md5="63B8904275BF684DCDB8FACE9FFF93F8" sha1="E83F2B2CD48D2427AE13207D71402D686DCC4373"/>
-	</game>
-	<game name="You Are a Skeleton &amp; That Is a Problem (World) (Aftermarket) (GB Studio)">
-		<description>You Are a Skeleton &amp; That Is a Problem (World) (Aftermarket) (GB Studio)</description>
-		<rom name="You Are a Skeleton &amp; That Is a Problem (World) (Aftermarket) (GB Studio).gb" size="524288" crc="B5A7D219" md5="ABBF60358879B6F47AA61E35695B4995" sha1="8E8248120652E22EBE59F7FA5BE263E9F3D89B14"/>
 	</game>
 	<game name="Yoru no Kasou (World) (Aftermarket) (GB Studio)">
 		<description>Yoru no Kasou (World) (Aftermarket) (GB Studio)</description>

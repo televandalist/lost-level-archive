@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<id>025L</id>
+		<name>025L - Lost Level Archive - Atari - 2600 (Legacy)</name>
+		<description>Atari - 2600 (Legacy)</description>
+		<version>v20261123</version>
+		<author>televandalist</author>
+		<homepage>Lost Level Archive</homepage>
+		<url>https://www.github.com/televandalist/lost-level-archive</url>
+	</header>
+	<game name="Angry Video Game Nerd, The (NTSC) (Aftermarket) (Unl)">
+		<description>Angry Video Game Nerd, The (NTSC) (Aftermarket) (Unl)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Angry Video Game Nerd, The (NTSC) (Aftermarket) (Unl).a26" size="16384" crc="21696547" md5="9150cd982fbd340c75b1371a12796704" sha1="ffc3eff7afc1051716159ddfaf2fe2bf149e5d49" status="none" />
+	</game>
+	<game name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)">
+		<description>Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Carrot Kingdom (NTSC) (Rev 2) (Aftermarket) (Joseph Nesbella).a26" size="32768" crc="7f177e4c" md5="e60ddaf73ee51ecba7dd22219faede50" sha1="5988b25bc64f2c9791c85982acae546c3af29c37" status="none" />
+	</game>
+	<game name="Criminal Pursuit - Eddy Langfinger, der Museumsdieb (PAL) (De)">
+		<description>Criminal Pursuit - Eddy Langfinger, der Museumsdieb (PAL) (De)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Criminal Pursuit - Eddy Langfinger, der Museumsdieb (PAL) (De).a26" size="4096" crc="b93a7346" md5="07973be3ecfd55235bf59aa56bdef28c" sha1="4e1ac830a8cd2ca27f92cb5d7e78c89c563e4c10" status="none" />
+	</game>
+	<game name="Portal (Demake) (NTSC) (Aftermarket) (ivancilgames)">
+		<description>Portal (Demake) (NTSC) (Aftermarket) (ivancilgames)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Portal (Demake) (NTSC) (Aftermarket) (ivancilgames).a26" size="4096" crc="97a6c9ec" md5="d011d94d78638d09773af797df45aad8" sha1="2be54553e1366541f6a621ee1e7e64981e28ee3c" />
+	</game>
+	<game name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)">
+		<description>Princess Rescue (NTSC) (v2013-07-31) (Chris Spry)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Princess Rescue (NTSC) (v2013-07-31) (Chris Spry).a26" size="32768" crc="560dac0c" md5="104468e44898b8e9fa4a1500fde8d4cb" sha1="58aa6bba1d0d26c1287135fc9237b684a984b6be" />
+	</game>
+	<game name="Princess Rescue (PAL) (v2013-07-31) (Chris Spry)">
+		<description>Princess Rescue (PAL) (v2013-07-31) (Chris Spry)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Princess Rescue (PAL) (v2013-07-31) (Chris Spry).a26" size="32768" crc="85b8e00f" md5="0383dc02cb82302da3d155fd108bfe3a" sha1="7380960df4cdce8d3d7318fb003f7bcfde173812" />
+	</game>
+	<game name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Chris Spry)">
+		<description>Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Chris Spry)</description>
+		<comment>In the No Intro DATs</comment>
+		<rom name="Zippy the Porcupine (NTSC) (v2) (Aftermarket) (Chris Spry).a26" size="65536" crc="d57d3189" md5="457b03cd48ff6d895795ef043c6b0f1e" sha1="cbe88e316b471a6476f284df8634d5b646b4bdc5" />
+	</game>
+</datafile>

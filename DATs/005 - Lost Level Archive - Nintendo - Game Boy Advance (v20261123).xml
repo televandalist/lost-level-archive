@@ -5,7 +5,7 @@
 		<id>005</id>
 		<name>005 - Lost Level Archive - Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>v20261120</version>
+		<version>v20261123</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -425,30 +425,6 @@
 	<game name="Xiangui (World) (v20040816) (Unl)">
 		<description>Xiangui (World) (v20040816) (Unl)</description>
 		<rom name="Xiangui (World) (v20040816) (Unl).gba" size="124204" crc="ab7ddb40" md5="2757e5e7b572b708f80dbca245d1b471" sha1="bf0a3c40380a73d2b757ec840766395a05dafaa0" />
-	</game>
-	<game name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (De)">
-		<description>Yu-Gi-Oh! Early Days Collection - Monster Capsule (De)</description>
-		<rom name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (De).gbc" size="2097152" crc="c9e2b613" md5="f487d6784a5b3981f24b333915e3b7ba" sha1="c0c15f21204d4e4cd359ded498cb66d8fdd292cb" />
-	</game>
-	<game name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (En)">
-		<description>Yu-Gi-Oh! Early Days Collection - Monster Capsule (En)</description>
-		<rom name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (En).gbc" size="2097152" crc="88198db7" md5="308ed22c743901070fa520f982f0c95b" sha1="b2503c22c9d9b6e95b5b450251ff20282a0f53da" />
-	</game>
-	<game name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (Es)">
-		<description>Yu-Gi-Oh! Early Days Collection - Monster Capsule (Es)</description>
-		<rom name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (Es).gbc" size="2097152" crc="87c7b4ba" md5="6aa25a34f3d5950e441bee7385b310f0" sha1="606c66f7bb92fea89c74bedc30d5221527459fe2" />
-	</game>
-	<game name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (Fr)">
-		<description>Yu-Gi-Oh! Early Days Collection - Monster Capsule (Fr)</description>
-		<rom name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (Fr).gbc" size="2097152" crc="8ef209b9" md5="dfdc8523939095adf28f4e72d13ff9be" sha1="5517157d4ff86bb370aad292cc8369d29bf64568" />
-	</game>
-	<game name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (It)">
-		<description>Yu-Gi-Oh! Early Days Collection - Monster Capsule (It)</description>
-		<rom name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (It).gbc" size="2097152" crc="975d1612" md5="1ec852688eeb29f14802826e9990de80" sha1="22414be3d2ea7433495b8c769a62beed62d5df97" />
-	</game>
-	<game name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (Ja)">
-		<description>Yu-Gi-Oh! Early Days Collection - Monster Capsule (Ja)</description>
-		<rom name="Yu-Gi-Oh! Early Days Collection - Monster Capsule (Ja).gbc" size="1048576" crc="9187f577" md5="f83db6033b248b047f255230ccbe27d6" sha1="1c1f34307873b2214eceaf9698b685fbf9c098f1" />
 	</game>
 	<game name="Yu-Gi-Oh! Early Days Collection - Reshef of Destruction (Japan)">
 		<description>Yu-Gi-Oh! Early Days Collection - Reshef of Destruction (Japan)</description>

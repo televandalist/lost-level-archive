@@ -5,7 +5,7 @@
 		<id>001L</id>
 		<name>001L - Lost Level Archive - Sega - Mega Drive - Genesis (Legacy)</name>
 		<description>Sega - Mega Drive - Genesis (Legacy)</description>
-		<version>v20260508</version>
+		<version>v20261123</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -39,6 +39,11 @@
 		<description>Metal Gear (World) (Amiga Port) (v1.1) (h0ffman)</description>
 		<comment>In the No Intro DAT</comment>
 		<rom name="Metal Gear (World) (Amiga Port) (v1.1) (h0ffman).md" size="1572864" crc="724fe7b3" md5="c7086ec7bc21096c266eae0eb3b95e93" sha1="89b32e57e2dee000b5a4a6502b70e568637d4fda" />
+	</game>
+	<game name="Metal Gear (World) (v1.2) (Aftermarket) (Unl)">
+		<description>Metal Gear (World) (v1.2) (Aftermarket) (Unl)</description>
+		<comment>In the No Intro DAT</comment>
+		<rom name="Metal Gear (World) (v1.2) (Aftermarket) (Unl).md" size="2097152" crc="68ec8c19" md5="dcdff0b1ab5f502a6550bdca7c018636" sha1="e2df7acc864bcf27bdb983559dd658120a11b624" status="none" />
 	</game>
 	<game name="Sonic the Hedgehog 3 - Paramount Promotional Cart (USA) (Aftermarket)">
 		<description>Sonic the Hedgehog 3 - Paramount Promotional Cart (USA) (Aftermarket)</description>
