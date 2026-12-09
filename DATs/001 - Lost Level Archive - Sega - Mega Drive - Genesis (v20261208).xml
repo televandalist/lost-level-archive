@@ -5,7 +5,7 @@
 		<id>001</id>
 		<name>001 - Lost Level Archive - Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>v20261123</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -61,6 +61,10 @@
 	<game name="Lost Vikings, The (USA) (Blizzard Arcade Collection)">
 		<description>Lost Vikings, The (USA) (Blizzard Arcade Collection)</description>
 		<rom name="Lost Vikings, The (USA) (Blizzard Arcade Collection).md" size="1048576" crc="5cc41d7b" md5="989910b5e8f26091226559764517511c" sha1="abbbc473e0641de79defbc33ad76be84af8d5a3a" />
+	</game>
+	<game name="Lyle in Cube Sector (World) (v1.02) (Aftermarket) (Unl)">
+		<description>Lyle in Cube Sector (World) (v1.02) (Aftermarket) (Unl)</description>
+		<rom name="Lyle in Cube Sector (World) (v1.02) (Aftermarket) (Unl).md" size="2097152" crc="e26064da" md5="02c6ee4111f5e228ca15d4ca96d7b217" sha1="0bd0a66b3cd46b79d401b19c50e1dd9a5b836d78" status="none" />
 	</game>
 	<game name="Memory (USA) (AtGames) (Bootleg)">
 		<description>Memory (USA) (AtGames) (Bootleg).md</description>

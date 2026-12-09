@@ -5,7 +5,7 @@
 		<id>029</id>
 		<name>029 - Lost Level Archive - Microsoft - MSX - ROM</name>
 		<description>Microsoft - MSX - ROM</description>
-		<version>v20260531</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -1749,6 +1749,30 @@
 	<game name="XSpelunker (2017) (v1.4.3) (32K) (Brain Games)">
 		<description>XSpelunker (2017) (v1.4.3) (32K) (Brain Games)</description>
 		<rom name="XSpelunker (2017) (v1.4.3) (32K) (Brain Games).rom" size="32768" crc="2cd7d688" md5="3c4a05c9f667362c317510ed8c55fec4" sha1="cb1ed9d5383561d18a92a91ede08275cea1e66dd" status="none" />
+	</game>
+	<game name="X-Spelunker 2 (2026) (v0.4 Beta) (Brain Games)">
+		<description>X-Spelunker 2 (2026) (v0.4 Beta) (Brain Games)</description>
+		<rom name="X-Spelunker 2 (2026) (v0.4 Beta) (Brain Games).rom" size="507904" crc="1d72cdaf" md5="47e3b89736fe7ec76887c8a36de0bccd" sha1="e294280198ec79d1877043ed8a89da3141d7285b" status="none" />
+	</game>
+	<game name="X-Spelunker 2 (2026) (v1.0) (Brain Games)">
+		<description>X-Spelunker 2 (2026) (v1.0) (Brain Games)</description>
+		<rom name="X-Spelunker 2 (2026) (v1.0) (Brain Games).rom" size="507904" crc="e234d3de" md5="11627cd205011f0c8f4d8bc1f721ad1f" sha1="b02af5f75d2c00f99677c14b61940034139c1601" status="none" />
+	</game>
+	<game name="X-Spelunker 2 (2026) (v1.1) (Brain Games)">
+		<description>X-Spelunker 2 (2026) (v1.1) (Brain Games)</description>
+		<rom name="X-Spelunker 2 (2026) (v1.1) (Brain Games).rom" size="507904" crc="4491aaa4" md5="12bd570e22fb05fc7dcfa5366306d1ec" sha1="db868864dacc4bd9f653c391c634b6ce661d9703" status="none" />
+	</game>
+	<game name="X-Spelunker 2 (2026) (v1.2) (Brain Games)">
+		<description>X-Spelunker 2 (2026) (v1.2) (Brain Games)</description>
+		<rom name="X-Spelunker 2 (2026) (v1.2) (Brain Games).rom" size="507904" crc="b254f682" md5="2bb0422b5a996597714ee66ec8af2ea5" sha1="dad639bdf883aaea8d55288f944ef7299a54d694" status="none" />
+	</game>
+	<game name="X-Spelunker 2 (2026) (v1.3) (Brain Games)">
+		<description>X-Spelunker 2 (2026) (v1.3) (Brain Games)</description>
+		<rom name="X-Spelunker 2 (2026) (v1.3) (Brain Games).rom" size="507904" crc="bc22a6cc" md5="9488f90949ef0deb77060b353cb5f9ba" sha1="a34d094a3eaa06a9b76a6a452186d6ef7dee5cb7" status="none" />
+	</game>
+	<game name="X-Spelunker 2 (2026) (v1.4) (Brain Games)">
+		<description>X-Spelunker 2 (2026) (v1.4) (Brain Games)</description>
+		<rom name="X-Spelunker 2 (2026) (v1.4) (Brain Games).rom" size="524288" crc="7878c128" md5="43218b138042972a3789f241e4723aec" sha1="1e237b3188a244f2dec35afba1a7b3416ee6d052" status="none" />
 	</game>
 	<game name="Yahtzee (2007) (dvik)">
 		<description>Yahtzee (2007) (dvik)</description>

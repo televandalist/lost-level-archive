@@ -5,7 +5,7 @@
 		<id>009</id>
 		<name>009 - Lost Level Archive - Sega - Sega CD</name>
 		<description>Sega - Sega CD</description>
-		<version>v20260122</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -67,5 +67,10 @@
 		<description>Riley's Letter Recycle (USA) (v2011-07-01) (bgvanbur)</description>
 		<rom name="Riley's Letter Recycle (USA) (v2011-07-01) (bgvanbur).bin" size="1095680" crc="EB76C863" md5="EDA749827F62224EDDF8C17F3F5E2558" sha1="C0520E63D7791E07E7D6ABEB2AE61D2A05C31CA6"/>
 		<rom name="Riley's Letter Recycle (USA) (v2011-07-01) (bgvanbur).cue" size="145" crc="a46d714a" md5="a641df4460c965f28aa5dabdca395956" sha1="682b8a6bad066e939438320a7e85e6878e196c6b" />
+	</game>
+	<game name="Tower Run (USA) (Demo) (Aftermarket) (Jenovi)">
+		<description>Tower Run (USA) (Demo) (Aftermarket) (Jenovi)</description>
+		<rom name="Tower Run (USA) (Demo) (Aftermarket) (Jenovi).bin" size="705600" crc="02864c0e" md5="1234dd57f3af7775d57493b54d59bceb" sha1="aa64beff052e53741bba9c2f10aa781d05c96e38" status="none" />
+		<rom name="Tower Run (USA) (Demo) (Aftermarket) (Jenovi).cue" size="103" crc="c71406ab" md5="7581ef6ec534432ea8cc58f26dd07d43" sha1="185267d92c7e897bae32e153030d12205fb5e591" status="none" />
 	</game>
 </datafile>

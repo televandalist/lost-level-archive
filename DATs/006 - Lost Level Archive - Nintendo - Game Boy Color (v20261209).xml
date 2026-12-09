@@ -5,7 +5,7 @@
 		<id>006</id>
 		<name>006 - Lost Level Archive - Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>v20261123</version>
+		<version>v20261209</version>
 		<author>tele</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -190,6 +190,10 @@
 		<description>DE '22 (World) (v1.0.3) (Aftermarket) (Unl)</description>
 		<rom name="DE '22 (World) (v1.0.3) (Aftermarket) (Unl).gbc" size="524288" crc="a25e36ec" md5="55d9bf25d3c02a160e76c798923c3874" sha1="29e117c6555da9157d602a66b12c9fc18a7179eb" />
 	</game>
+	<game name="DIYU - The Ten Courts (World) (v1.0) (Aftermarket) (Spencer Churchill)">
+		<description>DIYU - The Ten Courts (World) (v1.0) (Aftermarket) (Spencer Churchill)</description>
+		<rom name="DIYU - The Ten Courts (World) (v1.0) (Aftermarket) (Spencer Churchill).gbc" size="524288" crc="d905f861" md5="c7527fbe168917ae76fe17a23feb4417" sha1="a5823d21d372f95372390951aa4178b08af1c981" status="none" />
+	</game>
 	<game name="Double Duck (World) (Aftermarket) (v1.0) (Tardigrade)">
 		<description>Double Duck (World) (Aftermarket) (v1.0) (Tardigrade)</description>
 		<rom name="Double Duck (World) (Aftermarket) (v1.0) (Tardigrade).gbc" size="131072" crc="82a8d2c6" md5="8fe0808852e8d7d047a342952feff10d" sha1="80cfb39816bd9632b9847f53ed67ed1ccb407908" status="none" />
@@ -305,6 +309,10 @@
 	<game name="Huxley Pig GBC (World) (v2025) (Aftermarket) (László Rajcsányi)">
 		<description>Huxley Pig GBC (World) (v2025) (Aftermarket) (László Rajcsányi)</description>
 		<rom name="Huxley Pig GBC (World) (v2025) (Aftermarket) (László Rajcsányi).gbc" size="524288" crc="9245fa9f" md5="8d8fc1baa93e7505f84e89febe700f03" sha1="601acc4404b3fb3d553c2d1b4a401c3355e82f62" status="none" />
+	</game>
+	<game name="Infinity (World) (En) (2025 Demo) (Aftermarket) (Incube8)">
+		<description>Infinity (World) (En) (2025 Demo) (Aftermarket) (Incube8)</description>
+		<rom name="Infinity (World) (En) (2025 Demo) (Aftermarket) (Incube8).gbc" size="4194304" crc="ade16678" md5="18595616bb6721ba6822abba63192918" sha1="67045dd4e77706e1d566176355ca5d3c1d1e6a72" status="none" />
 	</game>
 	<game name="Inventory Full (World) (v1.0.3) (Aftermarket) (Unl)">
 		<description>Inventory Full (World) (v1.0.3) (Aftermarket) (Unl)</description>
@@ -462,6 +470,46 @@
 		<description>Obscenture (World) (v1.01) (Aftermarket) (Unl)</description>
 		<rom name="Obscenture (World) (v1.01) (Aftermarket) (Unl).gbc" size="2097152" crc="95b6f7bb" md5="74996e87555cbf6e0e63bc61a43c7ddb" sha1="fc75c0335a98f6444bc5d9bd541c68ba98b19975" />
 	</game>
+	<game name="Of the World (World) (v1.0) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.0) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.0) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="beca381f" md5="61a83f46bbc8c6e1b5c6704c9dc14748" sha1="0d5e9576931f90de74621641a7aa98f1eecebd57" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.1) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.1) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.1) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="d708cb09" md5="a99678392cb3343e6fb712cc7412c3d6" sha1="01470fdcb9feb2db166a5c3ceb56b6c3eb249c30" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.2) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.2) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.2) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="b30e81d6" md5="3ace5d7688deb77dec5df4305098ca7a" sha1="91d21e82efa00b3939cb3b5dc2addcd96d06de59" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.3) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.3) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.3) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="2120998c" md5="ebc1ee83f627cd6e8a0c50b939e720c5" sha1="f257be0acb0fed68a76b6676e586c9ebf5c11a91" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.5) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.5) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.5) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="7a198992" md5="347cca05d2b44ac2d84f3174c4da9ff8" sha1="d76ad56f9245d649ded391a14b8a2e21cee640a1" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.5.2) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.5.2) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.5.2) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="0fa77d36" md5="3fbeae1569ea7c976a274e99f59cf02e" sha1="f2be4a74b60a2d67de6f11afd0dc1b37cccac49c" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="b9a68ca3" md5="452151fd8768842f4067fd4237364666" sha1="a9d944895641852be7b149da48a49984f82aeeef" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl)">
+		<description>Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="d9817f2c" md5="aea797f57a359bd41e99a420090bf419" sha1="b4e86d811719b20c72359a6fb79f64431d962594" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl)">
+		<description>Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="62ee93a9" md5="caa4445a648425c2f777d7c734394b35" sha1="6e091aefa49a5a495892ca73eb61dd71d87a1fab" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
+		<description>Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="431e32c0" md5="3ab1c7333497a3ebab4de48c3c4a33ad" sha1="d89d8fdbdeccaa960043ea871d26535d304f7c09" status="none" />
+	</game>
 	<game name="Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz)">
 		<description>Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz)</description>
 		<rom name="Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz).gbc" size="1048576" crc="3779bf1e" md5="cd88815473884f930302098576754ce1" sha1="98e2532efd381264751d7ac3c26718c6200e4cd0" status="none" />
@@ -577,6 +625,10 @@
 	<game name="Super Doggo WOW WAN (World) (Aftermarket) (Unl)">
 		<description>Super Doggo WOW WAN (World) (Aftermarket) (Unl)</description>
 		<rom name="Super Doggo WOW WAN (World) (Aftermarket) (Unl).gbc" size="1048576" crc="02111d9d" md5="b9032a7c44305f4fbba30891427c03fb" sha1="ad86d1447d5d2588a1d9b7af080a14957dcf3bd6" />
+	</game>
+	<game name="Super Meat Game Boy (World) (v0.95a) (Aftermarket) (hellzblazez)">
+		<description>Super Meat Game Boy (World) (v0.95a) (Aftermarket) (hellzblazez)</description>
+		<rom name="Super Meat Game Boy (World) (v0.95a) (Aftermarket) (hellzblazez).gbc" size="524288" crc="2be6583b" md5="c3d3a8bde6277e14b265a89b33d490a1" sha1="e3f800162789f3401ec830f7a591f6199533cd9c" status="none" />
 	</game>
 	<game name="Surgeon, The (World) (Aftermarket) (Crab Meat)">
 		<description>Surgeon, The (World) (Aftermarket) (Crab Meat)</description>

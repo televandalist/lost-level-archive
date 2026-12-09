@@ -5,7 +5,7 @@
 		<id>005</id>
 		<name>005 - Lost Level Archive - Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>v20261123</version>
+		<version>v20261209</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -342,6 +342,10 @@
 		<description>SonyC (World) (Demo - MSX Port) (Unl)</description>
 		<rom name="SonyC (World) (Demo - MSX Port) (Unl).gba" size="372744" crc="dfd9c36a" md5="2dfeaaab827614e32b8868e522be4783" sha1="876b7caba27a24947b943d61bc4a998f2c59c6ab" />
 	</game>
+	<game name="Spindown (World) (GBA Jam 2026) (Aftermarket) (sfiera)">
+		<description>Spindown (World) (GBA Jam 2026) (Aftermarket) (sfiera)</description>
+		<rom name="Spindown (World) (GBA Jam 2026) (Aftermarket) (sfiera).gba" size="60604" crc="b3d30187" md5="75738fa28ba4e47b35b4437f0ebd5856" sha1="a083e06f68317843a6affe4c4f68cf3ae1fd7b78" status="none" />
+	</game>
 	<game name="Sudoku Micro (World) (Aftermarket) (Unl)">
 		<description>Sudoku Micro (World) (Aftermarket) (Unl)</description>
 		<rom name="Sudoku Micro (World) (Aftermarket) (Unl).gba" size="1590116" crc="b88795ac" md5="f8931a1a9a842de8e11e39223350af60" sha1="d15a759a6673f8b6ffe7ec95c170bbc7e85ee07b" />
@@ -361,6 +365,10 @@
 	<game name="Super Mario - The Last GBA Quest (World) (v2.00) (Aftermarket) (Unl)">
 		<description>Super Mario - The Last GBA Quest (World) (v2.00) (Aftermarket) (Unl)</description>
 		<rom name="Super Mario - The Last GBA Quest (World) (v2.00) (Aftermarket) (Unl).gba" size="13253992" crc="b6ded5a3" md5="d6b69c7d686163350141a5860d1599ad" sha1="bc3106d88cffd0d127898d5739d850cb3eea7ca2" />
+	</game>
+	<game name="Super Smash Land for GBA (World) (v20261022) (Aftermarket) (EmCamsito)">
+		<description>Super Smash Land for GBA (World) (v20261022) (Aftermarket) (EmCamsito)</description>
+		<rom name="Super Smash Land for GBA (World) (v20261022) (Aftermarket) (EmCamsito).gba" size="26517356" crc="a95f1b7d" md5="77c7b8e0e051534f22680d9d868bdac6" sha1="aa0057a610e668710074d7c967e06cedae87a322" status="none" />
 	</game>
 	<game name="Super Wings (World) (NEO Spring Coding Compo 2008) (Aftermarket) (Unl)">
 		<description>Super Wings (World) (NEO Spring Coding Compo 2008) (Aftermarket) (Unl)</description>

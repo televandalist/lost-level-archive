@@ -5,7 +5,7 @@
 		<id>040</id>
 		<name>040 - Lost Level Archive - Sega - Dreamcast - BIN-CUE</name>
 		<description>Sega - Dreamcast - BIN-CUE</description>
-		<version>v20260922</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -16,6 +16,23 @@
 		<rom name="Dino Crisis (USA) (Ru) (ViT Co.,Akella,Dreamrus) (Track 2).bin" size="1589952" crc="8557fcaa" md5="824ff123fbce45b5883962eb3fa43cab" sha1="a3705cb0ce53c7adf906c5af76887406984de6a9" status="none" />
 		<rom name="Dino Crisis (USA) (Ru) (ViT Co.,Akella,Dreamrus) (Track 3).bin" size="1185760800" crc="d54cddbc" md5="f29b937cbf5f4fe9351d478a7ad9b395" sha1="25672852227754594613e9a53382cde64031422b" status="none" />
 		<rom name="Dino Crisis (USA) (Ru) (ViT Co.,Akella,Dreamrus).cue" size="438" crc="dd27f414" md5="831c3b79fd17910b13c9f0afc8856d4f" sha1="273a96ae9aae0246cc1558336d83661fe0742c4d" status="none" />
+	</game>
+	<game name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea)">
+		<description>Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea)</description>
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea) (Track 01).bin" size="1486464" crc="053016cb" md5="4a19c8c76c82d639192513233cf05e07" sha1="145f378c9691422f19115c3d8c468b1d6341364c" status="none" />
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea) (Track 02).bin" size="2088576" crc="1859ea65" md5="652a31166a58b8f933e8a924e7c88780" sha1="0ecd537e42946f3e74c80c9fcb8d0bccccfc96f1" status="none" />
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea) (Track 03).bin" size="474758256" crc="287d9e47" md5="5442db4d6cafd7875b0be7a502e53ee8" sha1="1869b4d5b5fe77afd6520e2015b6240f14afb587" status="none" />
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea) (Track 04).bin" size="32422320" crc="d248728a" md5="2fd4b04415e0f59a90448e4c82273f3e" sha1="58f75c516fd5fba0ec7769032e3d4e32822ee13b" status="none" />
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea) (Track 05).bin" size="33332544" crc="1bdc1b0f" md5="42f585a95850476f6980f205e0c5ef63" sha1="bf25d6883b66be1aa34393e9cceb3a34e3be8829" status="none" />
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea) (Track 06).bin" size="645247680" crc="24ce14f5" md5="3e95cbabe5b14883cd52794ffac93cc6" sha1="a686436b9f8f5cc746822a53613cbf5e08928b1a" status="none" />
+		<rom name="Magic - The Gathering (Japan) (En) (v1.2) (AstraleAmalthea).cue" size="895" crc="fff73ddd" md5="18f4d440a5ab4b8ed754524f3a17b6f9" sha1="fe90ce800a8000c031505b488c6627a672250113" status="none" />
+	</game>
+	<game name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)">
+		<description>Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey)</description>
+		<rom name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey) (Track 01).bin" size="1058400" crc="8990e0f6" md5="037e846bf5bc602251c40c8497fa3a1b" sha1="fa309e44461f58040ba96d66e34baea1388a1fb3" status="none" />
+		<rom name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey) (Track 02).bin" size="11301360" crc="2071c208" md5="cbc68d820337c60c67c6d94aed90212a" sha1="9eb55fe2ccc6dd9bdaeda3960e5cd5fe8ef4b501" status="none" />
+		<rom name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey) (Track 03).bin" size="1186113600" crc="293326ec" md5="d00f4996ab688927609286f711a253cd" sha1="ee50a18fb459e663c9c48bb0f98543672f287c6d" status="none" />
+		<rom name="Napple Tale - Arsia in Daydream (Japan) (En) (v1.1) (Cargodin, flukeylukey).cue" size="522" crc="b4757482" md5="fa533a95266107093cc5033999bdaf95" sha1="51c59818322a57f14bf753000d79ab4753a12e84" status="none" />
 	</game>
 	<game name="Quake (USA) (2000-10-13) (Prototype) (Titanium Studios)">
 		<description>Quake (USA) (2000-10-13) (Prototype) (Titanium Studios)</description>

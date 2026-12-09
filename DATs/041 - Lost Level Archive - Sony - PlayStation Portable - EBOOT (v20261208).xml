@@ -5,7 +5,7 @@
 		<id>041</id>
 		<name>041 - Lost Level Archive - Sony - PlayStation Portable (EBOOT)</name>
 		<description>Sony - PlayStation Portable (EBOOT)</description>
-		<version>v20260825</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -9655,6 +9655,136 @@
 		<rom name="HOW.Lua" size="617" crc="c6c8bb5a" md5="725cca7d5fe72e15f4d664a03de0d690" sha1="222b014e96a22beaa008d1c3d3ddbb122ba67bd5" status="none" />
 		<rom name="oneFont.pgf" size="1581700" crc="428a1a18" md5="0ed527caf6befe752f759e5de14cf025" sha1="9ee2931e477cf10bc0b764714e9f0a21aaaed3b4" status="none" />
 		<rom name="SCRIPT.lua" size="2251" crc="d01f2c50" md5="e4fb63c37584729ca3d4a13fda9aa5f1" sha1="c1e4f118937446729db331e4af077ffa1d86fc92" status="none" />
+	</game>
+	<game name="Subway Surfers (World) (v1.12) (Champi12)">
+		<description>Subway Surfers (World) (v1.12) (Champi12)</description>
+		<rom name="data\anim.bin" size="2810412" crc="c78bb11e" md5="d047728465d5ab97076b46898af0c145" sha1="ff47da9111c0a9e04a402596d52ffd3c409cedec" status="none" />
+		<rom name="data\boardanim.bin" size="848292" crc="9f0e527d" md5="782a981c444b22c510e8abd7477277b5" sha1="e60813d09f52305519e13acb93d7ae9fd33dc9c7" status="none" />
+		<rom name="data\boards.bin" size="18024" crc="9704dfdd" md5="af5e79c832652aed94c4859371cf7060" sha1="6e172336af939b82b61878acc8a7f921d059658d" status="none" />
+		<rom name="data\chars14.bin" size="2801676" crc="e0f48106" md5="3f898339c9968714b3240a062fed2267" sha1="5262f2e8abc4186aea6e6712bcc3bdc0cabedf01" status="none" />
+		<rom name="data\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\hw_mesh.bin" size="160936" crc="0ddc0745" md5="a22c73f1a78bdd222235d091a4eba536" sha1="300130bf5862faaa794c9e2a23b0dfb3b9dcfd83" status="none" />
+		<rom name="data\hw_tex.bin" size="7832208" crc="5d00a0a3" md5="dc845326e7fd3c707129c6965a40591c" sha1="294e30f70ae89d5fd3b49c1ffb8e5727f829ae1b" status="none" />
+		<rom name="data\mat.bin" size="1772" crc="70fd636b" md5="5d737ab65a10d38504e6159aa7b656e5" sha1="9e01208aedf249539fe60533554720efeaeeed04" status="none" />
+		<rom name="data\mesh.bin" size="6823064" crc="5d045515" md5="4d79f4edb795a42e391c7bab9ccc4503" sha1="224d7f70043af4b75fea7ef4d77962b4f67643f0" status="none" />
+		<rom name="data\outfits.bin" size="1372" crc="6bf3373c" md5="84abfd59b0e4a1a0a62e2750badba1f3" sha1="7433ba0fb43839738b288cd442600b95b0179d07" status="none" />
+		<rom name="data\sfx.bin" size="1059240" crc="cecb27ef" md5="4e031e46c661bcf6496659cb574215d2" sha1="9d18a916ebf8a1087c2ef7f128d8588aded4d12c" status="none" />
+		<rom name="data\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\tex.bin" size="7058752" crc="94129195" md5="e908c3645337a801e6cbeddaf3a78c6e" sha1="07b2cef3ef4fefd1b8c462e8fddafa8aeba7b346" status="none" />
+		<rom name="data\thumb.bin" size="17472" crc="c1d0f419" md5="4132c5da1fb2f0aaeb746c4fcc07b41f" sha1="103850610b6f9f2f2326c62819f68050a7cf3c6d" status="none" />
+		<rom name="data\ui.bin" size="59766" crc="ab6183d9" md5="363bc4591ff7e0dbd47a0a30edbd7871" sha1="c289fc9e1d74a1eebac0aa8bf63279e5805aa89b" status="none" />
+		<rom name="data\world.bin" size="703480" crc="8c2b078b" md5="fdd0bd7198e4725983d0cf225f7c9a10" sha1="8934ce1a0f5db54b7b28a189c649b8706bc43c77" status="none" />
+		<rom name="data\music\deat mystery combo.mp3" size="45453" crc="4addc50d" md5="88040533cd38e645cafd9f90f21f76e8" sha1="da31b2aabf60a4e22b318523ff692bc7a54542d0" status="none" />
+		<rom name="data\music\Hr_gui_cash.mp3" size="29466" crc="342f58ba" md5="3ff9abbfaa0702f548bbe904935fd6e8" sha1="faa7fe15facb26b37f875de7bcae6edad24e97ef" status="none" />
+		<rom name="data\music\Hr_music_newFunky.mp3" size="1655745" crc="08961e02" md5="89cc2c2ff96855109f9f42d0ab423064" sha1="a801998352ef72ed140ba537265c307714a0f7e2" status="none" />
+		<rom name="data\music\Hr_mysteryBoxOpen.mp3" size="96235" crc="32f582de" md5="1bb0ce6c75206a684f1863ca730f33c6" sha1="36949e07fd2cb25cf3f20822d08c06a4f93c4b0a" status="none" />
+		<rom name="data\w15\anim.bin" size="2825400" crc="67e529d4" md5="f4a150cf856ccffe55c57bb1742c28d6" sha1="4b19f61cd239787a75bb1afd2ed4370d912b4231" status="none" />
+		<rom name="data\w15\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w15\mat.bin" size="2948" crc="6a56ea0d" md5="2c4e0ee2cb6824d1cd85f99cbd454f08" sha1="ea4e7f580e5e8ab95fcb606a19ef78a93d4953ff" status="none" />
+		<rom name="data\w15\mesh.bin" size="5685472" crc="81a30b19" md5="a409339468f385e91581907b9596f69e" sha1="a8c8d48e345d43422d76df24f7d74d353e346204" status="none" />
+		<rom name="data\w15\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w15\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w15\tex.bin" size="7704448" crc="bd034119" md5="a92b29535a72b6f2c86b45b7bc63f9f5" sha1="7c5956c7c0c26cf123cf6119c62f10709296c53c" status="none" />
+		<rom name="data\w15\thumb.bin" size="17472" crc="4a922b50" md5="9a2d60991814ef13fe3b1bf95ee100f4" sha1="09f52570b054306d02ed6b3ca00596ea68409852" status="none" />
+		<rom name="data\w15\thumb_xmas.bin" size="17472" crc="b758951d" md5="a87c12b20e6ba89ec2610550e86bd64d" sha1="2a4e4d5668b690ca26410dc7f43fdafaa7b46215" status="none" />
+		<rom name="data\w15\ui.bin" size="59766" crc="3d4e38f9" md5="7d12ff7599a14e5ef8b2f070afbe0ed5" sha1="403f1907e8389fdbc9cc7842e8a836c6806007e6" status="none" />
+		<rom name="data\w15\world.bin" size="1027588" crc="4c4db7eb" md5="bdc7602bf574c95f5017484177f1976f" sha1="fde6a67213306935eede43bd9aeff8cff373a887" status="none" />
+		<rom name="data\w15\xm_mesh.bin" size="2956224" crc="026810f5" md5="7f628edb597036de31332711c68fe184" sha1="cdc20bf1538a006335d5bffe2cbdfae04a81ca45" status="none" />
+		<rom name="data\w15\xm_tex.bin" size="1119504" crc="0b6eda2f" md5="d940200b1377a701278a452eca5041b1" sha1="6019fbb6be1f14513b7c387b89c94800857137ec" status="none" />
+		<rom name="data\w16\anim.bin" size="2825400" crc="67e529d4" md5="f4a150cf856ccffe55c57bb1742c28d6" sha1="4b19f61cd239787a75bb1afd2ed4370d912b4231" status="none" />
+		<rom name="data\w16\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w16\mat.bin" size="2948" crc="6a56ea0d" md5="2c4e0ee2cb6824d1cd85f99cbd454f08" sha1="ea4e7f580e5e8ab95fcb606a19ef78a93d4953ff" status="none" />
+		<rom name="data\w16\mesh.bin" size="5783120" crc="e5b1b6f1" md5="529f133b6c9a4a16b9c7d67728e95778" sha1="12403d2521641cd0f67233ad6813bf6d553224c1" status="none" />
+		<rom name="data\w16\meshes.txt" size="2843" crc="39d7dd81" md5="76c7abe4638e09be054921be938ee0ad" sha1="f1cbb4495a5465989ede31555564c3513cda032e" status="none" />
+		<rom name="data\w16\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w16\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w16\tex.bin" size="7704448" crc="7f9da7b6" md5="f1b8fb8daa1a539f2caf297f4da8f5de" sha1="74d91edc113f4b15485420bd3b98bfb317228dc3" status="none" />
+		<rom name="data\w16\thumb.bin" size="17472" crc="7ddb5f80" md5="7e1f2855aa95c0ba14c72ff10f9ebaf4" sha1="cd32466ec25388109c2f577179b386d5ee90b247" status="none" />
+		<rom name="data\w16\ui.bin" size="59702" crc="770e3235" md5="f0c35a5aeec96601dd1f361ac6c51d99" sha1="b3f17486b9166881762b80ce9ea15cfdaec8f807" status="none" />
+		<rom name="data\w16\world.bin" size="1026868" crc="c09bd57b" md5="0f64712d3bce3042c7c8289480146912" sha1="662f5adeab2dff0dd0affd236808215148432a48" status="none" />
+		<rom name="data\w17\anim.bin" size="2825400" crc="67e529d4" md5="f4a150cf856ccffe55c57bb1742c28d6" sha1="4b19f61cd239787a75bb1afd2ed4370d912b4231" status="none" />
+		<rom name="data\w17\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w17\mat.bin" size="2948" crc="6a56ea0d" md5="2c4e0ee2cb6824d1cd85f99cbd454f08" sha1="ea4e7f580e5e8ab95fcb606a19ef78a93d4953ff" status="none" />
+		<rom name="data\w17\mesh.bin" size="5437736" crc="f74c1b25" md5="5906bacaad8bcc24707275ac1512fb92" sha1="54e9e114fd090b7afff52b1c99d4e1e46a200816" status="none" />
+		<rom name="data\w17\meshes.txt" size="2840" crc="3a4a7778" md5="e259b6ab8bd9def5310f349499295d28" sha1="270a309e71a9c221de22745d292dfa536cf114f2" status="none" />
+		<rom name="data\w17\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w17\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w17\tex.bin" size="7704448" crc="debaa150" md5="ac554e02f493ed96d9a278c026ec804e" sha1="3908b6753ff0a0dc20f5855cd007a0ee198ab691" status="none" />
+		<rom name="data\w17\thumb.bin" size="17472" crc="b2d80552" md5="210899da053226fc67f54f3b918a32ce" sha1="f84102e7d738fcb086ebecb60f4c35039445eb07" status="none" />
+		<rom name="data\w17\ui.bin" size="59766" crc="3d4e38f9" md5="7d12ff7599a14e5ef8b2f070afbe0ed5" sha1="403f1907e8389fdbc9cc7842e8a836c6806007e6" status="none" />
+		<rom name="data\w17\world.bin" size="1026868" crc="c09bd57b" md5="0f64712d3bce3042c7c8289480146912" sha1="662f5adeab2dff0dd0affd236808215148432a48" status="none" />
+		<rom name="data\w18\anim.bin" size="2821732" crc="b4551d1d" md5="6d15babd8f61b2798509117b88871100" sha1="1d03b1c30fdd8e626a144d16ad1822559a84a01f" status="none" />
+		<rom name="data\w18\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w18\mat.bin" size="2780" crc="c294faf4" md5="814614d2e4f81f639661116843cd4fea" sha1="1025ea56933d6d31c0bc4589c2f272315a6d3bc9" status="none" />
+		<rom name="data\w18\mesh.bin" size="5725288" crc="3e362c32" md5="f2f4782abec54466730a3577dad251e9" sha1="a697e5f9faaf9eeb2386701991847e1210386cc1" status="none" />
+		<rom name="data\w18\meshes.txt" size="2813" crc="6b0b9c58" md5="fdd2224f3d11c8aa15a9dc85909f3ad1" sha1="0ad6a5ea9b76dbd3941f825eb5bfdef14b2c7c7d" status="none" />
+		<rom name="data\w18\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w18\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w18\tex.bin" size="7693584" crc="91abf1b9" md5="99cefde9da4379fda6f8b13430bd92fb" sha1="13bbd43e3ec5b345f22853bc29d05dc47c5a0e01" status="none" />
+		<rom name="data\w18\thumb.bin" size="17472" crc="3f8b0a71" md5="bd4d2d44b372f1d52ed666b8e89efdb9" sha1="98a42c1667d5dc25f7717a3134f42f38b20b8721" status="none" />
+		<rom name="data\w18\ui.bin" size="59766" crc="9aa61955" md5="140a3d92b7e13365ce111c36bac5f959" sha1="fc3af38fa88d23444706b235cce6f62dbabba143" status="none" />
+		<rom name="data\w18\world.bin" size="1026376" crc="9405c2db" md5="c8e57da29a1ec1a8c247f965119940d0" sha1="a21edd387ab3fbaa878fa63b675d80ce97c779d5" status="none" />
+		<rom name="data\w19\anim.bin" size="2821656" crc="0b431536" md5="1c2f22762c29713df527729ff6067d53" sha1="80d6889cab636993ab5e7b52f892090493bd58a7" status="none" />
+		<rom name="data\w19\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w19\mat.bin" size="2780" crc="01086bc7" md5="4afbd5a36eb8416a0ee3a0b68f246982" sha1="4237a73453b156eca3322d13a7c3713aad285d2a" status="none" />
+		<rom name="data\w19\mesh.bin" size="5683680" crc="8d4bf868" md5="0b57a0124ab46723a8661acf297e864e" sha1="3b0d870ce368f9218dabb6a7f741cc07a4d134c2" status="none" />
+		<rom name="data\w19\meshes.txt" size="2732" crc="838039d3" md5="fefb67599fb45056d7c86086a7d8609c" sha1="311d6ff6bf531f7450cc033788e457a8602b7b90" status="none" />
+		<rom name="data\w19\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w19\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w19\tex.bin" size="7662864" crc="08fe5a96" md5="5339af3a2a2ad5d427992f4a29e23559" sha1="0faea839f6f5791a091e9b0b2d1e77d3a0cd794d" status="none" />
+		<rom name="data\w19\thumb.bin" size="17472" crc="c6b4e0af" md5="51be6141a72c88f08cadaecc52e3723a" sha1="dc0cc8f7cded17d2aae616084bdde86225c1eccb" status="none" />
+		<rom name="data\w19\ui.bin" size="59766" crc="9aa61955" md5="140a3d92b7e13365ce111c36bac5f959" sha1="fc3af38fa88d23444706b235cce6f62dbabba143" status="none" />
+		<rom name="data\w19\world.bin" size="1026376" crc="f4c8a8fd" md5="9340e5cc0c787dc73407981d4c09cba5" sha1="bf4b79d7bb28bb0699b06f72efc96b8b538dc116" status="none" />
+		<rom name="data\w110\anim.bin" size="2821656" crc="0b431536" md5="1c2f22762c29713df527729ff6067d53" sha1="80d6889cab636993ab5e7b52f892090493bd58a7" status="none" />
+		<rom name="data\w110\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w110\mat.bin" size="2780" crc="fd564ef3" md5="a9d1a6f18f41e182faff5cf69a60697c" sha1="1c753f6ef7effe99416bda3578ab93e8fd1f48cc" status="none" />
+		<rom name="data\w110\mesh.bin" size="5171624" crc="2c7c8c70" md5="7c5fdebe06342edde502006e16e44afc" sha1="edf621a5a0580300098c9f20d3b86024b6c832cc" status="none" />
+		<rom name="data\w110\meshes.txt" size="2823" crc="fad8e3ca" md5="ad5a2a798be361d05a8a7ae8d1642518" sha1="dbc419652400c3f8697d13396fce4c109b93cb66" status="none" />
+		<rom name="data\w110\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w110\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w110\tex.bin" size="7638288" crc="5afd4437" md5="56c3c25f72f598b1b84f9c8e9061ce3e" sha1="0cff7900961a96ebe5384afe14304a833b594f9b" status="none" />
+		<rom name="data\w110\thumb.bin" size="17472" crc="23886da2" md5="f0981f26bdb690e7bb7c484eb08ee853" sha1="94542677a3df18b54368ed90ac62ffe5976577f7" status="none" />
+		<rom name="data\w110\ui.bin" size="59766" crc="9aa61955" md5="140a3d92b7e13365ce111c36bac5f959" sha1="fc3af38fa88d23444706b235cce6f62dbabba143" status="none" />
+		<rom name="data\w110\world.bin" size="1025224" crc="e899ea45" md5="9283ce3a0887d80153544b0a1c7e9f9f" sha1="9cccf733bbdcbc42f4832e6ef965ec40b8a0cc8f" status="none" />
+		<rom name="data\w111\anim.bin" size="2821656" crc="669dbf29" md5="89fcfbcf3655dc64bffb061a1c9f1c00" sha1="a317250cc4dd778c42d458620d76432905071098" status="none" />
+		<rom name="data\w111\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w111\mat.bin" size="2780" crc="645f7679" md5="e49802ad6788fd404e3d58a8352c0f5d" sha1="6d8651a4639f7c6c5b78b97e962867b2678b9bd8" status="none" />
+		<rom name="data\w111\mesh.bin" size="5463100" crc="47424a2b" md5="0473f04642fed1c0fbe65557d20ee3ac" sha1="ab738968cde8b665e084f1d644859fa94844de34" status="none" />
+		<rom name="data\w111\meshes.txt" size="2823" crc="68f4b56b" md5="98fd4543a2932924e6406adb3924872a" sha1="fdf3494b9637f87b32f1a7ea582595a7521951e2" status="none" />
+		<rom name="data\w111\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w111\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w111\tex.bin" size="7638288" crc="ae3d147f" md5="f2557b092b71e44bca13a3e89e421a09" sha1="d9eed5d43c694114af3ed18b49bfbdf9fc5b2e0f" status="none" />
+		<rom name="data\w111\thumb.bin" size="17472" crc="d8aac811" md5="ab00999067d7a9f25eaf3fd8aaa1fb44" sha1="2f46d160abe1bd3e6995265d5c9dc10d45bc4f8c" status="none" />
+		<rom name="data\w111\ui.bin" size="59766" crc="9aa61955" md5="140a3d92b7e13365ce111c36bac5f959" sha1="fc3af38fa88d23444706b235cce6f62dbabba143" status="none" />
+		<rom name="data\w111\world.bin" size="1025224" crc="5709e384" md5="223cefc9e0cf6e3979a348bf93ff7b2b" sha1="cdbd44a9ecc56983f453da43a45dbef3e0f19229" status="none" />
+		<rom name="data\w112\anim.bin" size="2820272" crc="77143e65" md5="bee00d3ba7498cf7e22dbc7b6120b2bd" sha1="3849ec2773fa4674b9fe06857146586df039b858" status="none" />
+		<rom name="data\w112\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\w112\mat.bin" size="2780" crc="a7b6b292" md5="f57f5367d67bb4ca0564f923128e4541" sha1="8bab6ddbbd012eaabff903670ea6c05eb56e3461" status="none" />
+		<rom name="data\w112\mesh.bin" size="6418832" crc="6c9cd1ba" md5="635fe8d1bc0e623bbb2e91825d8a57d7" sha1="e1a5868d96b70cdf4ba10134d895a9dc76ec413e" status="none" />
+		<rom name="data\w112\meshes.txt" size="2822" crc="c441575b" md5="a96b0197a7375d43ff9675d1da99c19e" sha1="e857129ba7083d45c08612651b3610d877494439" status="none" />
+		<rom name="data\w112\sfx.bin" size="1164732" crc="a19ab22e" md5="954011cf7d369481e644b11f3d65d432" sha1="af09a837673c76dba14864ba77871f90b25d077a" status="none" />
+		<rom name="data\w112\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\w112\tex.bin" size="7669008" crc="a0ed6f9c" md5="309d443c62ee3855295c232ed25478c4" sha1="86c057456368a5282aac9c6f0b3b9844d56d1392" status="none" />
+		<rom name="data\w112\thumb.bin" size="17472" crc="c4d0557f" md5="b7e56a2d71ab95c46d72a316ea7de295" sha1="e69dc3dfb85056a9c2b05fb3df18d2db5f26939e" status="none" />
+		<rom name="data\w112\ui.bin" size="59766" crc="9aa61955" md5="140a3d92b7e13365ce111c36bac5f959" sha1="fc3af38fa88d23444706b235cce6f62dbabba143" status="none" />
+		<rom name="data\w112\world.bin" size="1025224" crc="ec8de334" md5="a3a2359028e8bf54c5b203ed7a92c7f9" sha1="a9ce36f9e1182b572c4effe0b00b4d0524e042e6" status="none" />
+		<rom name="data\whw\anim.bin" size="2825036" crc="d57c8ec7" md5="795227e22433258de80f1df232925ffc" sha1="ff1a4d8a22b648cc79e06cf456e02bf64559198f" status="none" />
+		<rom name="data\whw\chars14.bin" size="2205204" crc="bec81fd4" md5="1f7cc3d5c42a9319d4d2ac6b64d10a12" sha1="2be20cbd1d9c3fdf80bac10709a11979963ca191" status="none" />
+		<rom name="data\whw\fx.bin" size="100" crc="f7578371" md5="6eee13e13453efa57045e2f04a088140" sha1="f0243ce3f3ade741fa2ab0bd4f556b480d570f7e" status="none" />
+		<rom name="data\whw\hw_mesh.bin" size="160936" crc="0ddc0745" md5="a22c73f1a78bdd222235d091a4eba536" sha1="300130bf5862faaa794c9e2a23b0dfb3b9dcfd83" status="none" />
+		<rom name="data\whw\hw_tex.bin" size="4673568" crc="680a5fd4" md5="be8b8292707703dac0c87a925475e6db" sha1="4057874b36192a929b2c99263561b717a199c22f" status="none" />
+		<rom name="data\whw\mat.bin" size="2444" crc="ac567187" md5="a6f7314cd663421e264dbe95dc712391" sha1="eb108b2d55ac15e149d34c2af18f54e5d678eddc" status="none" />
+		<rom name="data\whw\mesh.bin" size="6896200" crc="358b05cf" md5="617ef2fea43a2c338cd0d6d00bca4ba1" sha1="a40707bf5ce94ba437f56dc7790d7e482094c5c5" status="none" />
+		<rom name="data\whw\meshes.txt" size="2393" crc="8caec4c3" md5="e9a9b6c953246728c1f98e0a160b4a26" sha1="94745b87d92a035895cb8e15e44331483502ccfc" status="none" />
+		<rom name="data\whw\sfx.bin" size="1059240" crc="cecb27ef" md5="4e031e46c661bcf6496659cb574215d2" sha1="9d18a916ebf8a1087c2ef7f128d8588aded4d12c" status="none" />
+		<rom name="data\whw\sfxbig.bin" size="230148" crc="6e069fac" md5="469f28316acdcad36be6b2e1d5389cc3" sha1="d8ec711d5f53f1744be1d6afb9c061cb13012540" status="none" />
+		<rom name="data\whw\tex.bin" size="7175904" crc="b3979704" md5="6277d6e5c352b838ae753f881fad7113" sha1="d8f80c82e1ebc25a47f7ddb5253bb8bac616d0fb" status="none" />
+		<rom name="data\whw\thumb.bin" size="17472" crc="bbb8540f" md5="eef69fd962bfd5d82cc6f5a2c6068c05" sha1="0c6c734035831913176d7ab1f9496164bffb4d89" status="none" />
+		<rom name="data\whw\ui.bin" size="59766" crc="9aa61955" md5="140a3d92b7e13365ce111c36bac5f959" sha1="fc3af38fa88d23444706b235cce6f62dbabba143" status="none" />
+		<rom name="data\whw\world.bin" size="786884" crc="31a91ee2" md5="7eef6a19f5166f82fc0a7ed4381394f1" sha1="6c40ac4847ef66fa2d33938ad4db089969c3a7ba" status="none" />
+		<rom name="EBOOT.PBP" size="822438" crc="1c8e2285" md5="3bcf424a06e58c685bbb98959adec9a9" sha1="7576951a0dcb6747fe0ef79b134dd2555adb5fb8" status="none" />
+		<rom name="exloader.prx" size="2026" crc="6240af6a" md5="3435e7625d16901c8e80989b15207f03" sha1="02bf38bdb488546e0f3454c29a8f98b1e0dc9357" status="none" />
+		<rom name="relaunch.prx" size="2574" crc="df1c0983" md5="a0ff552e47d9bdb247c1184ea62d471e" sha1="504a16fef137f8d1e1e9154b41c22e22b675835d" status="none" />
 	</game>
 	<game name="Super Mario Wars (World) (v1.3.2) (Percival)">
 		<description>Super Mario Wars (World) (v1.3.2) (Percival)</description>

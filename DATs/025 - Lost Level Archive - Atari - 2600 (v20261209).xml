@@ -5,7 +5,7 @@
 		<id>025</id>
 		<name>025 - Lost Level Archive - Atari - 2600</name>
 		<description>Atari - 2600</description>
-		<version>v20261123</version>
+		<version>v20261209</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -454,6 +454,10 @@
 		<description>Seaweed Assault (PAL60) (Aftermarket) (Duane Alan Hahn)</description>
 		<rom name="Seaweed Assault (PAL60) (Aftermarket) (Duane Alan Hahn).a26" size="32768" crc="9f0805d6" md5="c7765a3af7ff156e18a970d5b9eb4f85" sha1="a12811c2e9474af51d766b5573e8daf4454fe2d1" status="none" />
 	</game>
+	<game name="Secret Collect (NTSC) (v1.7) (Aftermarket) (Vince Weaver)">
+		<description>Secret Collect (NTSC) (v1.7) (Aftermarket) (Vince Weaver)</description>
+		<rom name="Secret Collect (NTSC) (v1.7) (Aftermarket) (Vince Weaver).a26" size="4096" crc="d0bc9c8b" md5="20f29a9526a1e33d32838e2f2e0be907" sha1="cfef526b7ed07eacb91450a98e79f59f4b3a5ca1" status="none" />
+	</game>
 	<game name="Skeleton+ (NTSC) (Aftermarket) (Eric Ball)">
 		<description>Skeleton+ (NTSC) (Aftermarket) (Eric Ball)</description>
 		<rom name="Skeleton+ (NTSC) (Aftermarket) (Eric Ball).a26" size="4096" crc="69666409" md5="eafe8b40313a65792e88ff9f2fe2655c" sha1="71e757f92788794632e48a8104e715cb9eb6b217" />
@@ -589,6 +593,10 @@
 	<game name="Wipeout 2600 (NTSC) (Faster Missiles) (Aftermarket) (Unl)">
 		<description>Wipeout 2600 (NTSC) (Faster Missiles) (Aftermarket) (Unl)</description>
 		<rom name="Wipeout 2600 (NTSC) (Faster Missiles) (Aftermarket) (Unl).a26" size="4096" crc="b12c3419" md5="f3bb1153e493d740bf41d4e75131001b" sha1="8f3d7abeac8d4b339c6d1b145cdd09e93041bb91" />
+	</game>
+	<game name="Wolfenstein 3D (NTSC) (v20260612) (Aftermarket) (FiGCdev)">
+		<description>Wolfenstein 3D (NTSC) (v20260612) (Aftermarket) (FiGCdev)</description>
+		<rom name="Wolfenstein 3D (NTSC) (v20260612) (Aftermarket) (FiGCdev).a26" size="4096" crc="a0f89f12" md5="ea652feaef56b083f951876309113954" sha1="b5837633412dbfa0e3e2d8536100ca8493713c61" status="none" />
 	</game>
 	<game name="Xanthiom (NTSC) (v6.0) (Aftermarket) (MathanGames)">
 		<description>Xanthiom (NTSC) (v6.0) (Aftermarket) (MathanGames)</description>

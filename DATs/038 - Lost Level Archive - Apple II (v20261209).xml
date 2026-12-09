@@ -5,10 +5,14 @@
 		<id>038</id>
 		<name>038 - Lost Level Archive - Apple II</name>
 		<description>Apple II</description>
-		<version>v20260111</version>
+		<version>v20261209</version>
 		<author>televandalist</author>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
 	</header>
+	<game name="Apple II Videlectrix Coach Z Collection (2024) (v1.4) (Vince Weaver)">
+		<description>Apple II Videlectrix Coach Z Collection (2024) (v1.4) (Vince Weaver)</description>
+		<rom name="Apple II Videlectrix Coach Z Collection (2024) (v1.4) (Vince Weaver).dsk" size="143360" crc="ecb53e74" md5="4acbf0085d599a021006aa4d2bc3c37e" sha1="a81fd3b145f01e424289040567bc51caadf5034e" status="none" />
+	</game>
 	<game name="Astro-Grover (1987) (Hi-Tech Expressions)">
 		<description>Astro-Grover (1987) (Hi-Tech Expressions)</description>
 		<rom name="Astro-Grover (1987) (Hi-Tech Expressions).dsk" size="143360" crc="1bd89f8d" md5="3f317ae0d53a6e299ba742f58c31305d" sha1="1973f00d57d75d7878999c9cfd808b215447eecf" status="none" />

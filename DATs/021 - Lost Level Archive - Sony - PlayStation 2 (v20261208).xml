@@ -5,7 +5,7 @@
 		<id>021</id>
 		<name>021 - Lost Level Archive - Sony - PlayStation 2</name>
 		<description>Sony - PlayStation 2</description>
-		<version>v20261120</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -41,6 +41,11 @@
 	<game name="Boku no Natsuyasumi 2 - Umi no Bouken-hen (Japan) (En) (v1.2) (Hilltop)">
 		<description>Boku no Natsuyasumi 2 - Umi no Bouken-hen (Japan) (En) (v1.2) (Hilltop)</description>
 		<rom name="Boku no Natsuyasumi 2 - Umi no Bouken-hen (Japan) (En) (v1.2) (Hilltop).iso" size="3576135680" crc="3953BE9B" md5="C233E45F26E2E7DD10F40CED77DD9EFF" sha1="DDDFF595592443F0BFAD9C1118251A5393136CD7"/>
+	</game>
+	<game name="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti)">
+		<description>Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti)</description>
+		<rom name="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti).bin" size="683773440" crc="916d1e22" md5="e091379699b15c3413983e6e1a74711a" sha1="617d4cd039e2f75631f04e6897164af9bf6523ff" status="none" />
+		<rom name="Bomberman Land 3 (Japan) (En) (v1.2) (GuiAugusti).cue" size="115" crc="b3b0e53e" md5="6f9e6a65679c0f732adbd78dd8bb2a9b" sha1="6a555a0686e2e2697a3b9c8a9e17d3d13cbcb939" status="none" />
 	</game>
 	<game name="Dog of Bay (Japan) (En) (v1.0) (Hilltop)">
 		<description>Dog of Bay (Japan) (En) (v1.0) (Hilltop)</description>
@@ -206,6 +211,10 @@
 		<description>Onimusha 2 - Samurai's Destiny (USA) (Undub) (v2021-02-14) (swosho)</description>
 		<rom name="Onimusha 2 - Samurai's Destiny (USA) (Undub) (v2021-02-14) (swosho).iso" size="3815086080" crc="fa1224f9" md5="27e74907227b3cc14dfe49fb99ee69e8" sha1="2e032451ac5fc7c21f438bb495e48ce3dd2dd688" status="none" />
 	</game>
+	<game name="Plants vs. Zombies (USA) (Fan Port) (v1.51) (OptiJuegos)">
+		<description>Plants vs. Zombies (USA) (Fan Port) (v1.51) (OptiJuegos)</description>
+		<rom name="Plants vs. Zombies (USA) (Fan Port) (v1.51) (OptiJuegos).iso" size="38705152" crc="e927d14a" md5="9ce2b64167abfea07ddcf4cf941a7a7d" sha1="a2fe4984febc939a6744d9ba810d195c34e853ec" status="none" />
+	</game>
 	<game name="Project Zero (Europe) (Undub) (v1.0.3) (wagrenier)">
 		<description>Project Zero (Europe) (Undub) (v1.0.3) (wagrenier)</description>
 		<link type="Project Page">https://github.com/wagrenier/ZeroUndub</link>
@@ -235,6 +244,10 @@
 	<game name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)">
 		<description>Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez)</description>
 		<rom name="Resident Evil 4 - Ashley Redemption (Normal) (v1.0) (Chicharo Gonzalez).iso" size="4570284032" crc="ff5b70ff" md5="6928cdd99105ba4aeed5a907c0e9ce94" sha1="ecd4d6f22d6c502d751229b7a8d882b7d032c839" status="none" />
+	</game>
+	<game name="Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes)">
+		<description>Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes)</description>
+		<rom name="Resident Evil 4 - The True Face of Hell (Demo) (Jonathas Lopes).iso" size="1034780672" crc="05a182f9" md5="8a8874ff4ed8630dc49f0ff6198202a8" sha1="0477534931b73aec963250b72ff9945bb2950268" status="none" />
 	</game>
 	<game name="Resident Evil 4 - The Xfile Edition (v1.0) (Closep Up)">
 		<description>Resident Evil 4 - The Xfile Edition (v1.0) (Closep Up)</description>

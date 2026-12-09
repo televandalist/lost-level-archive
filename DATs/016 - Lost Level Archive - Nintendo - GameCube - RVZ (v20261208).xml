@@ -5,7 +5,7 @@
 		<id>016</id>
 		<name>016 - Lost Level Archive - Nintendo - GameCube - RVZ</name>
 		<description>Nintendo - GameCube - RVZ</description>
-		<version>v20261120</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -167,9 +167,17 @@
 		<description>Super Mario Sunshine - Super Mario Sunburn (v1.9) (Eclipse Team)</description>
 		<rom name="Super Mario Sunshine - Super Mario Sunburn (v1.9) (Eclipse Team).rvz" size="1188490288" crc="842fa913" md5="1b1e474018448b2a605b7fc93ce2a84e" sha1="3e48955ebc0aa8bb253eada842699ff64358e2b0" status="none" />
 	</game>
+	<game name="Super Mario Sunshine - Yoshi's Dreamscape (v1.1.2) (tealmoony)">
+		<description>Super Mario Sunshine - Yoshi's Dreamscape (v1.1.2) (tealmoony)</description>
+		<rom name="Super Mario Sunshine - Yoshi's Dreamscape (v1.1.2) (tealmoony).rvz" size="608051108" crc="5cd50238" md5="19eb5163250bd8d051cf16dcae855997" sha1="637672c50340ebf03bf158ea5a4fb817d0eede4a" status="none" />
+	</game>
 	<game name="Super Monkey Ball - Community Sampler (v1.2) (Mike280)">
 		<description>Super Monkey Ball - Community Sampler (v1.2) (Mike280)</description>
 		<rom name="Super Monkey Ball - Community Sampler (v1.2) (Mike280).rvz" size="989036708" crc="80487a98" md5="3006697aa8a8668db6c6f2c1d41bceda" sha1="e6339f6bb94b95e8126587fc7bfbd2f50f690572" status="none" />
+	</game>
+	<game name="Super Monkey Ball - Fright Night (v1.0) (Various)">
+		<description>Super Monkey Ball - Fright Night (v1.0) (Various)</description>
+		<rom name="Super Monkey Ball - Fright Night (v1.0) (Various).rvz" size="585844384" crc="f726eee3" md5="3d6986d90c1ad13844334df50e739b7f" sha1="b750d47031091ba128741ec6424a314487f9717c" status="none" />
 	</game>
 	<game name="Super Monkey Ball - Level Jams Season 6 (v1.1) (Various)">
 		<description>Super Monkey Ball - Level Jams Season 6 (v1.1) (Various)</description>

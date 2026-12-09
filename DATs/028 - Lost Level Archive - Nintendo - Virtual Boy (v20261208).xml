@@ -5,7 +5,7 @@
 		<id>028</id>
 		<name>028 - Lost Level Archive - Nintendo - Virtual Boy</name>
 		<description>Nintendo - Virtual Boy</description>
-		<version>v20260925</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -65,6 +65,10 @@
 	<game name="Virtual E.T. (World) (Aftermarket) (Unl)">
 		<description>Virtual E.T. (World) (Aftermarket) (Unl)</description>
 		<rom name="Virtual E.T. (World) (Aftermarket) (Unl).vb" size="2097152" crc="a6ca6c30" md5="1cb7b3c61855944807c20b3a7a5a20a4" sha1="9187f39d84949d02605a41eb14a599d5cc4b6f49" />
+	</game>
+	<game name="Virtual Ghosts (World) (v1.0) (Aftermarket) (Psyops Studio)">
+		<description>Virtual Ghosts (World) (v1.0) (Aftermarket) (Psyops Studio)</description>
+		<rom name="Virtual Ghosts (World) (v1.0) (Aftermarket) (Psyops Studio).vb" size="65536" crc="3cc93876" md5="7f3177f527d8245299e6e8633f7deb42" sha1="9d480f62a6bbfc427fa611524789d7cff5af88fd" status="none" />
 	</game>
 	<game name="Virtual Picross (World) (v1.1) (Aftermarket) (Simon Gellis)">
 		<description>Virtual Picross (World) (v1.1) (Aftermarket) (Simon Gellis)</description>

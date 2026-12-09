@@ -5,7 +5,7 @@
 		<id>007</id>
 		<name>007 - Lost Level Archive - Nintendo - Famicom - NES</name>
 		<description>Nintendo - Famicom - NES</description>
-		<version>v20260804</version>
+		<version>v20261209</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -17,6 +17,10 @@
 	<game name="Angry Birds (China) (Aftermarket) (Bootleg) (Nice Code)">
 		<description>Angry Birds (China) (Aftermarket) (Bootleg) (Nice Code)</description>
 		<rom name="Angry Birds (China) (Aftermarket) (Bootleg) (Nice Code).nes" size="98320" crc="1499b706" md5="44ba6a8bf133b5cf53a3c0d577918320" sha1="3ea185838b06a854c1cf27f91abe61e8af0a0a95" />
+	</game>
+	<game name="Annalog (World) (v1.0) (Aftermarket) (mdsteele)">
+		<description>Annalog (World) (v1.0) (Aftermarket) (mdsteele)</description>
+		<rom name="Annalog (World) (v1.0) (Aftermarket) (mdsteele).nes" size="393232" crc="fa06bbf5" md5="d84005749c8c64650bdb21df8e7956ae" sha1="3a99fd5f4628d83ec27dda745266dff48cfe6c87" status="none" />
 	</game>
 	<game name="Celeste (USA) (PICO-8 Port) (Aftermarket) (iProgramInCpp)">
 		<description>Celeste (USA) (PICO-8 Port) (Aftermarket) (iProgramInCpp)</description>
@@ -187,6 +191,10 @@
 	<game name="Puck-Man Puzzler (USA) (Demo) (Aftermarket) (Unl) (Debiru)">
 		<description>Puck-Man Puzzler (USA) (Demo) (Aftermarket) (Unl) (Debiru)</description>
 		<rom name="Puck-Man Puzzler (USA) (Demo) (Aftermarket) (Unl) (Debiru).nes" size="40976" crc="4378221e" md5="bc63ab98d235226025fa9c9f86894c2b" sha1="7faa5117d8dd77a59dcbcb97f2d7e6bccb0cbea5" />
+	</game>
+	<game name="Ranaga (World) (v20261022) (Aftermarket) (arnpoly)">
+		<description>Ranaga (World) (v20261022) (Aftermarket) (arnpoly)</description>
+		<rom name="Ranaga (World) (v20261022) (Aftermarket) (arnpoly).nes" size="40976" crc="10b5506c" md5="c2aae5db75c2d8c0377ce336de0a5064" sha1="8e468f50df26ecb6f8ef45dc603c45b512005d73" status="none" />
 	</game>
 	<game name="Somari (Hummer Team) (Aftermarket) (Bootleg)">
 		<description>Somari (Hummer Team) (Aftermarket) (Bootleg)</description>

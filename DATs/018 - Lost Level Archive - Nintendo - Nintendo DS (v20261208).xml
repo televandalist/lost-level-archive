@@ -5,7 +5,7 @@
 		<id>018</id>
 		<name>018 - Lost Level Archive - Nintendo - Nintendo DS</name>
 		<description>Nintendo - Nintendo DS</description>
-		<version>v20260922</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -449,6 +449,10 @@
 	<game name="Spider Solitaire DS (World) (v3.1.1) (Aftermarket) (Unl) (Jess Telford)">
 		<description>Spider Solitaire DS (World) (v3.1.1) (Aftermarket) (Unl) (Jess Telford)</description>
 		<rom name="Spider Solitaire DS (World) (v3.1.1) (Aftermarket) (Unl) (Jess Telford).nds" size="1396288" crc="4ebf3635" md5="4f47d05f2b7c30d48dde68ed2adc5a95" sha1="06c0d99e32497c967774fe9ffb6e13605c5d56db" />
+	</game>
+	<game name="SpongeBob SquibblePants (World) (Jul 5, 2012 Prototype)">
+		<description>SpongeBob SquibblePants (World) (Jul 5, 2012 Prototype)</description>
+		<rom name="SpongeBob SquibblePants (World) (Jul 5, 2012 Prototype).nds" size="68420742" crc="da0c2e51" md5="c3ad2771a35a51d99c760f0015fb78aa" sha1="8b65f0db5e516ac277cf63069d27af647c1e7136" status="none" />
 	</game>
 	<game name="Still Alive DS (World) (v1.21) (Aftermarket) (Unl)">
 		<description>Still Alive DS (World) (v1.21) (Aftermarket) (Unl)</description>

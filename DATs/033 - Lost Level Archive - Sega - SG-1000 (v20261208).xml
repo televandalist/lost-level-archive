@@ -5,7 +5,7 @@
 		<id>033</id>
 		<name>033 - Lost Level Archive - Sega - SG-1000</name>
 		<description>Sega - SG-1000</description>
-		<version>v20261120</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -93,6 +93,14 @@
 	<game name="Snake (under4mhz) (USA) (v1.0) (Aftermarket) (Unl)">
 		<description>Snake (under4mhz) (USA) (v1.0) (Aftermarket) (Unl)</description>
 		<rom name="Snake (under4mhz) (USA) (v1.0) (Aftermarket) (Unl).sg" size="32768" crc="c885db61" md5="bb91e8818fdd78c9e6cd2b94bbe552ff" sha1="47829d776889e2f4cf48d41ce07a374d14c521a2" />
+	</game>
+	<game name="Structris (World) (v1.0) (Aftermarket) (Sektor)">
+		<description>Structris (World) (v1.0) (Aftermarket) (Sektor)</description>
+		<rom name="Structris (World) (v1.0) (Aftermarket) (Sektor).sg" size="32768" crc="b63abce7" md5="dec3006086a49a53e6b067fcc15c6aec" sha1="afc63b5d605992829dabd12552aeeb7b5605bee8" status="none" />
+	</game>
+	<game name="Structris (World) (v1.1) (Aftermarket) (Sektor)">
+		<description>Structris (World) (v1.1) (Aftermarket) (Sektor)</description>
+		<rom name="Structris (World) (v1.1) (Aftermarket) (Sektor).sg" size="32768" crc="58a27c68" md5="8eea2a35d35601a1186eb97924253c7b" sha1="84c4ec49523262e131a4347367a1f161f07fc210" status="none" />
 	</game>
 	<game name="Super Uwol (World) (v2016-11-19) (Aftermarket) (Unl) (Mojon Twins)">
 		<description>Super Uwol (World) (v2016-11-19) (Aftermarket) (Unl) (Mojon Twins)</description>

@@ -5,7 +5,7 @@
 		<id>010</id>
 		<name>010 - Lost Level Archive - Sega - 32X</name>
 		<description>Sega - 32X</description>
-		<version>v20260222</version>
+		<version>v20261208</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -33,5 +33,9 @@
 	<game name="Sonic Robo Blast 2 (USA) (v0.2a) (Aftermarket) (SSNTails, Saxman)">
 		<description>Sonic Robo Blast 2 (USA) (v0.2a) (Aftermarket) (SSNTails, Saxman)</description>
 		<rom name="Sonic Robo Blast 2 (USA) (v0.2a) (Aftermarket) (SSNTails, Saxman).32x" size="4194304" crc="fd23368f" md5="16a811628cd9245f2101e218581cd594" sha1="688dab802b8d17e624d00f45832ea33060065b79" status="none" />
+	</game>
+	<game name="Tower Run (USA) (Demo) (Aftermarket) (Jenovi)">
+		<description>Tower Run (USA) (Demo) (Aftermarket) (Jenovi)</description>
+		<rom name="Tower Run (USA) (Demo) (Aftermarket) (Jenovi).32x" size="4194304" crc="a41dde4a" md5="f9e2bb2e7a4ef90713b6e103286463d4" sha1="f45dc802c01c73e4b598c37b893ddc41a684eda9" status="none" />
 	</game>
 </datafile>

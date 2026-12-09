@@ -5,7 +5,7 @@
 		<id>057</id>
 		<name>057 - Lost Level Archive - Fairchild - Channel F</name>
 		<description>Fairchild - Channel F</description>
-		<version>v20260122</version>
+		<version>v20261209</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -41,6 +41,10 @@
 	<game name="Pac-Man (USA) (v2006-02-20,b28) (Aftermarket) (Unl)">
 		<description>Pac-Man (USA) (v2006-02-20,b28) (Aftermarket) (Unl)</description>
 		<rom name="Pac-Man (USA) (v2006-02-20,b28) (Aftermarket) (Unl).bin" size="4096" crc="39ec3044" md5="1ae3fb8784c395c07bbd37bb44476871" sha1="633de00bb19b8dcc41658ba9601a3393aa044cf6" />
+	</game>
+	<game name="Reversi-F (World) (v20241022) (Aftermarket) (yorah)">
+		<description>Reversi-F (World) (v20241022) (Aftermarket) (yorah)</description>
+		<rom name="Reversi-F (World) (v20241022) (Aftermarket) (yorah).bin" size="8180" crc="e996f7b1" md5="d65df531d2a435a555701c8148e56fa6" sha1="50e1f239763f005b394e2b5b7376a9e029089315" status="none" />
 	</game>
 	<game name="Shark (USA) (Aftermarket) (Unl)">
 		<description>Shark (USA) (Aftermarket) (Unl)</description>
