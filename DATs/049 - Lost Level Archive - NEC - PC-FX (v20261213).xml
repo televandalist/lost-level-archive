@@ -5,7 +5,7 @@
 		<id>049</id>
 		<name>049 - Lost Level Archive - NEC - PC-FX</name>
 		<description>NEC - PC-FX</description>
-		<version>v20260804</version>
+		<version>v20261213</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -63,5 +63,23 @@
 		<description>Soviet Union 2010 (World) (Aftermarket) (Matej Horvat)</description>
 		<rom name="Soviet Union 2010 (World) (Aftermarket) (Matej Horvat).bin" size="614400" crc="aaa0317d" md5="2df43f2f303fc5546b1059120d98e4f0" sha1="2bebe1600f933713f86e117bcc4016e0a2a98504" />
 		<rom name="Soviet Union 2010 (World) (Aftermarket) (Matej Horvat).cue" size="117" crc="ee415d5f" md5="798f881484d351fd73f531b47d03e9a2" sha1="a690b36f8977b81777b791c49bad07da07272c42" />
+	</game>
+	<game name="Z-Fighter (Japan) (Aftermarket) (gameblabla)">
+		<description>Z-Fighter (Japan) (Aftermarket) (gameblabla)</description>
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 01).bin" size="1211280" crc="97f16fea" md5="a654896a819e5b0d45e1ac3338ad2643" sha1="65c91cd4be3e7fd9770ea94aff1f9c1e1913a06b" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 02).bin" size="1908736" crc="5b778568" md5="630e8bbea3c61c62e81a0b3bee8dfb1f" sha1="4db5fa1ce9ba023ade0fe73f368d2272d6a5b1a1" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 03).bin" size="32506992" crc="0ce91249" md5="ad950feace7a1cc85693c66023340047" sha1="bbb2ca893c377b521def67465a5a9c04f7d6e316" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 04).bin" size="6141072" crc="3f08735d" md5="ae2d24d87203653fb8db93e47a708de7" sha1="3cd46361fce24be808e99e0683b86de7bbc21a81" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 05).bin" size="1453536" crc="22b649e8" md5="f9f5f30e7b6e413c3e34c249f8a81f6b" sha1="b233da91b19472f4d0e5c5349144324ecd5a993f" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 06).bin" size="10417008" crc="57ffc3e0" md5="30a871e22ba4c8fc79e031b49a473394" sha1="ad95b02c8f1cfaa4700569c3429b542d64764e05" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 07).bin" size="32608128" crc="8287869e" md5="389f6733cbbff65bc3668cef2c747202" sha1="1ec014ed18f10c7d66c24220d3537e3d47ef8315" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 08).bin" size="31516800" crc="16d2c6d4" md5="28434bf0aa8790393fb5499b8ac09ea8" sha1="6f62b357749977854422f38616fb423e1dc7667c" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 09).bin" size="17915184" crc="85e67ef4" md5="91596ed022e01a4fd33b4e93f786069d" sha1="9854a99d57ccb949f0d125c388d81add63b78ba9" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 10).bin" size="30406656" crc="d6019aa9" md5="30a47fea321c841d9bfd8a91302c0f1e" sha1="b0d9f7e7683397af003bb29fc818e6e1179dc7d4" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 11).bin" size="31274544" crc="b1bd926a" md5="d568ce8ea7a23f47e411ba1914b71cea" sha1="d28f96e85559e3fc3391e7db1c96fb5920c67b3f" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 12).bin" size="30872352" crc="55fb6fb0" md5="e73b7aa3ffab5cda689be04915e00109" sha1="9d1f8077d7d4b93fa74120fc02792821640b9729" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 13).bin" size="31173408" crc="65f7c3f2" md5="c2a2f3b890b676303f205080e497c040" sha1="9bf7783d25d73b194fbe8d044a2466cb4ec68642" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla) (Track 14).bin" size="29886864" crc="5e697c42" md5="16e52e3978db784d46129ffcd2aec5f0" sha1="a2f99620113ef7cf7ec12402e9a89f4fccce57d5" status="none" />
+		<rom name="Z-Fighter (Japan) (Aftermarket) (gameblabla).cue" size="1631" crc="925bb60f" md5="d2c86b9744c9009c1dba36c5a1aaf9a5" sha1="8a1eed3e43a5288f3dfe33b091c9d45696a2cc83" status="none" />
 	</game>
 </datafile>

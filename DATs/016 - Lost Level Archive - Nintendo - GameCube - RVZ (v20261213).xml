@@ -5,7 +5,7 @@
 		<id>016</id>
 		<name>016 - Lost Level Archive - Nintendo - GameCube - RVZ</name>
 		<description>Nintendo - GameCube - RVZ</description>
-		<version>v20261208</version>
+		<version>v20261213</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -246,6 +246,10 @@
 	<game name="Super Monkey Ball 2 - Touch &amp; Roll Remake (v1.2) (Crymhex)">
 		<description>Super Monkey Ball 2 - Touch &amp; Roll Remake (v1.2) (Crymhex)</description>
 		<rom name="Super Monkey Ball 2 - Touch &amp; Roll Remake (v1.2) (Crymhex).rvz" size="638993244" crc="5a38ea72" md5="b1402c9502338598c828e1f50de56d05" sha1="b3dbc3b5afd7933d215df0a4f74d550cceaac83c" status="none" />
+	</game>
+	<game name="Super Monkey Ball 2 - Winter Wonderland (v1.0) (Various Creators)">
+		<description>Super Monkey Ball 2 - Winter Wonderland (v1.0) (Various Creators)</description>
+		<rom name="Super Monkey Ball 2 - Winter Wonderland (v1.0) (Various Creators).rvz" size="849385944" crc="4e60acb0" md5="9ea459dea2ab48a2f2738f835d9e9069" sha1="3b571e229e9f4bd8968ba34e24282996407c566f" status="none" />
 	</game>
 	<game name="Super Smash Bros. Melee - The Akaneia Build (v1.0.0) (Team Akaneia)">
 		<description>Super Smash Bros. Melee - The Akaneia Build (v1.0.0) (Team Akaneia)</description>
