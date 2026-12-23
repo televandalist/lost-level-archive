@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<id>007E</id>
+		<name>007E - Lost Level Archive - Nintendo - Famicom - NES (Extras)</name>
+		<description>Nintendo - Famicom - NES (Extras)</description>
+		<version>v20261222</version>
+		<author>televandalist</author>
+		<homepage>Lost Level Archive</homepage>
+		<url>https://www.github.com/televandalist/lost-level-archive</url>
+	</header>
+	<game name="Lottery Application (USA) (Prototype) (v19911127) - Extras">
+		<description>Lottery Application (USA) (Prototype) (v19911127) - Extras</description>
+		<rom name="Minnesota State Lottery Restoration Patch (apply to New York's Lotto).ips" size="4142" crc="2bef36a6" md5="db85d9d9c37fac9d7e06ddc444a7f87c" sha1="d357d2e026b1a8394242531eee6fc143b7c56226" status="none" />
+		<rom name="README.txt" size="1515" crc="af2bc379" md5="c46f55a44e3240b433f70332fb0b1bdb" sha1="4c044c262cd0a8f17008d87cd423a8adabf7dad2" status="none" />
+	</game>
+</datafile>

@@ -5,7 +5,7 @@
 		<id>021</id>
 		<name>021 - Lost Level Archive - Sony - PlayStation 2</name>
 		<description>Sony - PlayStation 2</description>
-		<version>v20261208</version>
+		<version>v20261222</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -29,6 +29,10 @@
 	<game name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica)">
 		<description>Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica)</description>
 		<rom name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.0) (Project Metafalica).iso" size="4308598784" crc="eca11c71" md5="38411e3fd782668cb99db0eef99b6e03" sha1="d8c61236b3aa00ebe31ce3979188ec3f8bd55ab5" status="none" />
+	</game>
+	<game name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.01) (Project Metafalica)">
+		<description>Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.01) (Project Metafalica)</description>
+		<rom name="Ar tonelico II - Melody of Metafalica (USA) (En) (Relocalization 2) (v2.01) (Project Metafalica).iso" size="4308598784" crc="079e8cab" md5="818f3db90125842963affd03398b1a83" sha1="28a9c38a58f3e6c3c455c48b602f9e4e323c72f0" status="none" />
 	</game>
 	<game name="Beats of Rage (USA) (Aftermarket) (Neill Corlett)">
 		<description>Beats of Rage (USA) (Aftermarket) (Neill Corlett)</description>

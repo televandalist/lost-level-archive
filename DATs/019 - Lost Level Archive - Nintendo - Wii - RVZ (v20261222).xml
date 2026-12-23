@@ -5,7 +5,7 @@
 		<id>019</id>
 		<name>019 - Lost Level Archive - Nintendo - Wii - RVZ</name>
 		<description>Nintendo - Wii - RVZ</description>
-		<version>v20261120</version>
+		<version>v20261222</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -31,6 +31,10 @@
 		<description>Inazuma Eleven Go - Strikers 2013 Xtreme (v2.0) (Xtreme Team)</description>
 		<rom name="Inazuma Eleven Go - Strikers 2013 Xtreme (v2.0) (Xtreme Team).rvz" size="3190747392" crc="0f49c333" md5="885c3387bdc5db7777d441ca68403c20" sha1="b9c26677b50e84a746539b161a2e271270df382d" status="none" />
 	</game>
+	<game name="Just Dance 2020 - Just Dance 2022 Unlimited (v2.74) (Vinicius S.)">
+		<description>Just Dance 2020 - Just Dance 2022 Unlimited (v2.74) (Vinicius S.)</description>
+		<rom name="Just Dance 2020 - Just Dance 2022 Unlimited (v2.74) (Vinicius S.).rvz" size="4746544900" crc="6fd31b71" md5="648d46474afd088b7edb3c8780b18e72" sha1="45c490004379f897a5e4138db1ec9c8050649ca3" status="none" />
+	</game>
 	<game name="Just Dance 2020 - Just Dance 2026 (Censored) (v1.2.1) (FreddyLuco, Sofie)">
 		<description>Just Dance 2020 - Just Dance 2026 (Censored) (v1.2.1) (FreddyLuco, Sofie)</description>
 		<rom name="Just Dance 2020 - Just Dance 2026 (Censored) (v1.2.1) (FreddyLuco, Sofie).rvz" size="3469094532" crc="d3109127" md5="f236400649521de05e209b8269c62c29" sha1="2a0dfc60ee40ac5a43b39848ed28e4dd3c8e582b" status="none" />
@@ -38,6 +42,10 @@
 	<game name="Just Dance 2020 - Just Dance 2026 (Uncensored) (v1.2.1) (FreddyLuco, Sofie)">
 		<description>Just Dance 2020 - Just Dance 2026 (Uncensored) (v1.2.1) (FreddyLuco, Sofie)</description>
 		<rom name="Just Dance 2020 - Just Dance 2026 (Uncensored) (v1.2.1) (FreddyLuco, Sofie).rvz" size="3469038100" crc="71724822" md5="e86015072cbb9e221c4b278b5a037430" sha1="5361da34a7623dafd81e4e21bf45a3295eb7aad8" status="none" />
+	</game>
+	<game name="Just Dance 2020 - Just Dance Asia (v1.0) (mitchy)">
+		<description>Just Dance 2020 - Just Dance Asia (v1.0) (mitchy)</description>
+		<rom name="Just Dance 2020 - Just Dance Asia (v1.0) (mitchy).rvz" size="7118279076" crc="e0df542f" md5="b5ec5a45b5119ae02098209980ab28ee" sha1="5d72d2ee1390396b8c2a8d68cabe7f7bd7db3492" status="none" />
 	</game>
 	<game name="Kirby's Return to Dream Land - Revenge of Dream Land (v1.01) (Lumi)">
 		<description>Kirby's Return to Dream Land - Revenge of Dream Land (v1.01) (Lumi)</description>

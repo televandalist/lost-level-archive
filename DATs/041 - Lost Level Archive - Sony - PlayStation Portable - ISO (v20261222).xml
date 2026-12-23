@@ -5,7 +5,7 @@
 		<id>041</id>
 		<name>041 - Lost Level Archive - Sony - PlayStation Portable (ISO)</name>
 		<description>Sony - PlayStation Portable (ISO)</description>
-		<version>v20261007</version>
+		<version>v20261222</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -113,6 +113,10 @@
 	<game name="Heart (World) (v2023) (Aftermarket) (yokaai)">
 		<description>Heart (World) (v2023) (Aftermarket) (yokaai)</description>
 		<rom name="Heart (World) (v2023) (Aftermarket) (yokaai).iso" size="112777216" crc="228043eb" md5="283c07571af35401d9196beae5e819b2" sha1="a2512e2a122d461c7de794da5b3237aa0d0e8116" status="none" />
+	</game>
+	<game name="Higurashi no Naku Koro ni - Jan (Japan) (En) (v1.0) (DrewM-Hax0r)">
+		<description>Higurashi no Naku Koro ni - Jan (Japan) (En) (v1.0) (DrewM-Hax0r)</description>
+		<rom name="Higurashi no Naku Koro ni - Jan (Japan) (En) (v1.0) (DrewM-Hax0r).iso" size="1114890240" crc="f3d0fd3f" md5="9614b33a68a709d7b6480d9d7ac44ec6" sha1="8a47d80c681859402dfa812066274b5967ad4f89" status="none" />
 	</game>
 	<game name="Jeanne d'Arc (USA) (Es) (v1.0) (Artema Translations)">
 		<description>Jeanne d'Arc (USA) (Es) (v1.0) (Artema Translations)</description>

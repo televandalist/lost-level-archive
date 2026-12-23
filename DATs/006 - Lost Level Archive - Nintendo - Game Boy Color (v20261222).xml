@@ -5,7 +5,7 @@
 		<id>006</id>
 		<name>006 - Lost Level Archive - Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>v20261209</version>
+		<version>v20261222</version>
 		<author>tele</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -498,17 +498,21 @@
 		<description>Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (temmie)</description>
 		<rom name="Of the World (World) (v1.6) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="b9a68ca3" md5="452151fd8768842f4067fd4237364666" sha1="a9d944895641852be7b149da48a49984f82aeeef" status="none" />
 	</game>
-	<game name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl)">
-		<description>Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl)</description>
-		<rom name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="d9817f2c" md5="aea797f57a359bd41e99a420090bf419" sha1="b4e86d811719b20c72359a6fb79f64431d962594" status="none" />
+	<game name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.6.2) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="d9817f2c" md5="aea797f57a359bd41e99a420090bf419" sha1="b4e86d811719b20c72359a6fb79f64431d962594" status="none" />
 	</game>
-	<game name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl)">
-		<description>Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl)</description>
-		<rom name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="62ee93a9" md5="caa4445a648425c2f777d7c734394b35" sha1="6e091aefa49a5a495892ca73eb61dd71d87a1fab" status="none" />
+	<game name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.6.3) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="62ee93a9" md5="caa4445a648425c2f777d7c734394b35" sha1="6e091aefa49a5a495892ca73eb61dd71d87a1fab" status="none" />
 	</game>
-	<game name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)">
-		<description>Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl)</description>
-		<rom name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (Unl).gbc" size="2097152" crc="431e32c0" md5="3ab1c7333497a3ebab4de48c3c4a33ad" sha1="d89d8fdbdeccaa960043ea871d26535d304f7c09" status="none" />
+	<game name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.6.4) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="431e32c0" md5="3ab1c7333497a3ebab4de48c3c4a33ad" sha1="d89d8fdbdeccaa960043ea871d26535d304f7c09" status="none" />
+	</game>
+	<game name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (temmie)">
+		<description>Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (temmie)</description>
+		<rom name="Of the World (World) (v1.6.6) (GB Compatible) (Aftermarket) (temmie).gbc" size="2097152" crc="2f5bb31c" md5="bd95c7aa1dcaefbb2e4823f60f95e406" sha1="6040026e7314ab226058268267ece1111de34789" status="none" />
 	</game>
 	<game name="Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz)">
 		<description>Oshinui Tune (World) (v1.0.2) (Aftermarket) (GB Studio) (megamittz)</description>

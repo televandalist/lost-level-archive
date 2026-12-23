@@ -5,7 +5,7 @@
 		<id>018</id>
 		<name>018 - Lost Level Archive - Nintendo - Nintendo DS</name>
 		<description>Nintendo - Nintendo DS</description>
-		<version>v20261208</version>
+		<version>v20261222</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -541,6 +541,10 @@
 	<game name="Touch of War, A (World) (v0.11c) (Aftermarket) (Unl) (JimmyL)">
 		<description>Touch of War, A (World) (v0.11c) (Aftermarket) (Unl) (JimmyL)</description>
 		<rom name="Touch of War, A (World) (v0.11c) (Aftermarket) (Unl) (JimmyL).nds" size="1143872" crc="33367b19" md5="350a2b8306a71d6368bb3824bd33f983" sha1="f9ae0a8039b40384d8c44fbece73d18e36d1251c" />
+	</game>
+	<game name="Trakatra (World) (Aftermarket) (OmenMonkey, DataBye)">
+		<description>Trakatra (World) (Aftermarket) (OmenMonkey, DataBye)</description>
+		<rom name="Trakatra (World) (Aftermarket) (OmenMonkey, DataBye).nds" size="4194304" crc="df066deb" md5="93d5172223af180da036cdb04fa8f295" sha1="cca496b309f54940fb5a6114eb054cb85990e40c" status="none" />
 	</game>
 	<game name="Triple Triad DS (World) (v1.0.1) (Aftermarket) (Unl) (Minoru)">
 		<description>Triple Triad DS (World) (v1.0.1) (Aftermarket) (Unl) (Minoru)</description>

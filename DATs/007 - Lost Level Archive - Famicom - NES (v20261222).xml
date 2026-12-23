@@ -5,7 +5,7 @@
 		<id>007</id>
 		<name>007 - Lost Level Archive - Nintendo - Famicom - NES</name>
 		<description>Nintendo - Famicom - NES</description>
-		<version>v20261209</version>
+		<version>v20261222</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -82,6 +82,15 @@
 	<game name="Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen)">
 		<description>Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen)</description>
 		<rom name="Lights Out (World) (v1.0) (Aftermarket) (Mika Haarahiltunen).nes" size="24592" crc="3d4ab74b" md5="f22ddb0ac786ef0ca59e5b87971f495e" sha1="4c8192a1adef7428109531cb60ed9a82c70df85f" status="none" />
+	</game>
+	<game name="Lottery Application (USA) (Prototype) (v19911127)">
+		<description>Lottery Application (USA) (Prototype) (v19911127)</description>
+		<comment>Password: PORCHLIGHT (Down x3, Up, Right x5, Left)</comment>
+		<rom name="Lottery Application (USA) (Prototype) (v19911127).nes" size="262160" crc="323f211f" md5="dee3be13b5ac70e1dce4a45453d333cf" sha1="6a3c9ffc77459b971553e2280be052124e5f8af5" status="none" />
+	</game>
+	<game name="Lottery Application - New York (USA) (Prototype) (v19910902)">
+		<description>Lottery Application - New York (USA) (Prototype) (v19910902)</description>
+		<rom name="Lottery Application - New York (USA) (Prototype) (v19910902).nes" size="262160" crc="4e2a5b57" md5="8f2aec9c34051171b30d9b712930fc7c" sha1="b3327b6d73d3a0970cf423b27f7fad938bf2f1f9" status="none" />
 	</game>
 	<game name="Lunar Limit (World) (Aftermarket) (Pubby)">
 		<description>Lunar Limit (World) (Aftermarket) (Pubby)</description>
