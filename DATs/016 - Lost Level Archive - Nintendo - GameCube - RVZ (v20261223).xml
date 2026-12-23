@@ -5,7 +5,7 @@
 		<id>016</id>
 		<name>016 - Lost Level Archive - Nintendo - GameCube - RVZ</name>
 		<description>Nintendo - GameCube - RVZ</description>
-		<version>v20261222</version>
+		<version>v20261223</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -126,6 +126,10 @@
 	<game name="SpongeBob SquarePants - Battle for Bikini Bottom - Beta Mod (v2.2) (TLL)">
 		<description>SpongeBob SquarePants - Battle for Bikini Bottom - Beta Mod (v2.2) (TLL)</description>
 		<rom name="SpongeBob SquarePants - Battle for Bikini Bottom - Beta Mod (v2.2) (TLL).rvz" size="759299420" crc="d6e6a730" md5="044ce24b2d4eec05ca7e48f6c55b2205" sha1="072c88678cdb2cc237cd1379c38807c57140cbf6" status="none" />
+	</game>
+	<game name="SpongeBob SquarePants - Battle for Bikini Bottom - The Decade Dash (v1.3) (TetraxZ)">
+		<description>SpongeBob SquarePants - Battle for Bikini Bottom - The Decade Dash (v1.3) (TetraxZ)</description>
+		<rom name="SpongeBob SquarePants - Battle for Bikini Bottom - The Decade Dash (v1.3) (TetraxZ).rvz" size="1042985916" crc="82800e75" md5="342b25d3c3be24429b4ac933a4d621e1" sha1="0402900cab48e47c3dee5b5adea5054f7d6cd941" status="none" />
 	</game>
 	<game name="SpongeBob SquarePants - The Movie - Encore (v1.2) (Koopa Eliminator)">
 		<description>SpongeBob SquarePants - The Movie - Encore (v1.2) (Koopa Eliminator)</description>

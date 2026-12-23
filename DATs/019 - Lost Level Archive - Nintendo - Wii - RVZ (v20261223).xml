@@ -5,7 +5,7 @@
 		<id>019</id>
 		<name>019 - Lost Level Archive - Nintendo - Wii - RVZ</name>
 		<description>Nintendo - Wii - RVZ</description>
-		<version>v20261222</version>
+		<version>v20261223</version>
 		<author>televandalist</author>
 		<homepage>Lost Level Archive</homepage>
 		<url>https://www.github.com/televandalist/lost-level-archive</url>
@@ -58,6 +58,10 @@
 	<game name="NSMB - Newer Super Mario Bros. Wii (v1.3) (Newer Team)">
 		<description>NSMB - Newer Super Mario Bros. Wii (v1.3) (Newer Team)</description>
 		<rom name="NSMB - Newer Super Mario Bros. Wii (v1.3) (Newer Team).rvz" size="695755040" crc="69dda926" md5="65fdac5fd08318cd4de2e663748529bd" sha1="7554a6df0663249ee7726bab89d0e3487a491e77" status="none" />
+	</game>
+	<game name="NSMB - Super Luigi Land Wii (v1.120) (New Luigi Team)">
+		<description>NSMB - Super Luigi Land Wii (v1.120) (New Luigi Team)</description>
+		<rom name="NSMB - Super Luigi Land Wii (v1.120) (New Luigi Team).rvz" size="582638664" crc="f80ed2ff" md5="e0b4ced559d16fef1d2eb2e4103c515c" sha1="531a5e80847e66b2f97abe8653236ac88eec7d83" status="none" />
 	</game>
 	<game name="Project Zero 2 - Wii Edition (Europe) (En,Fr,De,Es,It) (Undub) (v1.1a) (swosho)">
 		<description>Project Zero 2 - Wii Edition (Europe) (En,Fr,De,Es,It) (Undub) (v1.1a) (swosho)</description>
